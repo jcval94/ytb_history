@@ -19,6 +19,7 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 | T7-08 | [Poderes aparentemente inútiles pero devastadores](#t7-08-poderes-aparentemente-inútiles-pero-devastadores) | Idea pendiente |
 | T7-09 | [Preguntas simples que la humanidad no ha conseguido responder](#t7-09-preguntas-simples-que-la-humanidad-no-ha-conseguido-responder) | Idea pendiente |
 | T7-10 | [Juegos reales más heteróclitos de la ficción](#t7-10-juegos-reales-más-heteróclitos-de-la-ficción) | Ranking propuesto |
+| T7-11 | [Los sí más peligrosos de la historia y la ficción](#t7-11-los-sí-más-peligrosos-de-la-historia-y-la-ficción) | Ranking propuesto |
 
 ## T7-01: Especies y seres más poderosos del universo
 
@@ -165,6 +166,24 @@ Estas tres ideas fueron propuestas durante la conversación, sin ranking definit
 **Fuera del ranking:** Gungi y Calvinball son ejemplos fascinantes, pero fueron descartados porque no son transformaciones directas de juegos reales preexistentes. La lotería es un juego de azar en sentido amplio; Pac-Man es un videojuego real, no un juego ficticio inventado para la película.
 
 **Referencias iniciales:** [ajedrez mágico (Harry Potter)](https://www.harrypotter.com/fact-file/objects/wizard-chess-set), [guion de Piratas del Caribe](https://imsdb.com/scripts/Pirates-of-the-Caribbean-Dead-Man%27s-Chest.html), [partido de dodgeball (Crunchyroll)](https://www.crunchyroll.com/watch/GRWE48XJR/bargain-x-and-x-deal), [JoJo: arco del niño de piedra, papel o tijera](https://jojowiki.com/Rock-Paper-Scissors_Kid_is_Coming%21_%28Story_Arc%29), [No Game No Life (Yen Press)](https://yenpress.com/titles/9798855400755-no-game-no-life-chapter-2-eastern-union-arc-vol-2-manga), [reglas del shiritori de materialización](https://no-game-no-life.fandom.com/wiki/Materialization_Shiritori), [Pixels (Sony Pictures)](https://www.sonypictures.com/movies/pixels), [escena de Pac-Man (DNEG)](https://www.dneg.com/our-work/pixels), [La lotería en Babilonia (texto, UNAM)](https://www.ingenieria.unam.mx/dcsyhfi/material_didactico/Literatura_Hispanoamericana_Contemporanea/Autores_B/BORGES/babi.pdf).
+
+## T7-11: Los sí más peligrosos de la historia y la ficción
+
+**Enfoque:** decisiones que parecen ofrecer algo deseable —honor, seguridad, trabajo, dinero o un deseo— pero pueden provocar consecuencias desproporcionadas. Combinar hechos históricos, un relato legendario y ficción. El orden busca impacto narrativo, no establece una comparación objetiva entre amenazas.
+
+| Puesto | El «sí» | Origen | Por qué es peligroso |
+|---:|---|---|---|
+| 7 | Aceptar un duelo de honor | Historia: Alexander Hamilton y Aaron Burr (1804) | Hamilton aceptó enfrentarse a Burr y murió por las heridas del duelo. Defender el honor podía costar la vida. |
+| 6 | Aceptar el caballo de Troya | Tradición épica de la guerra de Troya | Los troyanos introdujeron en su ciudad un supuesto regalo que ocultaba soldados enemigos. Su fortaleza cayó por una decisión de confianza. Es un relato legendario, no un hecho histórico demostrado. |
+| 5 | Aceptar un trabajo pintando relojes con radio | Historia: las Radium Girls, siglo XX | Jóvenes trabajadoras aplicaban pintura luminiscente con radio y algunas ingerían el material al afinar los pinceles con los labios. Sufrieron graves daños por la radiación. El peligro no era conocido suficientemente por ellas: la responsabilidad de protegerlas correspondía a sus empleadores. |
+| 4 | Aceptar separar tus recuerdos laborales | *Severance* | Un procedimiento divide quirúrgicamente los recuerdos del trabajo y de la vida personal. Tu conciencia laboral solo experimenta el tiempo que pasas trabajando; no vive los descansos de tu otra versión. |
+| 3 | Aceptar la invitación al Juego del Calamar | *Squid Game* | Personas con graves problemas económicos acceden a competir en juegos infantiles por dinero, pero descubren que perder puede costarles la vida. |
+| 2 | Aceptar un préstamo bancario | Realidad: sobreendeudamiento | Una deuda desproporcionada respecto de los ingresos puede comprometer años de salario, impedir ahorrar o cambiar de trabajo y generar estrés persistente. Un joven en sus veinte puede pasar buena parte de esa década tratando de pagar una obligación aceptada en minutos. No todo préstamo es perjudicial: el riesgo está en las condiciones, el costo total, los imprevistos y la capacidad real de pago. |
+| 1 | Aceptar un contrato con Kyubey | *Puella Magi Madoka Magica* | Concede un deseo a cambio de convertirte en una chica mágica que combate brujas. El contrato oculta el destino trágico de las chicas mágicas: ellas mismas pueden transformarse en brujas. |
+
+**Puesto 2 (fijado por JC):** «Hay contratos ficticios en los que entregas tu alma. En la vida real, aceptar una deuda que no puedes sostener puede comprometer años de tu futuro. A los veinte años puedes firmar en minutos un compromiso que te persiga hasta los treinta. El dinero llega hoy; las consecuencias pueden durar años». El mensaje debe centrarse en el costo humano del sobreendeudamiento, no condenar indiscriminadamente todo crédito ni culpar a las personas endeudadas.
+
+**Referencias iniciales:** [duelo Hamilton-Burr (National Park Service)](https://www.nps.gov/articles/000/hamilton-burr-duel.htm), [caballo de Troya (British Museum)](https://www.britishmuseum.org/sites/default/files/2019-12/Large%20print%20guide_Troy.pdf), [trabajadoras expuestas al radio (DOE)](https://ehss.energy.gov/OHRE/roadmap/achre/chap5_1.html), [Severance (Apple TV)](https://www.apple.com/tv-pr/originals/severance/), [Squid Game (Netflix)](https://www.netflix.com/tudum/videos/meet-the-players-of-squid-game), [sobreendeudamiento (CONDUSEF)](https://www.gob.mx/condusef/articulos/que-el-sobreendeudamiento-no-afecte-tus-finanzas-personales), [uso del crédito (CONDUSEF)](https://www.gob.mx/condusef/articulos/el-credito-bien-usado-impulsa-tus-metas?idiom=es), [Madoka Magica (Aniplex, personajes)](https://madokamagicausa.com/chara/).
 
 ## Criterios para desarrollar cada video
 
