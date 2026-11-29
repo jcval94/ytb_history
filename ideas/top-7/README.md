@@ -1,0 +1,157 @@
+# Serie de videos: Top 7
+
+**Última actualización:** 2026-11-29  
+**Estado:** banco editorial de ideas propias; no son guiones finales ni contenido generado por el monitor de YouTube.
+
+La serie mezcla ficción, humor, divulgación matemática y biología. Cada episodio debe tener siete entradas, presentadas del 7 al 1, con una explicación breve de por qué cada candidato merece estar en el ranking. El criterio es sorprender con una idea fácil de explicar, no simplemente acumular personajes populares o ejemplos repetidos.
+
+## Índice
+
+| ID | Episodio | Estado |
+|---|---|---|
+| T7-01 | [Especies y seres más poderosos del universo](#t7-01-especies-y-seres-más-poderosos-del-universo) | Ranking definido |
+| T7-02 | [Máquinas más poderosas del universo](#t7-02-máquinas-más-poderosas-del-universo) | Ranking definido |
+| T7-03 | [Objetos más difíciles de encontrar del universo](#t7-03-objetos-más-difíciles-de-encontrar-del-universo) | Ranking actualizado |
+| T7-04 | [Conceptos matemáticos finitos que escapan de nuestra comprensión](#t7-04-conceptos-matemáticos-finitos-que-escapan-de-nuestra-comprensión) | Ranking actualizado |
+| T7-05 | [Axiomas matemáticos más importantes](#t7-05-axiomas-matemáticos-más-importantes) | Ranking propuesto |
+| T7-06 | [Habilidades evolutivas más OP](#t7-06-habilidades-evolutivas-más-op) | Ranking propuesto |
+| T7-07 | [Lugares de los que sería más difícil escapar](#t7-07-lugares-de-los-que-sería-más-difícil-escapar) | Idea pendiente |
+| T7-08 | [Poderes aparentemente inútiles pero devastadores](#t7-08-poderes-aparentemente-inútiles-pero-devastadores) | Idea pendiente |
+| T7-09 | [Preguntas simples que la humanidad no ha conseguido responder](#t7-09-preguntas-simples-que-la-humanidad-no-ha-conseguido-responder) | Idea pendiente |
+
+## T7-01: Especies y seres más poderosos del universo
+
+**Enfoque:** progresión desde las civilizaciones de escala cósmica hasta personajes y memes que desafían las reglas de la realidad. Se admite una mezcla deliberada de especies y seres individuales.
+
+| Puesto | Especie o ser | Justificación |
+|---:|---|---|
+| 7 | Señores del Tiempo — *Doctor Who* | Convirtieron el tiempo y el espacio en herramientas tecnológicas. |
+| 6 | Humanidad posthumana — *All Tomorrows* | Tras cientos de millones de años, los descendientes humanos y sus aliados derrotaron a los Qu, dominaron galaxias y usaron agujeros de gusano. La crónica abarca una escala de mil millones de años (no un billón en la escala larga del español). |
+| 5 | Xeelee — *Xeelee Sequence* | Alteraron su propia historia evolutiva y construyeron estructuras para comunicar universos. |
+| 4 | Celestialsapiens — *Ben 10* | Alien X reconstruyó el universo tras su destrucción. |
+| 3 | Caracol inmortal — experimento mental de internet | Persigue indefinidamente a su objetivo y, en la versión popular del meme, puede matar al otro ser inmortal al tocarlo. |
+| 2 | Bugs Bunny — *Looney Tunes* | Toon Force: la lógica de la comedia puede prevalecer sobre las leyes físicas y narrativas. Mención obligatoria: Elmer Fudd se enfrentó a Batman en el cómic oficial de DC de 2017. |
+| 1 | Araña de la canción de los elefantes | Su telaraña soporta cada vez más elefantes sin un límite indicado por la canción. Hipérbole humorística, no una afirmación física. |
+
+**Menciones honoríficas:** aves fotino, Q de *Star Trek* (distintos de los Qu de *All Tomorrows*), Beyonders, Antiespiral, vaca que saltó sobre la Luna y Chuck Norris.
+
+**Referencias iniciales:** [Batman/Elmer Fudd Special #1 (DC)](https://www.dc.com/comics/dc-meets-looney-tunes-2017/batman/elmer-fudd-special-2017-1), [Alien X: Universe vs. Tennyson (Cartoon Network)](https://www.youtube.com/watch?v=H1zHalthf30), [Señores del Tiempo (Doctor Who)](https://www.doctorwho.tv/news-and-features/what-is-a-time-lord), [Stephen Baxter](https://www.stephen-baxter.com/books.html). Comprobar pasajes y hazañas de cada obra durante la investigación del guion.
+
+## T7-02: Máquinas más poderosas del universo
+
+| Puesto | Máquina | Justificación |
+|---:|---|---|
+| 7 | La Ciudad y sus Constructores — *BLAME!* | La infraestructura automatizada continúa expandiéndose sin control hasta alcanzar dimensiones astronómicas. |
+| 6 | TARDIS — *Doctor Who* | Viaja a través del espacio y del tiempo, hasta épocas extremas del universo. |
+| 5 | Anillo de los Xeelee — *Xeelee Sequence* | Una megaestructura que sirve de paso hacia otros universos. |
+| 4 | Motor de improbabilidad infinita — *Guía del autoestopista galáctico* | Hace realidad acontecimientos extraordinariamente improbables. |
+| 3 | Cabina del «¿Qué pasaría si…?» — *Doraemon* | Permite acceder a un mundo alternativo que satisface las condiciones solicitadas. |
+| 2 | AC Cósmica — *La última pregunta*, Isaac Asimov | Sobrevive al final del universo, resuelve la cuestión de la entropía e inicia una nueva creación. |
+| 1 | Máquina que calculó el número de Rayo | Máquina hipotética capaz de calcular explícitamente un número inconcebiblemente grande. No existe una máquina real conocida que lo haya calculado. |
+
+**Menciones honoríficas:** Omnitrix, Nulificador Supremo, pistola de portales de Rick, motor de la nave de *Gurren Lagann* y Nokia 3310 (meme de resistencia).
+
+**Referencias iniciales:** [BLAME! (Kodansha)](https://kodansha.us/series/blame/), [TARDIS (Doctor Who)](https://www.doctorwho.tv/characters/the-tardis), [Catálogo oficial de inventos de Doraemon (TV Asahi)](https://www.tv-asahi.co.jp/doraemon/tool/ma.html), [definición de Rayo por su autor (MIT)](https://web.mit.edu/arayo/www/bignums.html).
+
+## T7-03: Objetos más difíciles de encontrar del universo
+
+**Regla editorial:** máximo un candidato por ficción. Importa la dificultad para localizarlo, no su poder. Evitar artefactos encontrados repetidamente (p. ej., el Guantelete del Infinito). Cada puesto debe representar un tipo diferente de desafío.
+
+| Puesto | Objeto | Ficción | Desafío |
+|---:|---|---|---|
+| 7 | Huevo de Pascua de Halliday | *Ready Player One* | Búsqueda computacional: cinco años sin que nadie consiguiera la primera llave. |
+| 6 | Silmaril de Maedhros | *El Silmarillion* | Búsqueda geológica: perdido en una grieta de fuego durante la Primera Edad. |
+| 5 | Ojo del Universo | *Outer Wilds* | Búsqueda astronómica: señal bloqueada, localizado por la sonda 9,318,054 mediante bucles temporales. |
+| 4 | Toki Toki no Mi | *One Piece* | Búsqueda temporal: su consumidor puede saltar hacia el futuro y esperar a que desaparezcan sus perseguidores. Es el portador quien viaja, no la fruta por sí sola. |
+| 3 | Canica que contiene nuestro universo | *Men in Black* (1997) | Búsqueda extradimensional: el propio buscador vive dentro del objeto; para identificarlo desde fuera tendría que acceder a la realidad exterior. |
+| 2 | SCP-7137 | Fundación SCP | Búsqueda antimemética: es imposible conservar recuerdos directos del documento al dejar de tocarlo. La Fundación llegó a recuperarlo y neutralizarlo con tecnología especializada; evaluar las propiedades mientras era anómalo. |
+| 1 | Catálogo verdadero de la Biblioteca de Babel | Jorge Luis Borges | Búsqueda combinatoria y epistemológica: entre aproximadamente 10 elevado a 1,834,097 libros distintos (según los parámetros del cuento), existen catálogos falsos y argumentos contradictorios; identificar el auténtico es un problema adicional. |
+
+**Decisión editorial:** se sustituyó la máquina del tiempo de H. G. Wells por la canica de *Men in Black* porque duplicaba el tipo de dificultad de la Toki Toki no Mi. No reincorporarla al ranking sin revisar ese criterio.
+
+**Referencias iniciales:** [fragmento de Ready Player One (Penguin)](https://www.penguin.com.au/books/ready-player-one-9780099560432/extracts/1811-ready-player-one), [registros de la sonda de Outer Wilds](https://outerwilds.fandom.com/wiki/Computer), [SCP-7137, texto original](https://scp-wiki.wikidot.com/scp-7137), [La Biblioteca de Babel, texto](https://faculty.uca.edu/rnovy/Borges--Library%20of%20Babel.htm), [Men in Black, Encyclopedia of Science Fiction](https://sf-encyclopedia.com/entry/men_in_black).
+
+## T7-04: Conceptos matemáticos finitos que escapan de nuestra comprensión
+
+**Regla editorial:** conceptos reales, finitos y explicables con reglas sencillas. Evitar repetir el número de Rayo, ya usado en T7-02; conservarlo solo como mención honorífica. El puesto 2 es conceptual y la lista no es una ordenación estricta de valores individuales.
+
+| Puesto | Concepto | Explicación |
+|---:|---|---|
+| 7 | Leyenda de Sissa y el arroz | Pide un grano en la primera casilla de ajedrez, dos en la segunda y duplica en cada una. Total: 2^64 − 1 = 18,446,744,073,709,551,615 granos. Hay variantes con trigo. |
+| 6 | Partidas posibles de ajedrez (número de Shannon) | En 1950, Shannon estimó un orden de magnitud de 10^120 variaciones para partidas típicas. Es una estimación de complejidad, no el número total exacto de partidas legales. |
+| 5 | Gúgolplex | Un uno seguido de 10^100 ceros. Resulta físicamente inviable escribir todos sus dígitos en el universo observable. |
+| 4 | Número Mega de Steinhaus | Empieza en 256 y aplica x → x^x exactamente 256 veces, usando siempre el resultado anterior. |
+| 3 | 3 ↑↑↑ 3 (flechas de Knuth) | Una torre de potencias de tres, evaluada desde arriba, con exactamente 7,625,597,484,987 treses. |
+| 2 | Hércules contra la Hidra (Kirby–Paris) | Corta una cabeza; según el turno, la hidra regenera copias de una parte del árbol. Toda partida de la versión matemática termina en victoria de Hércules. Su terminación general es indemostrable en la aritmética de Peano; el número de movimientos depende del árbol inicial y de la estrategia. |
+| 1 | TREE(3) (Harvey Friedman) | Construye árboles con tres colores; en el turno n puedes usar como máximo n nodos y ningún árbol anterior puede incrustarse en uno posterior mediante las reglas de estructura y color. TREE(1)=1, TREE(2)=3; TREE(3) supera enormemente al número de Graham. Es finito y no se conoce su valor exacto. |
+
+**Menciones:** número de Rayo, número de Graham, 52! (órdenes de una baraja), Biblioteca de Babel. También se consideraron las combinaciones de imágenes Full HD, pero fueron sustituidas por las partidas de ajedrez y la leyenda del arroz.
+
+**Referencias iniciales:** [Shannon, artículo de 1950 (Stanford)](https://web.stanford.edu/class/sts145/Library/shannon1950.pdf), [Steinhaus–Moser, definición Mega](https://ieja.net/files/papers/volume-31/5-V31-2022.pdf), [Knuth, 1976](https://cse-robotics.engr.tamu.edu/dshell/cs625/finiteness.pdf), [Kirby y Paris, 1982](https://doi.org/10.1112/blms/14.4.285), [Friedman, TREE](https://fomarchive.ugent.be/2006-March/010279.html), [Friedman, comparación con Graham](https://fomarchive.ugent.be/2006-March/010290.html).
+
+## T7-05: Axiomas matemáticos más importantes
+
+**Enfoque:** explicar qué hace posible cada axioma. Es una selección editorial entre sistemas matemáticos diferentes, no una clasificación universal de importancia.
+
+| Puesto | Axioma | Importancia |
+|---:|---|---|
+| 7 | Extensionalidad | Dos conjuntos son iguales si poseen exactamente los mismos elementos. |
+| 6 | Paralelas (Euclides) | Alterarlo permite obtener geometrías no euclidianas. |
+| 5 | Aditividad numerable (probabilidad) | Para eventos disjuntos, la probabilidad de la unión numerable es la suma de sus probabilidades. |
+| 4 | Infinito | En teoría de conjuntos, garantiza la existencia de un conjunto inductivo infinito. |
+| 3 | **Supremo** | Todo subconjunto no vacío de los reales acotado superiormente tiene una mínima cota superior real. Es la propiedad de completitud que sustenta el análisis. |
+| 2 | Inducción | Permite probar una propiedad para todos los naturales mediante una base y un paso inductivo; en la aritmética de Peano de primer orden es un esquema de axiomas. |
+| 1 | Elección | Para una familia de conjuntos no vacíos existe una función que escoge un elemento de cada uno. Entre sus consecuencias está la paradoja de Banach–Tarski. |
+
+**Referencias iniciales:** [completitud y supremo (University of Pennsylvania)](https://www2.math.upenn.edu/~gressman/analysis/01-completeness.html), [axiomas de teoría de conjuntos (UPenn)](https://www.cis.upenn.edu/~cis5110/notes/proofslambda.pdf), [axioma de elección (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/axiom-choice/).
+
+## T7-06: Habilidades evolutivas más OP
+
+**Enfoque:** adaptaciones reales que parecen superpoderes y amplían las posibilidades de supervivencia. El ranking es editorial, no una medida comparativa de aptitud biológica.
+
+| Puesto | Habilidad | Ejemplo |
+|---:|---|---|
+| 7 | Ecolocalización | Murciélagos: percibir el entorno mediante el sonido, incluso en ausencia de luz. |
+| 6 | Regeneración extrema | Planarias: reconstruir el cuerpo a partir de fragmentos en numerosas especies. |
+| 5 | Criptobiosis | Tardígrados: suprimir reversiblemente la actividad metabólica y tolerar condiciones extremas, con límites según la especie y el estado. |
+| 4 | Transferencia horizontal de genes | Bacterias: adquirir material genético fuera de la transmisión de progenitores a descendencia. |
+| 3 | Eusocialidad | Hormigas: cooperación, división del trabajo y organización de colonias. |
+| 2 | Fotosíntesis | Plantas y cianobacterias: aprovechar la luz; la fotosíntesis oxigénica cambió la atmósfera terrestre. |
+| 1 | **Lanzar rocas y otros proyectiles** | Humanos: la habilidad anatómica de lanzar con velocidad y precisión permitió atacar presas y defenderse a distancia, transformando objetos comunes en herramientas. |
+
+**Punto solicitado por JC:** destacar el lanzamiento de rocas en el primer lugar; es una forma de combatir depredadores sin depender exclusivamente de la fuerza física a corta distancia. No presentarlo como la única causa del éxito evolutivo humano: evidencia biomecánica y fósil sugiere que la capacidad de lanzamiento rápido se consolidó en *Homo erectus* hace aproximadamente dos millones de años y probablemente desempeñó un papel importante en la caza.
+
+**Referencias iniciales:** [Roach et al., 2013, Nature](https://www.nature.com/articles/nature12267), [investigación sobre lanzamiento (Harvard)](https://heb.fas.harvard.edu/press5), [criptobiosis en tardígrados (PubMed)](https://pubmed.ncbi.nlm.nih.gov/33373690/).
+
+---
+
+## Ideas pendientes de desarrollar
+
+Estas tres ideas fueron propuestas durante la conversación, sin ranking definitivo ni siete entradas aprobadas. Se conservan para futura investigación.
+
+### T7-07: Lugares de los que sería más difícil escapar
+- Interior de un agujero negro.
+- Realidad en la que cada salida conduce al mismo lugar.
+- Prisión que existe fuera del espacio-tiempo.
+- Universo ficticio del que se intenta salir hacia la realidad del autor.
+
+### T7-08: Poderes aparentemente inútiles pero devastadores
+- Modificar cualquier probabilidad en un 1%.
+- Elegir el resultado de cualquier lanzamiento de moneda.
+- Hacer que alguien olvide un concepto.
+- Incrementar una cantidad en un 1% cada segundo (crecimiento compuesto).
+
+### T7-09: Preguntas simples que la humanidad no ha conseguido responder
+- Conjetura de Goldbach: ¿todo número par mayor que dos es suma de dos números primos?
+- Conjetura de Collatz: ¿la regla «si es par, divide entre dos; si es impar, multiplica por tres y suma uno» siempre conduce al 1 desde cualquier entero positivo?
+- Problema de la parada: ¿puede un algoritmo decidir si cualquier programa con cualquier entrada terminará? Este último no es una conjetura abierta: Turing demostró que un decisor universal no existe. Puede conservarse como ejemplo de un límite demostrado o sustituirse si el episodio se restringe a preguntas abiertas.
+
+## Criterios para desarrollar cada video
+
+- Conservar los puestos fijados por JC y las sustituciones acordadas.
+- Explicar primero la regla o hazaña en lenguaje sencillo, después su alcance.
+- Separar hechos reales, canon de ficción, inferencias y exageraciones humorísticas.
+- Verificar cifras, citas y referencias directamente en la obra o artículo original antes de producir.
+- Evitar duplicar el mecanismo central de distintos puestos; si dos candidatos hacen lo mismo, sustituir el menos interesante.
+- Las menciones honoríficas no cuentan como puestos del ranking.
+- No afirmar que los rankings son objetivos ni que las ideas pendientes son guiones terminados.
