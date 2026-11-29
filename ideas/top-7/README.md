@@ -15,9 +15,9 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 | T7-04 | [Conceptos matemáticos finitos que escapan de nuestra comprensión](#t7-04-conceptos-matemáticos-finitos-que-escapan-de-nuestra-comprensión) | Ranking actualizado |
 | T7-05 | [Axiomas matemáticos más importantes](#t7-05-axiomas-matemáticos-más-importantes) | Ranking propuesto |
 | T7-06 | [Habilidades evolutivas más OP](#t7-06-habilidades-evolutivas-más-op) | Ranking propuesto |
-| T7-07 | [Lugares de los que sería más difícil escapar](#t7-07-lugares-de-los-que-sería-más-difícil-escapar) | Idea pendiente |
-| T7-08 | [Poderes aparentemente inútiles pero devastadores](#t7-08-poderes-aparentemente-inútiles-pero-devastadores) | Idea pendiente |
-| T7-09 | [Preguntas simples que la humanidad no ha conseguido responder](#t7-09-preguntas-simples-que-la-humanidad-no-ha-conseguido-responder) | Idea pendiente |
+| T7-07 | [Lugares de los que sería más difícil escapar](#t7-07-lugares-de-los-que-sería-más-difícil-escapar) | Ranking propuesto |
+| T7-08 | [Poderes aparentemente inútiles pero devastadores](#t7-08-poderes-aparentemente-inútiles-pero-devastadores) | Ranking propuesto |
+| T7-09 | [Preguntas simples que la humanidad no ha conseguido responder](#t7-09-preguntas-simples-que-la-humanidad-no-ha-conseguido-responder) | Ranking propuesto |
 | T7-10 | [Juegos reales más heteróclitos de la ficción](#t7-10-juegos-reales-más-heteróclitos-de-la-ficción) | Ranking propuesto |
 | T7-11 | [Los sí más peligrosos de la historia y la ficción](#t7-11-los-sí-más-peligrosos-de-la-historia-y-la-ficción) | Ranking actualizado |
 | T7-12 | [Palabras y conceptos con más variantes de la historia](#t7-12-palabras-y-conceptos-con-más-variantes-de-la-historia) | Ranking propuesto |
@@ -137,21 +137,62 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 Estas tres ideas fueron propuestas durante la conversación, sin ranking definitivo ni siete entradas aprobadas. Se conservan para futura investigación.
 
 ### T7-07: Lugares de los que sería más difícil escapar
-- Interior de un agujero negro.
-- Realidad en la que cada salida conduce al mismo lugar.
-- Prisión que existe fuera del espacio-tiempo.
-- Universo ficticio del que se intenta salir hacia la realidad del autor.
 
-### T7-08: Poderes aparentemente inútiles pero devastadores
-- Modificar cualquier probabilidad en un 1%.
-- Elegir el resultado de cualquier lanzamiento de moneda.
-- Hacer que alguien olvide un concepto.
-- Incrementar una cantidad en un 1% cada segundo (crecimiento compuesto).
+**Enfoque:** de prisiones físicas con una solución posible a encierros geométricos, temporales, causales y metaficcionales. Una entrada corresponde a la realidad física; las otras son ficción o un experimento mental narrativo. El orden es por dificultad conceptual de escape, no una escala cuantitativa ni una comparación de poderes.
 
-### T7-09: Preguntas simples que la humanidad no ha conseguido responder
-- Conjetura de Goldbach: ¿todo número par mayor que dos es suma de dos números primos?
-- Conjetura de Collatz: ¿la regla «si es par, divide entre dos; si es impar, multiplica por tres y suma uno» siempre conduce al 1 desde cualquier entero positivo?
-- Problema de la parada: ¿puede un algoritmo decidir si cualquier programa con cualquier entrada terminará? Este último no es una conjetura abierta: Turing demostró que un decisor universal no existe. Puede conservarse como ejemplo de un límite demostrado o sustituirse si el episodio se restringe a preguntas abiertas.
+| Puesto | Lugar | Motivo del encierro |
+|---:|---|---|
+| 7 | El cubo — *Cube* (1997) | Habitaciones cúbicas que forman una estructura cambiante, muchas con trampas. Los prisioneros deben deducir la lógica del lugar y encontrar el camino de salida. La película muestra que escapar es posible. |
+| 6 | Yonder — *Vivarium* (2019) | Un barrio de casas idénticas donde las calles que deberían conducir al exterior devuelven a los protagonistas al punto de partida. No basta con disponer de un vehículo, comida o un mapa. |
+| 5 | El dial de confesión — *Doctor Who*, «Heaven Sent» | Una fortaleza en la que los ciclos se repiten y el Doctor termina ante una barrera de azbantium. Rompiendo la pared poco a poco, logra escapar tras un proceso de aproximadamente 4,500 millones de años; es la escala temporal acumulada de los ciclos, no un único lapso vivido continuamente por un mismo cuerpo. |
+| 4 | La Biblioteca de Babel — Jorge Luis Borges | Un universo compuesto por galerías que contienen todas las combinaciones posibles de libros bajo un formato finito. La colección incluye toda descripción posible de una salida y sus incontables falsificaciones; el relato no establece una salida al exterior. Es una prisión epistemológica además de espacial. |
+| 3 | Reino Prisión (*Prison Realm*) — *Jujutsu Kaisen* | Una prisión de dimensiones anómalas donde no transcurre el tiempo físico de la manera ordinaria. Incluso Gojo queda sellado; sus compañeros necesitan medios externos para liberarlo. No se afirma que sea absolutamente inescapable en el canon. |
+| 2 | Interior del horizonte de sucesos de un agujero negro — realidad | Según la relatividad general clásica, tras cruzarlo no hay una trayectoria futura causal que lleve nuevamente al exterior; ni siquiera una señal luminosa puede salir. No es simplemente una prisión cuyas paredes sean demasiado resistentes. |
+| 1 | La ficción misma — experimento metaficcional inspirado en *Niebla* (Miguel de Unamuno, 1914) | Augusto Pérez confronta a Unamuno como personaje de su propia novela y descubre que su existencia está sujeta a la narración. Imaginar una fuga hacia el mundo real del lector no equivale a producirla: cualquier escape escrito sigue siendo parte de una historia. Es un experimento sobre niveles narrativos, no un encierro físico. |
+
+**Gancho:** «Puedes romper una pared, resolver un laberinto o engañar a tu carcelero. Pero ¿cómo escaparías de un lugar donde ni siquiera las leyes de tu existencia te permiten salir?».
+
+**Referencias iniciales:** [Cube (AFI)](https://watch.afi.com/movie/cube), [Vivarium (Saban Films)](https://www.sabanfilms.com/films/vivarium/), [trayectos de Vivarium (Apple TV)](https://tv.apple.com/mx/movie/vivarium/umc.cmc.1y1eg3bc65xefhpd2n0bx24he?l=en), [Heaven Sent (Doctor Who)](https://www.doctorwho.tv/news-and-features/five-defining-moments-of-the-twelfth-doctor), [La Biblioteca de Babel (texto, UNAM)](https://www.ingenieria.unam.mx/dcsyhfi/material_didactico/Literatura_Hispanoamericana_Contemporanea/Autores_B/BORGES/Babel.pdf), [sellado de Gojo (Crunchyroll)](https://www.crunchyroll.com/news/features/2023/10/3/jujutsu-kaisen-shibuya-incident-arc-episode-10-recap), [liberación de Gojo (VIZ, volumen 25)](https://www.viz.com/manga-books/manga/jujutsu-kaisen-volume-25-0/product/8233), [horizonte de sucesos (NASA)](https://science.nasa.gov/universe/black-holes/anatomy/), [Niebla, capítulo XXXI (texto, Project Gutenberg)](https://www.gutenberg.org/files/49836/49836-h/49836-h.htm).
+
+## T7-08: Poderes aparentemente inútiles pero devastadores
+
+**Enfoque:** siete superpoderes hipotéticos originales, no habilidades que se atribuyan sin evidencia a personajes de ficción. Cada poder tiene una regla pequeña y explícita, pero consecuencias enormes debido a la escala, acumulación, información o alcance. Las habilidades violan deliberadamente las leyes físicas cuando se indica; son experimentos narrativos, no tecnologías realizables.
+
+| Puesto | Poder | Por qué está roto |
+|---:|---|---|
+| 7 | Quitar la fricción a un objeto durante un segundo | El rozamiento permite transmitir fuerza, sujetar objetos y mantener el control del movimiento. Aunque dure poco, eliminarlo cambia radicalmente cómo interactúan las cosas. No elimina la masa ni la inercia. |
+| 6 | Mover cualquier objeto exactamente un milímetro | No parece gran cosa, hasta que se elimina toda restricción de masa: desplazar una montaña o un planeta la misma distancia implicaría superar las limitaciones normales de fuerza y energía. Solo desplaza el objeto; no permite atribuirle efectos astronómicos exagerados automáticamente. |
+| 5 | Hacer transparente un material durante un segundo | Si la luz visible puede atravesar temporalmente la capa elegida, puedes observar estructuras internas sin desmontarlas ni abrirlas, siempre que exista iluminación adecuada. Una herramienta de observación aparentemente banal se convierte en una capacidad extraordinaria de diagnóstico e investigación. |
+| 4 | Aumentar en un punto porcentual la probabilidad de cualquier evento posible | Un evento con probabilidad de uno entre un billón pasaría a tener una probabilidad ligeramente superior a uno entre cien. Se permite una sola modificación por evento, con probabilidad máxima de 100%; no se vuelven posibles los eventos lógicamente imposibles. |
+| 3 | Hacer que una persona olvide un concepto | No equivale a borrar toda la memoria. El efecto es extremadamente preciso: la persona pierde la comprensión de una idea concreta y podría necesitar aprenderla de nuevo. Permitiría alterar conocimiento y capacidades intelectuales, con profundos dilemas éticos. |
+| 2 | Incrementar una magnitud positiva un 1% cada segundo | El crecimiento es compuesto: tras t segundos, el valor es el original multiplicado por 1.01^t. Se duplica en unos 70 segundos y, en una hora, se multiplica por aproximadamente 3.60 × 10^15. Controlar una magnitud física de esta manera, sin recursos adicionales, violaría las restricciones normales de conservación. |
+| 1 | Intercambiar instantáneamente dos objetos de hasta un gramo, sin importar la distancia | Parece un truco de magia para objetos diminutos, pero si son distinguibles y están situados en puntos conocidos, su intercambio permite transmitir información instantáneamente incluso entre estrellas. El límite de masa no elimina las consecuencias para la relatividad y la comunicación causal. No es una tecnología real. |
+
+**Gancho:** «El poder más importante del universo podría no ser destruir planetas, sino intercambiar dos granos de arena».
+
+**Decisión editorial:** se sustituye el ejemplo original de elegir el resultado de una moneda porque su mecanismo se solapa con modificar probabilidades. No se incluyen instrucciones de daño real; los ejemplos son de física imaginaria.
+
+## T7-09: Preguntas simples que la humanidad no ha conseguido responder
+
+**Enfoque:** preguntas reales, comprensibles en una frase, cuya respuesta general, demostración o explicación definitiva continúa abierta. Combinar matemática, juegos y ciencia; evitar presentar las conjeturas verificadas en muchos casos como teoremas ya demostrados. El orden es editorial y no pretende medir dificultad absoluta.
+
+| Puesto | Pregunta | Por qué sigue abierta |
+|---:|---|---|
+| 7 | ¿Existe una caja cuyas siete longitudes sean enteras? — cuboide perfecto | Se buscan tres aristas, tres diagonales de las caras y una diagonal espacial, todas de longitud entera positiva. Hay cajas con casi todas esas propiedades, pero no se conoce un ejemplo con las siete ni una prueba de imposibilidad. |
+| 6 | ¿Quién gana una partida de ajedrez si ambos juegan perfectamente? | Las reglas son finitas y deterministas, pero no se ha establecido matemáticamente si desde la posición inicial las blancas pueden forzar la victoria, las negras pueden hacerlo o el resultado inevitable es un empate. La fuerza de los motores de ajedrez no constituye esa prueba. |
+| 5 | ¿De qué está hecha la materia oscura? | Numerosas observaciones gravitacionales indican la existencia de algo que no vemos directamente. Su naturaleza microscópica sigue sin identificarse de forma concluyente. |
+| 4 | ¿Cómo surgió la primera vida? | Existen hipótesis y resultados experimentales sobre la química prebiótica, como el mundo de ARN, pero todavía no se conoce la secuencia concreta de acontecimientos que originó la vida terrestre. |
+| 3 | ¿Todo número par mayor que 2 es la suma de dos números primos? — Goldbach fuerte | Por ejemplo, 20 = 7 + 13 y 100 = 47 + 53. Se ha comprobado para enormes intervalos, pero no existe una demostración general aceptada para todos los enteros pares mayores que dos. La versión ternaria de Goldbach sí fue demostrada y no debe confundirse con esta. |
+| 2 | ¿Llegas siempre al 1 si aplicas estas dos reglas? — Collatz | Empieza con cualquier entero positivo: si es par, divide por dos; si es impar, multiplica por tres y suma uno. Con 6 se obtiene 6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1. No se sabe si funciona para absolutamente todos los enteros positivos. |
+| 1 | ¿Todo problema cuya solución puede comprobarse rápidamente también puede resolverse rápidamente? — P vs NP | Hay problemas de decisión para los que verificar un certificado de solución es sencillo, pero hallar una solución parece mucho más difícil. La pregunta formal es si las clases P y NP coinciden, donde «rápidamente» significa tiempo polinómico respecto al tamaño de la entrada. El Clay Mathematics Institute mantiene este Problema del Milenio con premio de un millón de dólares por una solución válida. |
+
+**Gancho:** «Sabemos desviar asteroides y construir telescopios espaciales. Aun así, no hemos demostrado que una simple regla de multiplicar, sumar y dividir funcione para todos los números».
+
+**Mención honorífica:** ¿existe un número perfecto impar? Un número perfecto es igual a la suma de sus divisores positivos propios, como 6 = 1 + 2 + 3; no se conoce un ejemplo impar ni una prueba general de inexistencia.
+
+**Fuera del ranking:** el problema de la parada de Turing no se incluye como pregunta abierta porque ya está demostrado que un algoritmo universal de decisión no existe.
+
+**Referencias iniciales:** [cuboide perfecto (Stoll y Testa, investigación)](https://wrap.warwick.ac.uk/id/eprint/48790/), [ajedrez perfecto, formalización de conjetura (Google DeepMind)](https://github.com/google-deepmind/formal-conjectures/issues/5154), [teoría de juegos y valor del ajedrez (Aumann)](https://www.ma.huji.ac.il/raumann/pdf/game%20theory.pdf), [materia oscura (CERN)](https://home.cern/science/physics/dark-matter/), [origen de la vida (NASA)](https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-life-first-emerge-on-earth/), [Goldbach fuerte (MathWorld)](https://mathworld.wolfram.com/GoldbachConjecture.html), [resultado parcial de Collatz (Terence Tao, IAS)](https://www.ias.edu/video/almost-all-collatz-orbits-attain-almost-bounded-values), [artículo de Tao sobre Collatz](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1008CC2DF91AF87F66D190C5E01C907F/S2050508622000087a.pdf/almost_all_orbits_of_the_collatz_map_attain_almost_bounded_values.pdf), [P vs NP (Clay Mathematics Institute)](https://www.claymath.org/millennium/p-vs-np/), [problemas abiertos de teoría de números (MathWorld)](https://mathworld.wolfram.com/UnsolvedProblems.html).
 
 ## T7-10: Juegos reales más heteróclitos de la ficción
 
