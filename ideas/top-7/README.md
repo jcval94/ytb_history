@@ -18,6 +18,7 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 | T7-07 | [Lugares de los que sería más difícil escapar](#t7-07-lugares-de-los-que-sería-más-difícil-escapar) | Idea pendiente |
 | T7-08 | [Poderes aparentemente inútiles pero devastadores](#t7-08-poderes-aparentemente-inútiles-pero-devastadores) | Idea pendiente |
 | T7-09 | [Preguntas simples que la humanidad no ha conseguido responder](#t7-09-preguntas-simples-que-la-humanidad-no-ha-conseguido-responder) | Idea pendiente |
+| T7-10 | [Juegos reales más heteróclitos de la ficción](#t7-10-juegos-reales-más-heteróclitos-de-la-ficción) | Ranking propuesto |
 
 ## T7-01: Especies y seres más poderosos del universo
 
@@ -145,6 +146,25 @@ Estas tres ideas fueron propuestas durante la conversación, sin ranking definit
 - Conjetura de Goldbach: ¿todo número par mayor que dos es suma de dos números primos?
 - Conjetura de Collatz: ¿la regla «si es par, divide entre dos; si es impar, multiplica por tres y suma uno» siempre conduce al 1 desde cualquier entero positivo?
 - Problema de la parada: ¿puede un algoritmo decidir si cualquier programa con cualquier entrada terminará? Este último no es una conjetura abierta: Turing demostró que un decisor universal no existe. Puede conservarse como ejemplo de un límite demostrado o sustituirse si el episodio se restringe a preguntas abiertas.
+
+## T7-10: Juegos reales más heteróclitos de la ficción
+
+**Heteróclito:** extraño, irregular o apartado de lo habitual.  
+**Regla editorial fijada por JC:** el juego base debe existir en la realidad, y una obra de ficción debe añadirle alguna regla, habilidad, consecuencia o transformación absolutamente extraordinaria. No basta con que sea un juego inventado en una obra. Mantener el shiritori de materialización en el puesto 3. Priorizar mecanismos distintos entre sí; una obra por puesto.
+
+| Puesto | Juego real | Ficción | Giro heteróclito |
+|---:|---|---|---|
+| 7 | Ajedrez | *Harry Potter y la piedra filosofal* | Las piezas encantadas se mueven, hablan y destruyen físicamente a las piezas rivales. En la partida gigante, los protagonistas ocupan el lugar de las piezas. |
+| 6 | Dados mentirosos (Liar's Dice) | *Piratas del Caribe: El cofre de la muerte* | En el Holandés Errante se pueden apostar años de servicio e incluso una eternidad de servidumbre a Davy Jones, en vez de dinero. |
+| 5 | Balón prisionero (dodgeball) | *Hunter × Hunter*, arco Greed Island | Razor y sus adversarios incorporan el Nen al partido: entidades creadas con aura, protección y lanzamientos de potencia sobrenatural. |
+| 4 | Piedra, papel o tijera | *JoJo's Bizarre Adventure: Diamond Is Unbreakable* | El Stand Boy II Man de Ken Oyanagi absorbe parte de la habilidad sobrenatural del rival al ganar rondas y puede quedarse con ella si gana tres de cinco. |
+| 3 | Palabras encadenadas (shiritori) | *No Game No Life* | Sora y Shiro se enfrentan a Jibril. Las palabras enlazadas por su sílaba final pueden materializar lo ausente o eliminar lo presente del entorno; llegan a alterar propiedades físicas. |
+| 2 | Pac-Man | *Pixels* (2015) | El tablero deja de ser una pantalla: las calles de Manhattan son el laberinto, los autos representan a los fantasmas y Pac-Man gigante puede devorar y pixelar objetos reales. |
+| 1 | Lotería | *La lotería en Babilonia*, Jorge Luis Borges | Una lotería que empezó con premios monetarios termina organizando los ascensos, las penas y los destinos de los habitantes de una sociedad entera mediante sorteos secretos. El azar deja de ser un pasatiempo y rige la vida. |
+
+**Fuera del ranking:** Gungi y Calvinball son ejemplos fascinantes, pero fueron descartados porque no son transformaciones directas de juegos reales preexistentes. La lotería es un juego de azar en sentido amplio; Pac-Man es un videojuego real, no un juego ficticio inventado para la película.
+
+**Referencias iniciales:** [ajedrez mágico (Harry Potter)](https://www.harrypotter.com/fact-file/objects/wizard-chess-set), [guion de Piratas del Caribe](https://imsdb.com/scripts/Pirates-of-the-Caribbean-Dead-Man%27s-Chest.html), [partido de dodgeball (Crunchyroll)](https://www.crunchyroll.com/watch/GRWE48XJR/bargain-x-and-x-deal), [JoJo: arco del niño de piedra, papel o tijera](https://jojowiki.com/Rock-Paper-Scissors_Kid_is_Coming%21_%28Story_Arc%29), [No Game No Life (Yen Press)](https://yenpress.com/titles/9798855400755-no-game-no-life-chapter-2-eastern-union-arc-vol-2-manga), [reglas del shiritori de materialización](https://no-game-no-life.fandom.com/wiki/Materialization_Shiritori), [Pixels (Sony Pictures)](https://www.sonypictures.com/movies/pixels), [escena de Pac-Man (DNEG)](https://www.dneg.com/our-work/pixels), [La lotería en Babilonia (texto, UNAM)](https://www.ingenieria.unam.mx/dcsyhfi/material_didactico/Literatura_Hispanoamericana_Contemporanea/Autores_B/BORGES/babi.pdf).
 
 ## Criterios para desarrollar cada video
 
