@@ -28,6 +28,7 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 | T7-17 | [Formas más insólitas de almacenar conocimiento](#t7-17-formas-más-insólitas-de-almacenar-conocimiento) | Ranking propuesto |
 | T7-18 | [Inmortalidades que serían una maldición en la ficción](#t7-18-inmortalidades-que-serían-una-maldición-en-la-ficción) | Ranking propuesto |
 | T7-19 | [Cosas absurdamente bonitas que la humanidad hizo realidad](#t7-19-cosas-absurdamente-bonitas-que-la-humanidad-hizo-realidad) | Ranking propuesto |
+| T7-20 | [Obras de arte que utilizan el universo como material](#t7-20-obras-de-arte-que-utilizan-el-universo-como-material) | Ranking propuesto |
 
 ## T7-01: Especies y seres más poderosos del universo
 
@@ -389,6 +390,24 @@ Estas tres ideas fueron propuestas durante la conversación, sin ranking definit
 **Gancho:** «Somos la especie que inventó las armas nucleares... pero también la que inventó un timbre para peces, le cantó feliz cumpleaños a un robot en Marte y convirtió una ciudad entera en Gotham para hacer sonreír a un niño».
 
 **Referencias iniciales:** [Tama (Gobierno de Japón)](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202202/202202_07_en.html), [Awaroa (Departamento de Conservación de Nueva Zelanda)](https://blog.doc.govt.nz/2016/07/11/a-new-view-of-awaroa-the-peoples-beach/), [tradición de NORAD](https://www.norad.mil/NORAD-Tracks-Santa/), [cumpleaños de Curiosity (NASA)](https://svs.gsfc.nasa.gov/11331/), [cartas a los árboles (Universidad de Wollongong)](https://www.uow.edu.au/media/2024/arbor-amor-a-love-letter-to-a-citys-trees.php), [programa forestal de Melbourne (estrategia municipal)](https://mvga-prod-files.s3.ap-southeast-4.amazonaws.com/public/SiteCollectionDocuments/nature-in-the-city-strategy.pdf), [proyecto Fish Doorbell](https://visdeurbel.nl/en/about/), [Batkid (Make-A-Wish)](https://wish.org/batkid).
+
+## T7-20: Obras de arte que utilizan el universo como material
+
+**Enfoque:** realidad, arte interdisciplinario. Siete formas en las que el artista trabaja con fenómenos físicos, organismos, fuerzas naturales o escalas temporales como parte esencial de una obra. La palabra «material» se usa en sentido artístico, no como clasificación física. Orden subjetivo por originalidad, belleza y potencia narrativa. Priorizar imágenes o videos autorizados de las obras.
+
+| Puesto | Obra y artista | Material insólito y justificación |
+|---:|---|---|
+| 7 | *Nimbus* — Berndnaut Smilde (serie iniciada en 2012) | Nubes efímeras: crea formaciones semejantes a pequeñas nubes dentro de capillas, museos y otros espacios mediante humedad y niebla artificial. Duran unos segundos, por lo que las fotografía antes de que desaparezcan. |
+| 6 | *Sun Tunnels* — Nancy Holt (1973–1976, Utah, EE. UU.) | La luz solar y el movimiento aparente del cielo: cuatro túneles de hormigón en el desierto se alinean por parejas con las salidas y puestas del Sol durante los solsticios. Las perforaciones representan constelaciones y proyectan patrones luminosos que cambian durante el día. |
+| 5 | *Strandbeest* — Theo Jansen (desde 1990, Países Bajos) | El viento: construye esculturas cinéticas de tubos y otros materiales ligeros que caminan por la playa mediante mecanismos impulsados por el viento (algunos almacenan aire a presión). El artista las presenta como criaturas artificiales; no son organismos vivos. |
+| 4 | *Tree of 40 Fruit* — Sam Van Aken (EE. UU.) | La vida vegetal y las estaciones: mediante injertos reúne hasta cuarenta variedades de frutas de hueso en un mismo árbol, incluidas ciruelas, cerezas y duraznos. En primavera aparecen flores de distintos colores; luego maduran los frutos en distintas fechas. El proyecto también preserva variedades cultivadas. No son cuarenta especies distintas ni una creación por modificación genética directa. |
+| 3 | *Morske orgulje* (Sea Organ) — Nikola Bašić (2005, Zadar, Croacia) | El mar: un instrumento de tuberías y cámaras resonantes integrado en el paseo marítimo produce sonidos mediante la energía de las olas, que desplazan el aire. Su interpretación cambia junto con las condiciones del mar. |
+| 2 | *Sky Ladder* — Cai Guo-Qiang (2015, Quanzhou, China) | El fuego y el cielo: después de años de intentos, realizó una escalera luminosa de 500 metros mediante fuegos artificiales, sostenida por un globo. La obra duró unos minutos y fue un homenaje, entre otros, a su abuela, que cumplía cien años. Mostrar como obra profesional, no como tutorial pirotécnico. |
+| 1 | *ORGAN²/ASLSP (As Slow as Possible)* — John Cage, interpretación de Halberstadt (Alemania) | El tiempo: una interpretación para órgano iniciada el 5 de septiembre de 2001 tiene una duración planificada de 639 años y está prevista para terminar en el año 2640. Algunas notas y acordes se mantienen durante meses o años. La interpretación depende de que generaciones futuras conserven el instrumento y continúen el proyecto. |
+
+**Gancho:** «Una de estas obras desaparece en segundos. Otra no terminará hasta el año 2640. ¿Qué ocurre cuando, en lugar de pinceles, los artistas utilizan el viento, el mar, la vida y el tiempo?».
+
+**Referencias iniciales:** [Nimbus (artista)](https://www.berndnaut.nl/works/nimbus/), [creación de las nubes y su duración (Smithsonian)](https://www.smithsonianmag.com/science-nature/nimbus-clouds-mysterious-ephemeral-and-now-indoors-166627507/), [Sun Tunnels (Holt/Smithson Foundation)](https://holtsmithsonfoundation.org/sun-tunnels), [Strandbeest (Peabody Essex Museum)](https://strandbeest.pem.org/about_the_artist/), [Tree of 40 Fruit (Syracuse University)](https://www.syracuse.edu/stories/tree-of-40-fruit-sam-van-aken/), [Sea Organ (Zadar)](https://www.zadar.hr/en/experience/history-culture/sea-organ-sun-salutation/the-sea-organ-and-greeting-to-the-sun), [Sky Ladder (artista)](https://caiguoqiang.com/projects/projects-2015/), [conferencia de Cai sobre su abuela (Japan Foundation)](https://www.wochikochi.jp/english/foreign/2017/02/a-message-from-cai-guo-qiang-to-japanese-art-students-the-japan-foundation-awards-commemorative-lecture-report.php), [John Cage Organ Art Project](https://aslsp.org/), [duración de 639 años (documentación municipal de Halberstadt)](https://www.halberstadt.de/download/65723/halberstadt_john_cage_orgel_kunst_projekt.pdf).
 
 ## Criterios para desarrollar cada video
 
