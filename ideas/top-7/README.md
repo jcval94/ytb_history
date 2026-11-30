@@ -27,6 +27,7 @@ La serie mezcla ficción, humor, divulgación matemática y biología. Cada epis
 | T7-16 | [Simbiosis y fusiones con humanos más increíbles de la ficción](#t7-16-simbiosis-y-fusiones-con-humanos-más-increíbles-de-la-ficción) | Ranking propuesto |
 | T7-17 | [Formas más insólitas de almacenar conocimiento](#t7-17-formas-más-insólitas-de-almacenar-conocimiento) | Ranking propuesto |
 | T7-18 | [Inmortalidades que serían una maldición en la ficción](#t7-18-inmortalidades-que-serían-una-maldición-en-la-ficción) | Ranking propuesto |
+| T7-19 | [Cosas absurdamente bonitas que la humanidad hizo realidad](#t7-19-cosas-absurdamente-bonitas-que-la-humanidad-hizo-realidad) | Ranking propuesto |
 
 ## T7-01: Especies y seres más poderosos del universo
 
@@ -370,6 +371,24 @@ Estas tres ideas fueron propuestas durante la conversación, sin ranking definit
 **Nota editorial:** no incluir imágenes gráficas; el interés está en las condiciones de la persistencia, la identidad, la autonomía y el sentido del tiempo, no en el sufrimiento explícito.
 
 **Referencias iniciales:** [Himno homérico a Afrodita (Harvard, fuente primaria)](https://chs.harvard.edu/primary-source/homeric-hymn-to-aphrodite-sb/), [Piratas del Caribe (Disney)](https://movies.disney.com/pirates-of-the-caribbean-the-curse-of-the-black-pearl), [Upload (Amazon)](https://www.aboutamazon.com/news/entertainment/upload-comedy-amazon-prime-video), [Dark Souls (Bandai Namco)](https://www.bandainamcoent.com/games/dark-souls-trilogy), [descripción de la Marca Oscura, transcripción del juego](https://darksouls.wikidot.com/darksign), [The Good Place, episodio Patty (Peacock)](https://www.peacocktv.com/watch-online/tv/the-good-place/8072313607672974112/seasons/4/episodes/patty-episode-12/1598321b-f9bd-33f7-b965-12672638b37b), [clip oficial de The Good Place](https://www.youtube.com/watch?v=fUGoT9vhNnQ), [No tengo boca y debo gritar (editorial)](https://www.hachettebookgroup.com/titles/harlan-ellison/i-have-no-mouth-and-i-must-scream/9781454969280/), [SCP-2718, relato original](https://scp-wiki.wikidot.com/scp-2718).
+
+## T7-19: Cosas absurdamente bonitas que la humanidad hizo realidad
+
+**Enfoque:** realidad; anécdotas verificables en las que instituciones, comunidades o personas convierten la ternura, la imaginación y la cooperación en acciones inesperadas. Orden editorial por sorpresa e impacto emocional, no por importancia histórica.
+
+| Puesto | Acontecimiento | Justificación |
+|---:|---|---|
+| 7 | La gata jefa de estación — Kishi, Japón (2007) | La compañía ferroviaria de Wakayama nombró a Tama jefa de estación. La gata recibió un uniforme y atrajo visitantes; llegó a ser presidenta interina en 2013 y «ultra jefa de estación» en 2014. El ferrocarril incluso dedicó un tren a su imagen. |
+| 6 | La playa que 39,000 personas compraron para todos — Awaroa, Nueva Zelanda (2016) | Una campaña de micromecenazgo recaudó aproximadamente 2.2 millones de dólares neozelandeses para adquirir un terreno costero y regalarlo al país. Pasó a formar parte del Parque Nacional Abel Tasman. |
+| 5 | El sistema de defensa que rastrea a Santa Claus — NORAD (desde 1955) | La tradición comenzó en el predecesor de NORAD cuando una llamada infantil llegó por error al centro de operaciones. El mando de defensa aeroespacial norteamericano organiza cada Navidad un seguimiento lúdico de Santa con mapas y voluntarios que atienden consultas de niños. El seguimiento es una tradición imaginativa, no una detección militar real. |
+| 4 | Un robot que celebró su cumpleaños en Marte — Curiosity (2013) | En el primer aniversario terrestre de su llegada a Marte, los ingenieros de la NASA programaron las vibraciones del instrumento SAM para interpretar «Cumpleaños feliz» en el planeta rojo. No es una grabación reproducida por un altavoz ni una celebración anual automática. |
+| 3 | Los árboles que reciben cartas de amor — Melbourne, Australia | El sistema Urban Forest Visual asignó direcciones de correo electrónico a árboles urbanos para que los ciudadanos notificaran problemas. Algunas personas decidieron usarlas para agradecerles su sombra, admirarlos y escribirles mensajes cariñosos. |
+| 2 | El timbre para peces — Utrecht, Países Bajos | Una cámara subacuática permite a internautas detectar peces que esperan ante una esclusa y pulsar un timbre virtual para avisar a los operadores, que pueden abrirla y facilitar su migración. En 2024, el proyecto registró unos 2.7 millones de espectadores. No son los propios peces quienes pulsan el timbre. |
+| 1 | El día que San Francisco se convirtió en Gotham — Batkid (2013) | Miles Scott, de cinco años, deseaba ser Batman. Make-A-Wish, autoridades municipales, policías, bomberos y miles de personas organizaron una aventura de superhéroe por la ciudad: rescates y villanos ficticios, multitud de espectadores y una llave de la ciudad entregada por el alcalde. |
+
+**Gancho:** «Somos la especie que inventó las armas nucleares... pero también la que inventó un timbre para peces, le cantó feliz cumpleaños a un robot en Marte y convirtió una ciudad entera en Gotham para hacer sonreír a un niño».
+
+**Referencias iniciales:** [Tama (Gobierno de Japón)](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202202/202202_07_en.html), [Awaroa (Departamento de Conservación de Nueva Zelanda)](https://blog.doc.govt.nz/2016/07/11/a-new-view-of-awaroa-the-peoples-beach/), [tradición de NORAD](https://www.norad.mil/NORAD-Tracks-Santa/), [cumpleaños de Curiosity (NASA)](https://svs.gsfc.nasa.gov/11331/), [cartas a los árboles (Universidad de Wollongong)](https://www.uow.edu.au/media/2024/arbor-amor-a-love-letter-to-a-citys-trees.php), [programa forestal de Melbourne (estrategia municipal)](https://mvga-prod-files.s3.ap-southeast-4.amazonaws.com/public/SiteCollectionDocuments/nature-in-the-city-strategy.pdf), [proyecto Fish Doorbell](https://visdeurbel.nl/en/about/), [Batkid (Make-A-Wish)](https://wish.org/batkid).
 
 ## Criterios para desarrollar cada video
 
