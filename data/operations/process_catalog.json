@@ -1,6 +1,6 @@
 {
   "schema_version": "operations_process_catalog_v1",
-  "generated_at": "2026-11-30T23:46:04.958305+00:00",
+  "generated_at": "2026-12-02T08:17:58.439368+00:00",
   "processes": [
     {
       "process_id": "github_ci",
