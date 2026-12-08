@@ -1,6 +1,6 @@
 # Content Driver Models Report
 
-Generated at: 2026-12-04T07:17:44.308047+00:00
+Generated at: 2026-12-08T00:03:02.185532+00:00
 
 ## Targets evaluados
 - future_log_views_delta_7d
