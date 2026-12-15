@@ -1,13 +1,13 @@
 {
   "status": "success",
   "content_format": "videos",
-  "suite_id": "suite-20261211T034821Z",
-  "artifact_name": "ytb-model-suite-48707957014",
-  "workflow_run_id": "48707957014",
-  "model_id": "videos-linear_regularized-is_top_growth_7d-20261211T034803Z",
+  "suite_id": "suite-20261215T075759Z",
+  "artifact_name": "ytb-model-suite-49491882024",
+  "workflow_run_id": "49491882024",
+  "model_id": "videos-linear_regularized-is_top_growth_7d-20261215T075734Z",
   "model_family": "linear_regularized",
   "target": "is_top_growth_7d",
   "prediction_rows": 16698,
-  "generated_at": "2026-12-11T03:49:51.226178+00:00",
+  "generated_at": "2026-12-15T07:59:12.104981+00:00",
   "warnings": []
 }
