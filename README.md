@@ -547,6 +547,10 @@ python -m ytb_history.cli extract-heatmaps --data-dir data --bucket 2w --dry-run
 python -m ytb_history.cli extract-heatmaps --data-dir data --bucket 8w --force
 ```
 
+### Publicación de resultados
+
+`Train Model Suite` entrena en un trabajo y publica en otro. Si falla la publicación, **Re-run failed jobs** no vuelve a entrenar. Ver [docs/ci/publicacion_segura.md](docs/ci/publicacion_segura.md).
+
 ### Transcripción local (responsabilidad del equipo)
 
 La transcripción ya no forma parte de `.github/workflows/monitor.yml`. Si el equipo necesita transcribir, generar insights o reconstruir el registro, debe ejecutar localmente los comandos correspondientes y gestionar de forma segura `OPENAI_API_KEY`, `yt-dlp`, `ffmpeg`, cookies y argumentos adicionales fuera de GitHub Actions.
