@@ -1,0 +1,1248 @@
+{
+  "c1_blob": "cdc4e052f9569385fccae4f6931ee753a469a44f",
+  "c1_commit": "e0af0def38894d550f8f383ca5b8903870f8f72d",
+  "channel_total": 161,
+  "duplicate_txt_groups": [],
+  "matches": 11,
+  "possible_clips": [
+    {
+      "distinct_8grams": 278,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 234,
+      "shared_segments": 0,
+      "shared_txt": 234,
+      "video_id": "-oVY_xzW-no"
+    },
+    {
+      "distinct_8grams": 140,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 89,
+      "shared_segments": 0,
+      "shared_txt": 89,
+      "video_id": "6oHtkd4FQKI"
+    },
+    {
+      "distinct_8grams": 210,
+      "independent": false,
+      "possible_parent": "I_KGgQAM1iU",
+      "shared": 185,
+      "shared_segments": 174,
+      "shared_txt": 185,
+      "video_id": "9kFajdCW32Y"
+    },
+    {
+      "distinct_8grams": 170,
+      "independent": false,
+      "possible_parent": "OtbHrLODinY",
+      "shared": 129,
+      "shared_segments": 124,
+      "shared_txt": 129,
+      "video_id": "BU_wBfdQPnM"
+    },
+    {
+      "distinct_8grams": 276,
+      "independent": false,
+      "possible_parent": "IRN1524MV00",
+      "shared": 231,
+      "shared_segments": 211,
+      "shared_txt": 231,
+      "video_id": "CLLL3XcM974"
+    },
+    {
+      "distinct_8grams": 221,
+      "independent": false,
+      "possible_parent": "byBU-onlOkE",
+      "shared": 155,
+      "shared_segments": 0,
+      "shared_txt": 155,
+      "video_id": "EhideB7FPdo"
+    },
+    {
+      "distinct_8grams": 240,
+      "independent": false,
+      "possible_parent": "I_KGgQAM1iU",
+      "shared": 164,
+      "shared_segments": 164,
+      "shared_txt": 164,
+      "video_id": "FhT8nxot2Es"
+    },
+    {
+      "distinct_8grams": 182,
+      "independent": false,
+      "possible_parent": "TboOG4krLBg",
+      "shared": 140,
+      "shared_segments": 0,
+      "shared_txt": 140,
+      "video_id": "GWw2FWgfzms"
+    },
+    {
+      "distinct_8grams": 327,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 261,
+      "shared_segments": 0,
+      "shared_txt": 261,
+      "video_id": "GwgVKEJN99o"
+    },
+    {
+      "distinct_8grams": 282,
+      "independent": false,
+      "possible_parent": "phQVCPNcUTQ",
+      "shared": 237,
+      "shared_segments": 0,
+      "shared_txt": 237,
+      "video_id": "HeSQRsJ4g5Q"
+    },
+    {
+      "distinct_8grams": 238,
+      "independent": false,
+      "possible_parent": "I_KGgQAM1iU",
+      "shared": 154,
+      "shared_segments": 153,
+      "shared_txt": 148,
+      "video_id": "J6Kf_N5qD28"
+    },
+    {
+      "distinct_8grams": 222,
+      "independent": false,
+      "possible_parent": "SFAzkUfK4OY",
+      "shared": 146,
+      "shared_segments": 146,
+      "shared_txt": 0,
+      "video_id": "JqDv9N1su5M"
+    },
+    {
+      "distinct_8grams": 316,
+      "independent": false,
+      "possible_parent": "iShwCkbqWyY",
+      "shared": 278,
+      "shared_segments": 226,
+      "shared_txt": 267,
+      "video_id": "L1ELebI_2go"
+    },
+    {
+      "distinct_8grams": 278,
+      "independent": false,
+      "possible_parent": "I_KGgQAM1iU",
+      "shared": 206,
+      "shared_segments": 204,
+      "shared_txt": 206,
+      "video_id": "LCSlSAI7w6E"
+    },
+    {
+      "distinct_8grams": 224,
+      "independent": false,
+      "possible_parent": "rfRFwXnk660",
+      "shared": 150,
+      "shared_segments": 0,
+      "shared_txt": 150,
+      "video_id": "N8Bc_M2Ew2E"
+    },
+    {
+      "distinct_8grams": 152,
+      "independent": false,
+      "possible_parent": "SFAzkUfK4OY",
+      "shared": 98,
+      "shared_segments": 91,
+      "shared_txt": 57,
+      "video_id": "NImciu989dg"
+    },
+    {
+      "distinct_8grams": 203,
+      "independent": false,
+      "possible_parent": "IRN1524MV00",
+      "shared": 150,
+      "shared_segments": 141,
+      "shared_txt": 68,
+      "video_id": "OY-5xmxYH98"
+    },
+    {
+      "distinct_8grams": 326,
+      "independent": false,
+      "possible_parent": "iShwCkbqWyY",
+      "shared": 310,
+      "shared_segments": 302,
+      "shared_txt": 302,
+      "video_id": "P-AbrYJ9rxk"
+    },
+    {
+      "distinct_8grams": 270,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 232,
+      "shared_segments": 0,
+      "shared_txt": 232,
+      "video_id": "UXEVurBYrhE"
+    },
+    {
+      "distinct_8grams": 271,
+      "independent": false,
+      "possible_parent": "SFAzkUfK4OY",
+      "shared": 172,
+      "shared_segments": 172,
+      "shared_txt": 0,
+      "video_id": "ZAppBGaEGRE"
+    },
+    {
+      "distinct_8grams": 190,
+      "independent": false,
+      "possible_parent": "SFAzkUfK4OY",
+      "shared": 159,
+      "shared_segments": 142,
+      "shared_txt": 159,
+      "video_id": "dNN7pklvIDI"
+    },
+    {
+      "distinct_8grams": 196,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 149,
+      "shared_segments": 0,
+      "shared_txt": 149,
+      "video_id": "egB7zxgrRvg"
+    },
+    {
+      "distinct_8grams": 202,
+      "independent": false,
+      "possible_parent": "SFAzkUfK4OY",
+      "shared": 158,
+      "shared_segments": 133,
+      "shared_txt": 149,
+      "video_id": "jbYlmfcPJSQ"
+    },
+    {
+      "distinct_8grams": 190,
+      "independent": false,
+      "possible_parent": "I_KGgQAM1iU",
+      "shared": 134,
+      "shared_segments": 126,
+      "shared_txt": 134,
+      "video_id": "kumm6g6ynhI"
+    },
+    {
+      "distinct_8grams": 212,
+      "independent": false,
+      "possible_parent": "OtbHrLODinY",
+      "shared": 198,
+      "shared_segments": 166,
+      "shared_txt": 198,
+      "video_id": "mQAGfvOE2EM"
+    },
+    {
+      "distinct_8grams": 199,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 177,
+      "shared_segments": 0,
+      "shared_txt": 177,
+      "video_id": "qVhkPim95fY"
+    },
+    {
+      "distinct_8grams": 274,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 259,
+      "shared_segments": 0,
+      "shared_txt": 259,
+      "video_id": "r524fj8tZkY"
+    },
+    {
+      "distinct_8grams": 206,
+      "independent": false,
+      "possible_parent": "OtbHrLODinY",
+      "shared": 197,
+      "shared_segments": 197,
+      "shared_txt": 188,
+      "video_id": "rok3xsLD5ek"
+    },
+    {
+      "distinct_8grams": 250,
+      "independent": false,
+      "possible_parent": "byBU-onlOkE",
+      "shared": 229,
+      "shared_segments": 0,
+      "shared_txt": 229,
+      "video_id": "tBsLqsONdGM"
+    },
+    {
+      "distinct_8grams": 375,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 326,
+      "shared_segments": 0,
+      "shared_txt": 326,
+      "video_id": "xK919vnyl1A"
+    },
+    {
+      "distinct_8grams": 143,
+      "independent": false,
+      "possible_parent": "OtbHrLODinY",
+      "shared": 80,
+      "shared_segments": 80,
+      "shared_txt": 0,
+      "video_id": "xoZlPwksaWw"
+    },
+    {
+      "distinct_8grams": 265,
+      "independent": false,
+      "possible_parent": "ef6zSLS9IJQ",
+      "shared": 237,
+      "shared_segments": 0,
+      "shared_txt": 237,
+      "video_id": "z7gSBqiz_4U"
+    }
+  ],
+  "records": [
+    {
+      "blobs": {
+        "transcript.txt": "d0d4fa8332d19c5e771583cb1b07ba3d5289954d",
+        "transcript_metadata.json": "b0f1bff30c4ccedea3695c895ca64da95c4596b7",
+        "transcript_segments.jsonl": "b245b4f3a29aa9f62ba2ee10a5a4fc8877ae7ee0"
+      },
+      "c1_selection": "complementario",
+      "c1_txt_status": "completo",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "internal_txt_gap",
+        "internal_segment_gap"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": [
+            70.0,
+            77.0
+          ],
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 757
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": 113,
+          "start_s": 271.0,
+          "txt_gap": null,
+          "txt_offset": 3686
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": 200,
+          "start_s": 461.0,
+          "txt_gap": null,
+          "txt_offset": 6138
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": 302,
+          "start_s": 671.0,
+          "txt_gap": "omision_del_transcriptor",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "5",
+          "segment": 403,
+          "start_s": 891.0,
+          "txt_gap": null,
+          "txt_offset": 12481
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 489,
+          "start_s": 1067.0,
+          "txt_gap": null,
+          "txt_offset": 15130
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": 618,
+          "start_s": 1329.0,
+          "txt_gap": null,
+          "txt_offset": 18915
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 673,
+        "model": "whisper-1",
+        "words": 3649
+      },
+      "title": "La IA se está despertando (y no estamos preparados para eso)",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 3697
+      },
+      "url": "https://youtu.be/4_jn_5aEKos",
+      "use": "reference_only",
+      "video_id": "4_jn_5aEKos"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "2338b61e2f1ef5b9c820fbc5e7875960f07c5666",
+        "transcript_metadata.json": "d2061beb0cb2582c78bd3d16eb31dde380776dae",
+        "transcript_segments.jsonl": "c2dd2fbfc20bdd2711eefd32af6e5c8e1974d79a"
+      },
+      "c1_selection": "principal",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "possible_short_txt",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": 16,
+          "start_s": 76.3,
+          "txt_gap": null,
+          "txt_offset": 841
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": 107,
+          "start_s": 356.3,
+          "txt_gap": null,
+          "txt_offset": 4854
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": 182,
+          "start_s": 517.3,
+          "txt_gap": null,
+          "txt_offset": 7184
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": 292,
+          "start_s": 739.3,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 374,
+          "start_s": 903.3,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": 501,
+          "start_s": 1167.3,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 533,
+        "model": "whisper-1",
+        "words": 3143
+      },
+      "title": "El millonario negocio de producir odio en las redes",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1549
+      },
+      "url": "https://youtu.be/IRN1524MV00",
+      "use": "reference_only",
+      "video_id": "IRN1524MV00"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "7a78411129f9a48f70e6e51e7c8792df81f9c0fa",
+        "transcript_metadata.json": "678b00e673f45568ce8cc0eb7d2fc1c99732346f",
+        "transcript_segments.jsonl": "fef6d5787f2a707fae85eb11c7cbcab02ae8771c"
+      },
+      "c1_selection": "principal",
+      "c1_txt_status": "completo",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "internal_txt_gap",
+        "internal_segment_gap"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": 16,
+          "start_s": 65.8,
+          "txt_gap": null,
+          "txt_offset": 940
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": 68,
+          "start_s": 281.2,
+          "txt_gap": null,
+          "txt_offset": 4229
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": 106,
+          "start_s": 428.3,
+          "txt_gap": null,
+          "txt_offset": 6383
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "casi_final",
+          "segment": 293,
+          "start_s": 1018.5,
+          "txt_gap": "omision_del_transcriptor",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 333,
+          "start_s": 1127.1,
+          "txt_gap": "omision_del_transcriptor",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": [
+            1304.2,
+            1314.6
+          ],
+          "label": "bonus",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 19321
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 449,
+        "model": "whisper-1",
+        "words": 3604
+      },
+      "title": "Así logran que odies a quien piensa distinto",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 3596
+      },
+      "url": "https://youtu.be/I_KGgQAM1iU",
+      "use": "reference_only",
+      "video_id": "I_KGgQAM1iU"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "9979187d0f680008ed27ad3d1b24d3589c8da1e8",
+        "transcript_metadata.json": "7ce9f6d093ffffe7df626e32fe64354f0cd09cab",
+        "transcript_segments.jsonl": "46f6dd40697d1b9a0307bcb42f3c94424ad1d0c4"
+      },
+      "c1_selection": "control_dificil",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "possible_short_txt",
+        "open_txt_tail",
+        "internal_txt_gap",
+        "internal_segment_gap"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": 38,
+          "start_s": 131.0,
+          "txt_gap": "omision_del_transcriptor",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": 81,
+          "start_s": 277.0,
+          "txt_gap": null,
+          "txt_offset": 3729
+        },
+        {
+          "inferred_interval_s": [
+            482.0,
+            489.0
+          ],
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 7155
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": 234,
+          "start_s": 644.0,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "5",
+          "segment": 324,
+          "start_s": 826.0,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 397,
+          "start_s": 976.0,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": 475,
+          "start_s": 1142.0,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 531,
+        "model": "whisper-1",
+        "words": 3303
+      },
+      "title": "¿Por qué internet premia al que \"no hace nada\"?",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1576
+      },
+      "url": "https://youtu.be/OtbHrLODinY",
+      "use": "reference_only",
+      "video_id": "OtbHrLODinY"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "9a791285f734e8b5ba3b624bcbef8d75feef3946",
+        "transcript_metadata.json": "cafecffb83b573c7500a33bfc3a0cd799ebfb3c0",
+        "transcript_segments.jsonl": "eb3fc1a3c274f4954f31ce246d04a77e9c5fa51c"
+      },
+      "c1_selection": "contraejemplo",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "possible_short_txt",
+        "open_txt_tail",
+        "internal_segment_gap"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": 16,
+          "start_s": 85.7,
+          "txt_gap": null,
+          "txt_offset": 1078
+        },
+        {
+          "inferred_interval_s": [
+            206.7,
+            216.1
+          ],
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 2775
+        },
+        {
+          "inferred_interval_s": [
+            384.8,
+            390.8
+          ],
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 5405
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": 126,
+          "start_s": 512.7,
+          "txt_gap": null,
+          "txt_offset": 7256
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "5",
+          "segment": 183,
+          "start_s": 715.6,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 236,
+          "start_s": 899.9,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": 276,
+          "start_s": 1081.9,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 297,
+        "model": "whisper-1",
+        "words": 2886
+      },
+      "title": "El internet que amabas ya no existe",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1521
+      },
+      "url": "https://youtu.be/SFAzkUfK4OY",
+      "use": "reference_only",
+      "video_id": "SFAzkUfK4OY"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "b3364faca9a293ae76da5a09bddf7f2aca49d288",
+        "transcript_metadata.json": "4cc6cf7c2bdc7c0b2d86e341aba0a229a9361340"
+      },
+      "c1_selection": "descartado",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 1542
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 4386
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 6382
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 8198
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "¿Cómo rompimos la magia de la música?",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1534
+      },
+      "url": "https://youtu.be/TboOG4krLBg",
+      "use": "reference_only",
+      "video_id": "TboOG4krLBg"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "ef3e308f4dc701488033a0415b724bc09e252108",
+        "transcript_metadata.json": "7b9f4a3c9c14547ab7549e2c0d8193f1e8fea993"
+      },
+      "c1_selection": "descartado",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 840
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 3129
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 4717
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 7867
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "Andar tan rápido te esta matando",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1539
+      },
+      "url": "https://youtu.be/byBU-onlOkE",
+      "use": "reference_only",
+      "video_id": "byBU-onlOkE"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "adc3b97bf90cd58d66d01c97def5c81d79cca40c",
+        "transcript_metadata.json": "062fef5d5fffbd5513ab6d729958a8d39e805e9a"
+      },
+      "c1_selection": "contraejemplo",
+      "c1_txt_status": "completo_con_perdidas_en_uniones",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 894
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 3243
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 5049
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 8979
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "5",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 11989
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "6",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 14513
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "7",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 17826
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "8",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 19607
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 21532
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 26578
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "El video que me llevó 50 años hacer",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 4654
+      },
+      "url": "https://youtu.be/ef6zSLS9IJQ",
+      "use": "reference_only",
+      "video_id": "ef6zSLS9IJQ"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "74f9ac7a21a1fd0a59aa0b0e7db4c0da57d97321",
+        "transcript_metadata.json": "cd60543924feb492ffa9a490e77623aa81674dbd",
+        "transcript_segments.jsonl": "4cb1de2d95d78704a234c354853354a3342e1e80"
+      },
+      "c1_selection": "complementario",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "possible_short_txt",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": 55,
+          "start_s": 158.1,
+          "txt_gap": null,
+          "txt_offset": 2035
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": 107,
+          "start_s": 309.8,
+          "txt_gap": null,
+          "txt_offset": 4277
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": 173,
+          "start_s": 469.4,
+          "txt_gap": null,
+          "txt_offset": 6416
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": 232,
+          "start_s": 637.4,
+          "txt_gap": null,
+          "txt_offset": 8897
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "5",
+          "segment": 293,
+          "start_s": 791.6,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "final",
+          "segment": 423,
+          "start_s": 1138.2,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "bonus",
+          "segment": 469,
+          "start_s": 1266.6,
+          "txt_gap": "posterior_al_recorte",
+          "txt_offset": null
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 513,
+        "model": "whisper-1",
+        "words": 3430
+      },
+      "title": "Dejé de ver a los perros como antes por esta razón",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1469
+      },
+      "url": "https://youtu.be/iShwCkbqWyY",
+      "use": "reference_only",
+      "video_id": "iShwCkbqWyY"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "bb600cdcc5c89e5485d1fb35cc0b2542eda3e2e9",
+        "transcript_metadata.json": "acbd6770ce3769dfab1dbfc2cbe57cfee42837a0"
+      },
+      "c1_selection": null,
+      "c1_txt_status": null,
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments"
+      ],
+      "kind": "external",
+      "parts": [],
+      "sample": "interview",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "Santiago Bilinkis con Pedro Rosemblat: cómo la IA está cambiando la humanidad",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 3845
+      },
+      "url": "https://youtu.be/p7d2Lii7uVM",
+      "use": "reference_only",
+      "video_id": "p7d2Lii7uVM"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "afb8272b9a00f99fcf466b03494aca5af4886da8",
+        "transcript_metadata.json": "37d3047b02f546e962ad2e4059667c9058acb388"
+      },
+      "c1_selection": "descartado",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 1359
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 4340
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 6223
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "4",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 8592
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "Así tu cerebro te hace perder tiempo todos los días",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1534
+      },
+      "url": "https://youtu.be/phQVCPNcUTQ",
+      "use": "reference_only",
+      "video_id": "phQVCPNcUTQ"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "0d6901653a5ee92be6e62a1e20b711f6f68a314e",
+        "transcript_metadata.json": "31b3d65779460990726dc05f3f4dc2010f907428"
+      },
+      "c1_selection": "descartado",
+      "c1_txt_status": "recortado",
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments",
+        "open_txt_tail"
+      ],
+      "kind": "external",
+      "parts": [
+        {
+          "inferred_interval_s": null,
+          "label": "1",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 1074
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "2",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 3886
+        },
+        {
+          "inferred_interval_s": null,
+          "label": "3",
+          "segment": null,
+          "start_s": null,
+          "txt_gap": null,
+          "txt_offset": 6589
+        }
+      ],
+      "sample": "literal_match",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "Salvá a tus hijos (estás a tiempo)",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 1550
+      },
+      "url": "https://youtu.be/rfRFwXnk660",
+      "use": "reference_only",
+      "video_id": "rfRFwXnk660"
+    },
+    {
+      "blobs": {
+        "transcript.txt": "504eee48a6a89a84ac69f67e1bfd4f0d9bb9276a",
+        "transcript_metadata.json": "5e112bbda2cc0db6fe224d71011631dc2de40f60"
+      },
+      "c1_selection": null,
+      "c1_txt_status": null,
+      "channel": "Santiago Bilinkis",
+      "channel_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
+      "flags": [
+        "no_segments"
+      ],
+      "kind": "external",
+      "parts": [],
+      "sample": "figurative_clip",
+      "segments": {
+        "count": 0,
+        "model": null,
+        "words": 0
+      },
+      "title": "Tu cerebro cree que conoce a los famosos",
+      "txt": {
+        "model": "gpt-4o-mini-transcribe",
+        "words": 213
+      },
+      "url": "https://youtu.be/rok3xsLD5ek",
+      "use": "reference_only",
+      "video_id": "rok3xsLD5ek"
+    }
+  ],
+  "registry_blob": "ce1c70db2468a1093e378b5d2587d951933696b2",
+  "schema": "external-index/1",
+  "search": "futuro en construcción",
+  "source_commit": "93012658925e783544fd0ca9d527ef4eba90ed57",
+  "transcripts_tree": "768f8504c64bf4aab61deb84b810e7b0bb8f0c25",
+  "txt_total": 546,
+  "youtube_quota_units": 0
+}
