@@ -1,0 +1,1990 @@
+{
+  "esquema": "fec.indice.v1",
+  "fecha": "2026-12-24",
+  "revision_datos": "93012658925e783544fd0ca9d527ef4eba90ed57",
+  "alcance": "11 textos del canal Santiago Bilinkis que contienen la frase literal «Futuro en Construcción», de 161 transcritos y 209 registrados. No representa todo el canal.",
+  "leyenda": {
+    "capas": {
+      "voz_transcrita": "marcador_segmentos, marcador_txt y sus palabras",
+      "rotulo_observado": "ninguno: no se vio imagen ni audio",
+      "inferencia": "intervalo_inferido_s, puente, funcion_titulo, relacion_con_pendiente, primer_cambio, apertura y puntuacion"
+    },
+    "tiempos": "Inicio del segmento según whisper-1. Aproximados; no son capítulos oficiales.",
+    "titulo": "Lectura consensuada entre ambas fuentes; cuando difieren se prefirió el TXT.",
+    "puntuacion": "0 a 2, un solo lector (Claude), sin segundo evaluador. null = no evaluable."
+  },
+  "no_marcadores": [
+    {
+      "video_id": "4_jn_5aEKos",
+      "indice": 248,
+      "motivo": "uso_comun",
+      "detalle": "«Parte de la razón…» no abre sección."
+    },
+    {
+      "video_id": "4_jn_5aEKos",
+      "indice": 488,
+      "motivo": "anuncio",
+      "detalle": "Anticipa la parte final; el rótulo llega 4 s después."
+    },
+    {
+      "video_id": "I_KGgQAM1iU",
+      "indice": 105,
+      "motivo": "anuncio",
+      "detalle": "Anticipa la parte 3."
+    },
+    {
+      "video_id": "I_KGgQAM1iU",
+      "indice": 292,
+      "motivo": "anuncio",
+      "detalle": "Anuncia la final, pero sigue la casi final."
+    },
+    {
+      "video_id": "I_KGgQAM1iU",
+      "indice": 332,
+      "motivo": "anuncio",
+      "detalle": "Segundo anuncio antes del rótulo."
+    },
+    {
+      "video_id": "iShwCkbqWyY",
+      "indice": 230,
+      "motivo": "anuncio",
+      "detalle": "«siguiente parte de esta historia» no es rótulo."
+    },
+    {
+      "video_id": "iShwCkbqWyY",
+      "indice": 422,
+      "motivo": "anuncio",
+      "detalle": "Anticipa la parte final."
+    },
+    {
+      "video_id": "SFAzkUfK4OY",
+      "indice": 235,
+      "motivo": "anuncio",
+      "detalle": "Anticipa la parte final."
+    },
+    {
+      "video_id": "IRN1524MV00",
+      "indice": 376,
+      "motivo": "uso_comun",
+      "detalle": "«la parte más incómoda» no es rótulo."
+    },
+    {
+      "video_id": "OtbHrLODinY",
+      "indice": 157,
+      "motivo": "uso_figurado",
+      "detalle": "Habla de una relación como si fuera una serie."
+    }
+  ],
+  "episodios": [
+    {
+      "video_id": "I_KGgQAM1iU",
+      "titulo_video": "Así logran que odies a quien piensa distinto",
+      "url": "https://youtu.be/I_KGgQAM1iU",
+      "decision": "principal",
+      "motivo": "La mayor concordancia entre fuentes, 99 % de las palabras, y ambas llegan al final. Retoma las preguntas de la apertura casi literalmente y las contesta.",
+      "puntuacion": {
+        "integridad": 2,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 2,
+        "cierre": 2
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "9c6a76fbb3b3ba9fb7d016085ac0e462060dd6f473142f7cf81177ff33d9d5ad",
+          "caracteres": 21086,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "31e2993b3ce0346c2112bbbf2d214c71529dcf68560b14ad49b770f1bd95fdd8",
+          "cantidad": 449,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1439.3
+        },
+        "cobertura": {
+          "estado": "completo",
+          "txt_hasta_s": 1429.0,
+          "segmentos_hasta_s": 1431.0,
+          "palabras_txt": 3596,
+          "palabras_segmentos": 3604,
+          "txt_presente_en_segmentos": 0.992,
+          "segmentos_presentes_en_txt": 0.99
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 11,
+        "indice_retoma": 289,
+        "indice_respuesta": 369,
+        "segundos": [
+          41.5,
+          1005.7,
+          1228.9
+        ],
+        "resolucion": "si",
+        "nota": "Responde qué mata a una democracia y deja cinco conductas. La parte 1 ya había adelantado media respuesta, no son golpes militares, y dejó abierto el porqué."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "La crisis profunda de las democracias",
+          "marcador_segmentos": {
+            "indice": 16,
+            "inicio_s": 65.8,
+            "palabras": "Parte 1"
+          },
+          "marcador_txt": {
+            "posicion": 940,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Cómo muere hoy una democracia y qué puede hacer una persona común.",
+            "indice": 11,
+            "inicio_s": 41.5
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Pasa de la advertencia histórica a una imagen deportiva: un partido sin árbitro.",
+            "indice": 18,
+            "inicio_s": 72.0
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "La trampa del nosotros y ellos",
+          "marcador_segmentos": {
+            "indice": 68,
+            "inicio_s": 281.2,
+            "palabras": "Parte 2"
+          },
+          "marcador_txt": {
+            "posicion": 4229,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "De dónde sale el deterioro y quién lo aprovecha.",
+            "indice": 65,
+            "inicio_s": 269.7
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Sale de la política y baja a la biología y a un campamento de los años cincuenta.",
+            "indice": 71,
+            "inicio_s": 291.4
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Los hilos de la marioneta",
+          "marcador_segmentos": {
+            "indice": 106,
+            "inicio_s": 428.3,
+            "palabras": "Parte 3"
+          },
+          "marcador_txt": {
+            "posicion": 6383,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Cómo funciona el método que explota el tribalismo.",
+            "indice": 105,
+            "inicio_s": 419.3
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Salta a 1928 y a un autor con nombre: Bernays.",
+            "indice": 107,
+            "inicio_s": 431.0
+          }
+        },
+        {
+          "parte": "casi_final",
+          "titulo": "El desafío de animarse a hablar desde el centro",
+          "marcador_segmentos": {
+            "indice": 293,
+            "inicio_s": 1018.5,
+            "palabras": "Parte casi final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Las dos preguntas de la apertura, repetidas casi iguales.",
+            "indice": 290,
+            "inicio_s": 1008.5
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "aplaza",
+          "primer_cambio": {
+            "descripcion": "Detiene el relato y habla en primera persona de su miedo a publicar el episodio.",
+            "indice": 296,
+            "inicio_s": 1027.1
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "¿Cómo se cuida una democracia?",
+          "marcador_segmentos": {
+            "indice": 333,
+            "inicio_s": 1127.1,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Sigue abierta la segunda pregunta: qué hacer.",
+            "indice": 332,
+            "inicio_s": 1122.1
+          },
+          "funcion_titulo": "pregunta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Enumera señales de deterioro y después cambia la causa: el fanatismo, no el bando.",
+            "indice": 338,
+            "inicio_s": 1140.3
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "¿Cómo convertirse en un buen árbitro?",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 19321,
+            "palabras": "Bonus track"
+          },
+          "intervalo_inferido_s": [
+            1304.2,
+            1314.6
+          ],
+          "motivo_ausencia_segmentos": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "La tesis ya está cerrada; falta llevarla a la conducta."
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "Vuelve al fútbol, pero el espectador deja de ser hincha y pasa a ser árbitro.",
+            "indice": 394,
+            "inicio_s": 1314.6
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "IRN1524MV00",
+      "titulo_video": "El millonario negocio de producir odio en las redes",
+      "url": "https://youtu.be/IRN1524MV00",
+      "decision": "principal",
+      "motivo": "Corte limpio, revelación dosificada y cierre que separa lo sabido de lo desconocido. Es 3:18 más corto que el otro principal.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 2,
+        "cierre": 2
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "35cd6334447b4067c3d9439d04db4682ec957bbdc01464c4d1943f817f07e144",
+          "caracteres": 8849,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "35fdc2052a9af226e3c93468cc98ee8b59b4cc02e1d08fd6f8a235e1ba73625e",
+          "cantidad": 533,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1254.1
+        },
+        "cobertura": {
+          "estado": "recortado",
+          "txt_hasta_s": 627.3,
+          "segmentos_hasta_s": 1233.3,
+          "palabras_txt": 1552,
+          "palabras_segmentos": 3146,
+          "txt_presente_en_segmentos": 0.961,
+          "segmentos_presentes_en_txt": 0.474
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 11,
+        "indice_retoma": 487,
+        "indice_respuesta": 489,
+        "segundos": [
+          45.3,
+          1131.3,
+          1135.3
+        ],
+        "resolucion": "si",
+        "nota": "Nombra a tres beneficiarios en orden creciente de sorpresa. Al cerrar separa lo que nunca se sabrá de las dos cosas que sí se saben."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "La chispa y la llama",
+          "marcador_segmentos": {
+            "indice": 16,
+            "inicio_s": 76.3,
+            "palabras": "Parte 1"
+          },
+          "marcador_txt": {
+            "posicion": 841,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Quién gana dinero con una ola de odio que no fue espontánea ni conspiración.",
+            "indice": 11,
+            "inicio_s": 45.3
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Retrocede a un partido concreto y a una jugada dudosa.",
+            "indice": 18,
+            "inicio_s": 83.3
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "El negocio del odio",
+          "marcador_segmentos": {
+            "indice": 107,
+            "inicio_s": 356.3,
+            "palabras": "Parte 2"
+          },
+          "marcador_txt": {
+            "posicion": 4854,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Quién gana de verdad con todo esto.",
+            "indice": 106,
+            "inicio_s": 350.3
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Abandona el caso futbolístico y explica cómo pagan las plataformas.",
+            "indice": 110,
+            "inicio_s": 364.3
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Los sospechosos de siempre",
+          "marcador_segmentos": {
+            "indice": 182,
+            "inicio_s": 517.3,
+            "palabras": "Parte 3"
+          },
+          "marcador_txt": {
+            "posicion": 7184,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Quién se queda con la mayor parte, además de las cuentas que provocan.",
+            "indice": 179,
+            "inicio_s": 505.3
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Señala a las plataformas y saca un documento interno filtrado.",
+            "indice": 193,
+            "inicio_s": 541.3
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "El lado más oscuro del odio",
+          "marcador_segmentos": {
+            "indice": 292,
+            "inicio_s": 739.3,
+            "palabras": "Parte 4"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué actores inesperados faltan por nombrar.",
+            "indice": 289,
+            "inicio_s": 733.3
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Presenta una prueba aparente y la desmonta: la agencia citada no existía.",
+            "indice": 308,
+            "inicio_s": 771.3
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "¿Y por casa cómo andamos?",
+          "marcador_segmentos": {
+            "indice": 374,
+            "inicio_s": 903.3,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "No hay pregunta formulada; la parte 4 cierra con una conclusión y el rótulo cambia de blanco."
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "El acusador pasa a ser acusado: el mismo mecanismo en su propio país y en él.",
+            "indice": 376,
+            "inicio_s": 909.3
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "La huelga de un solo obrero",
+          "marcador_segmentos": {
+            "indice": 501,
+            "inicio_s": 1167.3,
+            "palabras": "Bonus Track"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Por qué construimos un mundo tan inflamable.",
+            "indice": 497,
+            "inicio_s": 1151.3
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "La metáfora de la fábrica se convierte en una acción única: no responder.",
+            "indice": 507,
+            "inicio_s": 1181.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "OtbHrLODinY",
+      "titulo_video": "¿Por qué internet premia al que \"no hace nada\"?",
+      "url": "https://youtu.be/OtbHrLODinY",
+      "decision": "control_dificil",
+      "motivo": "Los segmentos saltan de la parte 2 a la 4. El TXT demuestra que la parte 3 existe.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 1,
+        "pregunta_titulo": 2,
+        "giro": 2,
+        "cierre": 2
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "de8cfa6096b3efdefda6074b1f0c2cf69c281a483addfbe22a7d0fe8a956afa7",
+          "caracteres": 9008,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "515ff20ba01969d76864a472ec7fd850949961281ca1753746157229feb18737",
+          "cantidad": 531,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1268.3
+        },
+        "cobertura": {
+          "estado": "recortado",
+          "txt_hasta_s": 594.0,
+          "segmentos_hasta_s": 1261.0,
+          "palabras_txt": 1578,
+          "palabras_segmentos": 3305,
+          "txt_presente_en_segmentos": 0.974,
+          "segmentos_presentes_en_txt": 0.465
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 33,
+        "indice_retoma": 399,
+        "indice_respuesta": 468,
+        "segundos": [
+          103.0,
+          982.0,
+          1120.0
+        ],
+        "resolucion": "si",
+        "nota": "Vuelve a la cifra inicial y reinterpreta a los jóvenes: no se equivocan, leen lo que se premia."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "El megáfono",
+          "marcador_segmentos": {
+            "indice": 38,
+            "inicio_s": 131.0,
+            "palabras": "Parte 1"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Qué le pasa a una sociedad que convierte la fama en meta y por qué atrapan los chismes.",
+            "indice": 33,
+            "inicio_s": 103.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Muestra un gesto en una conferencia de prensa antes de explicar nada.",
+            "indice": 39,
+            "inicio_s": 136.0
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "El irresistible encanto del morbo",
+          "marcador_segmentos": {
+            "indice": 81,
+            "inicio_s": 277.0,
+            "palabras": "Parte 2"
+          },
+          "marcador_txt": {
+            "posicion": 3729,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Por qué queremos espiar la casa de los famosos.",
+            "indice": 78,
+            "inicio_s": 270.0
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Contrasta una guerra con un juicio entre celebridades.",
+            "indice": 83,
+            "inicio_s": 282.0
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Somos el motor",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 7155,
+            "palabras": "Parte 3"
+          },
+          "intervalo_inferido_s": [
+            482.0,
+            489.0
+          ],
+          "motivo_ausencia_segmentos": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Quién produce en realidad la serie que mirábamos.",
+            "indice": 161,
+            "inicio_s": 480.0
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Cambia de escena a un embotellamiento causado por curiosos.",
+            "indice": 162,
+            "inicio_s": 489.0
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Los tres discos",
+          "marcador_segmentos": {
+            "indice": 234,
+            "inicio_s": 644.0,
+            "palabras": "Parte 4"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué les pasa a los que son mirados.",
+            "indice": 230,
+            "inicio_s": 634.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Abre con un chiste sobre las etapas de un músico y luego lo toma en serio.",
+            "indice": 236,
+            "inicio_s": 648.0
+          }
+        },
+        {
+          "parte": "5",
+          "titulo": "La promesa mentirosa",
+          "marcador_segmentos": {
+            "indice": 324,
+            "inicio_s": 826.0,
+            "palabras": "Parte 5"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Cuánto cobra exactamente la fama.",
+            "indice": 321,
+            "inicio_s": 818.0
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Pasa de testimonios a una comparación medida.",
+            "indice": 327,
+            "inicio_s": 834.0
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "El plano del futuro",
+          "marcador_segmentos": {
+            "indice": 397,
+            "inicio_s": 976.0,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Qué le pasa a una sociedad que mide a las personas por sus seguidores.",
+            "indice": 392,
+            "inicio_s": 964.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Recupera la cifra de la apertura y cambia al culpable: los chicos leen bien lo que premiamos.",
+            "indice": 399,
+            "inicio_s": 982.0
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": null,
+          "marcador_segmentos": {
+            "indice": 475,
+            "inicio_s": 1142.0,
+            "palabras": "Bonus track"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "La tesis ya está cerrada; propone un ejercicio."
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "Va a la antigua Grecia para volver tangible la atención como ofrenda.",
+            "indice": 476,
+            "inicio_s": 1144.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "4_jn_5aEKos",
+      "titulo_video": "La IA se está despertando (y no estamos preparados para eso)",
+      "url": "https://youtu.be/4_jn_5aEKos",
+      "decision": "complementario",
+      "motivo": "Mejor ejemplo de incertidumbre honesta. Cada fuente pierde un marcador distinto.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 1,
+        "pregunta_titulo": 2,
+        "giro": 2,
+        "cierre": 2
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "da79901931639874a5f7d78fd0ff9e389f2f764cc298c0f30823d0ecd4af5c64",
+          "caracteres": 20597,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "7655b9b209d219de40d150fca89d8536a88edbe145fd8c29ab15b49f395edc29",
+          "cantidad": 673,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1455.1
+        },
+        "cobertura": {
+          "estado": "completo",
+          "txt_hasta_s": 1437.0,
+          "segmentos_hasta_s": 1448.0,
+          "palabras_txt": 3697,
+          "palabras_segmentos": 3650,
+          "txt_presente_en_segmentos": 0.962,
+          "segmentos_presentes_en_txt": 0.974
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 12,
+        "indice_retoma": 505,
+        "indice_respuesta": 591,
+        "segundos": [
+          34.0,
+          1101.0,
+          1273.0
+        ],
+        "resolucion": "reformulada",
+        "nota": "Declara que la pregunta no tiene respuesta verificable y la cambia por una decisión humana, como anunció en la apertura. La escena del botón de apagado no se retoma."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "El enigma que la ciencia no pudo resolver",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 757,
+            "palabras": "Parte 1"
+          },
+          "intervalo_inferido_s": [
+            70.0,
+            77.0
+          ],
+          "motivo_ausencia_segmentos": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si una IA puede llegar a tener conciencia.",
+            "indice": 12,
+            "inicio_s": 34.0
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Deja la máquina y pide pensar en la persona más querida.",
+            "indice": 22,
+            "inicio_s": 77.0
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "Hablando como un loro",
+          "marcador_segmentos": {
+            "indice": 113,
+            "inicio_s": 271.0,
+            "palabras": "Parte 2"
+          },
+          "marcador_txt": {
+            "posicion": 3686,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Si quizá se está encendiendo una luz dentro de los servidores.",
+            "indice": 112,
+            "inicio_s": 269.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Entra un escéptico con nombre y lo hace dudar.",
+            "indice": 115,
+            "inicio_s": 277.0
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "La materia y la magia",
+          "marcador_segmentos": {
+            "indice": 200,
+            "inicio_s": 461.0,
+            "palabras": "Parte 3"
+          },
+          "marcador_txt": {
+            "posicion": 6138,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si de verdad no hay nadie ahí adentro.",
+            "indice": 199,
+            "inicio_s": 451.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "Cambia la pregunta: primero hay que decidir de qué está hecha la conciencia.",
+            "indice": 203,
+            "inicio_s": 469.0
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Máquinas que sufren",
+          "marcador_segmentos": {
+            "indice": 302,
+            "inicio_s": 671.0,
+            "palabras": "Parte 4"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué revela el dinero de las empresas, más allá de las opiniones.",
+            "indice": 299,
+            "inicio_s": 661.0
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "De lo que opinan los expertos a lo que hace una empresa.",
+            "indice": 305,
+            "inicio_s": 681.0
+          }
+        },
+        {
+          "parte": "5",
+          "titulo": "¿Máquinas humanas o humanos mecánicos?",
+          "marcador_segmentos": {
+            "indice": 403,
+            "inicio_s": 891.0,
+            "palabras": "Parte 5"
+          },
+          "marcador_txt": {
+            "posicion": 12481,
+            "palabras": "Parte 5"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si somos nosotros los que nos volvemos máquinas.",
+            "indice": 402,
+            "inicio_s": 883.0
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Confesión propia: resumió con IA un libro que quería leer.",
+            "indice": 406,
+            "inicio_s": 899.0
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "La decisión más difícil",
+          "marcador_segmentos": {
+            "indice": 489,
+            "inicio_s": 1067.0,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": {
+            "posicion": 15130,
+            "palabras": "Parte final"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si hay alguien del otro lado de la pantalla.",
+            "indice": 487,
+            "inicio_s": 1061.0
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "Declara que no se puede saber y convierte la pregunta en una decisión.",
+            "indice": 505,
+            "inicio_s": 1101.0
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "El test de Turing al revés",
+          "marcador_segmentos": {
+            "indice": 618,
+            "inicio_s": 1329.0,
+            "palabras": "Bonus track"
+          },
+          "marcador_txt": {
+            "posicion": 18915,
+            "palabras": "Bonus track"
+          },
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "La tesis ya está cerrada; invierte una prueba conocida."
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "La prueba deja de medir a la máquina y mide lo que escribe el espectador.",
+            "indice": 640,
+            "inicio_s": 1373.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "iShwCkbqWyY",
+      "titulo_video": "Dejé de ver a los perros como antes por esta razón",
+      "url": "https://youtu.be/iShwCkbqWyY",
+      "decision": "complementario",
+      "motivo": "Relevo pregunta-título más claro. No es principal porque la apertura no vuelve al final y la segunda mitad depende de una sola fuente.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 1,
+        "cierre": 1
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "4070691362f19dfd932decfb3145dcf91940768d0755f15d9d2a6947d5ca4319",
+          "caracteres": 9025,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "9541e491f09ed41e723c0310d4b948e82b74cafa9f7e2b0157202c90a37e354e",
+          "cantidad": 513,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1397.1
+        },
+        "cobertura": {
+          "estado": "recortado",
+          "txt_hasta_s": 646.1,
+          "segmentos_hasta_s": 1386.4,
+          "palabras_txt": 1470,
+          "palabras_segmentos": 3433,
+          "txt_presente_en_segmentos": 0.972,
+          "segmentos_presentes_en_txt": 0.416
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 38,
+        "indice_retoma": 419,
+        "indice_respuesta": 436,
+        "segundos": [
+          106.5,
+          1120.3,
+          1175.0
+        ],
+        "resolucion": "parcial",
+        "nota": "Contesta bien la última pregunta, amor o sustento. La de la apertura se responde por acumulación y la historia inicial no vuelve en la parte final."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "El pacto milenario",
+          "marcador_segmentos": {
+            "indice": 55,
+            "inicio_s": 158.1,
+            "palabras": "Parte uno"
+          },
+          "marcador_txt": {
+            "posicion": 2035,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Qué sostiene un vínculo capaz de desafiar el instinto.",
+            "indice": 38,
+            "inicio_s": 106.5
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Pasa de un perro con nombre a la prehistoria.",
+            "indice": 56,
+            "inicio_s": 161.4
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "El lenguaje secreto entre perros y humanos",
+          "marcador_segmentos": {
+            "indice": 107,
+            "inicio_s": 309.8,
+            "palabras": "Parte dos"
+          },
+          "marcador_txt": {
+            "posicion": 4277,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Cómo logran entendernos tan a fondo.",
+            "indice": 105,
+            "inicio_s": 302.8
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Empieza por algo que el espectador ya vivió y luego entra al resonador.",
+            "indice": 109,
+            "inicio_s": 314.0
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Viaje a la mente del perro",
+          "marcador_segmentos": {
+            "indice": 173,
+            "inicio_s": 469.4,
+            "palabras": "Parte tres"
+          },
+          "marcador_txt": {
+            "posicion": 6416,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si nosotros los comprendemos a ellos y qué sienten.",
+            "indice": 170,
+            "inicio_s": 458.7
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Invierte el punto de vista: ahora se percibe desde el animal.",
+            "indice": 176,
+            "inicio_s": 475.5
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Me haces bien",
+          "marcador_segmentos": {
+            "indice": 232,
+            "inicio_s": 637.4,
+            "palabras": "Parte cuatro"
+          },
+          "marcador_txt": {
+            "posicion": 8897,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué impacto tienen ellos en nuestra vida.",
+            "indice": 231,
+            "inicio_s": 632.0
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Abre con un experimento fechado y parejas en tareas de estrés.",
+            "indice": 234,
+            "inicio_s": 641.0
+          }
+        },
+        {
+          "parte": "5",
+          "titulo": "El costo oculto de las razas",
+          "marcador_segmentos": {
+            "indice": 293,
+            "inicio_s": 791.6,
+            "palabras": "Parte cinco"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si les devolvemos lo que nos dan o les fallamos sin notarlo.",
+            "indice": 287,
+            "inicio_s": 773.5
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "El beneficio se vuelve deuda: compara la cría selectiva con el maíz.",
+            "indice": 299,
+            "inicio_s": 805.4
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "Nuestra parte del pacto milenario",
+          "marcador_segmentos": {
+            "indice": 423,
+            "inicio_s": 1138.2,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si nos aman o solo se adaptaron para obtener lo que necesitan.",
+            "indice": 419,
+            "inicio_s": 1120.3
+          },
+          "funcion_titulo": "accion",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Vuelve al resonador con otra pregunta y recupera el título de la parte 1.",
+            "indice": 424,
+            "inicio_s": 1142.4
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "El gran debate pendiente",
+          "marcador_segmentos": {
+            "indice": 469,
+            "inicio_s": 1266.6,
+            "palabras": "Bonus track"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "El cierre ya entregó la acción; abre un debate nuevo."
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "Entra al derecho: personas frente a cosas.",
+            "indice": 471,
+            "inicio_s": 1270.5
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "SFAzkUfK4OY",
+      "titulo_video": "El internet que amabas ya no existe",
+      "url": "https://youtu.be/SFAzkUfK4OY",
+      "decision": "contraejemplo",
+      "motivo": "Buenos títulos sobre una apertura sin pregunta y un cierre genérico.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 1,
+        "pregunta_titulo": 1,
+        "giro": 1,
+        "cierre": 0
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "4761482de91d01170cdb80ed1055ff3cfeb004c0d896610ba1778d9048e567cd",
+          "caracteres": 8919,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": {
+          "sha256": "80d0d76017508cac44473ff3eb034417945b68f843a0cea2f3ccf41a8f6a16a4",
+          "cantidad": 297,
+          "modelo": "whisper-1",
+          "duracion_audio_s": 1174.3
+        },
+        "cobertura": {
+          "estado": "recortado",
+          "txt_hasta_s": 615.1,
+          "segmentos_hasta_s": 1158.0,
+          "palabras_txt": 1521,
+          "palabras_segmentos": 2886,
+          "txt_presente_en_segmentos": 0.973,
+          "segmentos_presentes_en_txt": 0.513
+        }
+      },
+      "apertura": {
+        "indice_pregunta_o_promesa": 13,
+        "indice_retoma": 234,
+        "indice_respuesta": 275,
+        "segundos": [
+          61.4,
+          895.0,
+          1071.6
+        ],
+        "resolucion": "debil",
+        "nota": "La apertura no formula una pregunta. La que aparece en el minuto 14:55 recibe una respuesta general, sin decir qué cambiar."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "La fábrica de contenido basura",
+          "marcador_segmentos": {
+            "indice": 16,
+            "inicio_s": 85.7,
+            "palabras": "Parte 1"
+          },
+          "marcador_txt": {
+            "posicion": 1078,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Anuncia turbulencia sin formular qué se va a averiguar.",
+            "indice": 13,
+            "inicio_s": 61.4
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Cuenta un video viral falso con un protagonista conocido.",
+            "indice": 18,
+            "inicio_s": 89.6
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "Cuando los ojos mienten",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 2775,
+            "palabras": "Parte 2"
+          },
+          "intervalo_inferido_s": [
+            206.7,
+            216.1
+          ],
+          "nota": "Los segmentos 47 y 48 son texto inventado por el transcriptor sobre la música.",
+          "motivo_ausencia_segmentos": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Cómo saber qué es real.",
+            "indice": 45,
+            "inicio_s": 199.4
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Recuerda una regla antigua, ver para creer, y la rompe.",
+            "indice": 49,
+            "inicio_s": 216.1
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Cerebros en descomposición",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 5405,
+            "palabras": "Parte 3"
+          },
+          "intervalo_inferido_s": [
+            384.8,
+            390.8
+          ],
+          "motivo_ausencia_segmentos": "omision_del_transcriptor",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Qué le hace esa dieta a la mente.",
+            "indice": 91,
+            "inicio_s": 381.2
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Regresa a la historia de las redes contada en la apertura.",
+            "indice": 92,
+            "inicio_s": 390.8
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Probando tu propio veneno",
+          "marcador_segmentos": {
+            "indice": 126,
+            "inicio_s": 512.7,
+            "palabras": "Parte 4"
+          },
+          "marcador_txt": {
+            "posicion": 7256,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué pasó al dar esa misma dieta a una IA.",
+            "indice": 123,
+            "inicio_s": 501.7
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Experimento: la máquina también se degrada.",
+            "indice": 129,
+            "inicio_s": 518.4
+          }
+        },
+        {
+          "parte": "5",
+          "titulo": "La red fantasma",
+          "marcador_segmentos": {
+            "indice": 183,
+            "inicio_s": 715.6,
+            "palabras": "Parte 5"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué queda de la vida digital.",
+            "indice": 182,
+            "inicio_s": 709.7
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Presenta una teoría conspirativa y separa el delirio del dato.",
+            "indice": 185,
+            "inicio_s": 717.6
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "El desafío de volver al futuro",
+          "marcador_segmentos": {
+            "indice": 236,
+            "inicio_s": 899.9,
+            "palabras": "Parte final"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si estamos a tiempo de cambiar la historia.",
+            "indice": 234,
+            "inicio_s": 895.0
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "Salta a una fecha de película y a la fundación de una empresa.",
+            "indice": 237,
+            "inicio_s": 905.0
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "Lo que las máquinas jamás podrán hacer",
+          "marcador_segmentos": {
+            "indice": 276,
+            "inicio_s": 1081.9,
+            "palabras": "Bonus track"
+          },
+          "marcador_txt": null,
+          "motivo_ausencia_txt": "posterior_al_recorte",
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "La parte final ya cerró; añade un contraste."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "Enumera lo que la IA ya hace para aislar lo que no.",
+            "indice": 278,
+            "inicio_s": 1085.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "ef6zSLS9IJQ",
+      "titulo_video": "El video que me llevó 50 años hacer",
+      "url": "https://youtu.be/ef6zSLS9IJQ",
+      "decision": "contraejemplo",
+      "motivo": "Ocho partes más final: varios puentes se vuelven fórmula. Conserva un cierre simétrico valioso.",
+      "puntuacion": {
+        "integridad": 1,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 1,
+        "giro": 1,
+        "cierre": 2
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "90d2df70ddf05c0b0c12a2dd48db7d22d91c85506cdacd7491f0062a20808fe4",
+          "caracteres": 27487,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": null,
+        "cobertura": {
+          "estado": "completo_con_perdidas_en_uniones",
+          "base": "final del TXT; no hay segmentos para medir"
+        }
+      },
+      "apertura": {
+        "resolucion": "si",
+        "nota": "Abre contradiciendo un discurso de graduación y cierra con otro. Simetría clara; sin tiempos porque no hay segmentos."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "No le hagas caso a Steve Jobs",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 894,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Cómo se toman buenas decisiones y qué consejo famoso está mal."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Resume el discurso y lo contradice con los aviones que no volvieron."
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "El vértigo de no saber",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 3243,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué desafío aparece al conectar los puntos."
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "De una biografía a una sensación corporal del espectador."
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Errar es humano",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 5049,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué forma simple de decidir mejor desaprovechamos."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "La forma simple tarda: antes discute la escuela y el castigo al error."
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "El pantano de la abundancia",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 8979,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Por qué lo que parece ayudar paraliza."
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Experimento con mermeladas."
+          }
+        },
+        {
+          "parte": "5",
+          "titulo": "El estúpido que todos llevamos dentro",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 11989,
+            "palabras": "Parte 5"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Cómo lidiar con nosotros mismos."
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Del exceso de análisis a su contrario, el impulso."
+          }
+        },
+        {
+          "parte": "6",
+          "titulo": "El secreto de saber soltar a tiempo",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 14513,
+            "palabras": "Parte 6"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Cuándo dejar de pensar."
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "No trata de dejar de pensar, sino de abandonar un compromiso."
+          }
+        },
+        {
+          "parte": "7",
+          "titulo": "¿Del error se aprende?",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 17826,
+            "palabras": "Parte 7"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Cómo no repetir el error."
+          },
+          "funcion_titulo": "pregunta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Falta texto en la unión de fragmentos; no se puede describir el arranque completo."
+          }
+        },
+        {
+          "parte": "8",
+          "titulo": "La trampa de lo que pudo ser",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 19607,
+            "palabras": "Parte 8"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué errores se vuelven fantasmas."
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Elección cotidiana entre playa y montaña."
+          }
+        },
+        {
+          "parte": "final",
+          "titulo": "El poder acumulativo de las decisiones",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 21532,
+            "palabras": "Parte final"
+          },
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "No queda pregunta formulada al cerrar la parte 8."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Historia completa de un operador bancario, luego su reverso deportivo."
+          }
+        },
+        {
+          "parte": "bonus",
+          "titulo": "Las vidas que no vivimos",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 26578,
+            "palabras": "Bonus Track"
+          },
+          "puente": {
+            "tipo": "ninguna",
+            "pendiente": "La tesis ya está cerrada."
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "amplia",
+          "primer_cambio": {
+            "descripcion": "Experimento sobre arrepentimiento; el texto se corta en la unión de fragmentos."
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "TboOG4krLBg",
+      "titulo_video": "¿Cómo rompimos la magia de la música?",
+      "url": "https://youtu.be/TboOG4krLBg",
+      "decision": "descartado",
+      "motivo": "TXT recortado y sin segmentos: no permite juzgar giro final ni cierre.",
+      "puntuacion": {
+        "integridad": 0,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 1,
+        "cierre": null
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "84c31284e87a7f2f9a2b7b8cf2dc6e02f2778e015ac1721363bc918160d77402",
+          "caracteres": 8388,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": null,
+        "cobertura": {
+          "estado": "recortado",
+          "base": "final del TXT; no hay segmentos para medir"
+        }
+      },
+      "apertura": {
+        "resolucion": "no_verificable",
+        "nota": "El texto se corta en la parte 4."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "Los 8 universos musicales",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 1542,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Cuánto de lo que te gusta elegiste tú."
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Pide cinco canciones favoritas y rebobina la vida."
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "La regla de los 30 segundos",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 4386,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué tipo de canción conviene hacer."
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Un reloj invisible empieza a correr al dar play."
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "A todo o nada",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 6382,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Por qué tampoco funciona apuntar a un nicho."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Nueva regla de pago con umbral mínimo."
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Las letras quedaron chicas",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 8198,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué se mete en las palabras mismas."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Repite el estribillo de una canción para hacer oír el problema. El TXT termina aquí."
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "byBU-onlOkE",
+      "titulo_video": "Andar tan rápido te esta matando",
+      "url": "https://youtu.be/byBU-onlOkE",
+      "decision": "descartado",
+      "motivo": "TXT recortado y sin segmentos.",
+      "puntuacion": {
+        "integridad": 0,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 1,
+        "cierre": null
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "1c456422a918ce3ac0d873f9271bba58d170219164606dfdb8f852e57ef2d542",
+          "caracteres": 8865,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": null,
+        "cobertura": {
+          "estado": "recortado",
+          "base": "final del TXT; no hay segmentos para medir"
+        }
+      },
+      "apertura": {
+        "resolucion": "no_verificable",
+        "nota": "El texto se corta en la parte 4."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "La invención del apuro",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 840,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Cómo recuperar el control de la pausa."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Retrocede a antes del reloj industrial."
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "La velocidad es contagiosa",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 3129,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Qué nos empuja a acelerar."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Anécdota propia en una carrera."
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "El precio de vivir corriendo",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 4717,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué factura estamos pagando."
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Explica la alarma del cuerpo ante el peligro."
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "La mentira de la productividad",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 7867,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Por qué la tecnología que libera encadena."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Ofrece una fantasía y revela que ya ocurrió. El TXT termina aquí."
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "phQVCPNcUTQ",
+      "titulo_video": "Así tu cerebro te hace perder tiempo todos los días",
+      "url": "https://youtu.be/phQVCPNcUTQ",
+      "decision": "descartado",
+      "motivo": "TXT recortado y sin segmentos.",
+      "puntuacion": {
+        "integridad": 0,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 2,
+        "giro": 1,
+        "cierre": null
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "4821fccfc3077f9add13f94181473e8580d3a4e47825e0775db5fdd3cf531a58",
+          "caracteres": 8962,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": null,
+        "cobertura": {
+          "estado": "recortado",
+          "base": "final del TXT; no hay segmentos para medir"
+        }
+      },
+      "apertura": {
+        "resolucion": "no_verificable",
+        "nota": "El texto se corta en la parte 4."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "Las insólitas fallas de la memoria",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 1359,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si olvidar es una falla o un mecanismo para sobrevivir."
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Compara la memoria humana con una computadora."
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "La persona que olvidaba todo, pero aprendía",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 4340,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué enseña una memoria que deja de funcionar."
+          },
+          "funcion_titulo": "promete_respuesta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Un niño de 1933 se cae de una bicicleta."
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "¿Cómo decide tu cerebro qué recordar y qué borrar?",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 6223,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Cuáles son las dos reglas con que decide el cerebro."
+          },
+          "funcion_titulo": "pregunta",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Cambia la metáfora del disco duro por una aduana."
+          }
+        },
+        {
+          "parte": "4",
+          "titulo": "Los recuerdos cambian con vos",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 8592,
+            "palabras": "Parte 4"
+          },
+          "puente": {
+            "tipo": "pregunta_explicita",
+            "pendiente": "Si los hechos que te definen pasaron como los recuerdas."
+          },
+          "funcion_titulo": "tesis",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Regreso al barrio de la infancia. El TXT termina aquí."
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "rfRFwXnk660",
+      "titulo_video": "Salvá a tus hijos (estás a tiempo)",
+      "url": "https://youtu.be/rfRFwXnk660",
+      "decision": "descartado",
+      "motivo": "TXT recortado y sin segmentos. Abre con un dato sensible de salud adolescente; no reutilizar como modelo de gancho.",
+      "puntuacion": {
+        "integridad": 0,
+        "claridad_cortes": 2,
+        "pregunta_titulo": 1,
+        "giro": 2,
+        "cierre": null
+      },
+      "fuentes": {
+        "txt": {
+          "sha256": "43b13860cdcb8f7be3725adefeaa4cd9c609815fac0eb7149c7e82a2bd96cc64",
+          "caracteres": 8732,
+          "modelo": "gpt-4o-mini-transcribe"
+        },
+        "segmentos": null,
+        "cobertura": {
+          "estado": "recortado",
+          "base": "final del TXT; no hay segmentos para medir"
+        }
+      },
+      "apertura": {
+        "resolucion": "no_verificable",
+        "nota": "El texto se corta en la parte 3."
+      },
+      "partes": [
+        {
+          "parte": "1",
+          "titulo": "Una generación en crisis",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 1074,
+            "palabras": "Parte 1"
+          },
+          "puente": {
+            "tipo": "promesa",
+            "pendiente": "Qué efectos está teniendo un experimento social no elegido."
+          },
+          "funcion_titulo": "nombra_tema",
+          "relacion_con_pendiente": "ordena",
+          "primer_cambio": {
+            "descripcion": "Acumula cifras y luego pregunta qué reemplazan las pantallas."
+          }
+        },
+        {
+          "parte": "2",
+          "titulo": "La trampa del plato sin fondo",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 3886,
+            "palabras": "Parte 2"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Qué ganaron los chicos a cambio del juego."
+          },
+          "funcion_titulo": "metafora",
+          "relacion_con_pendiente": "responde",
+          "primer_cambio": {
+            "descripcion": "Experimento con un plato que se rellena solo."
+          }
+        },
+        {
+          "parte": "3",
+          "titulo": "Los adultos también estamos rotos",
+          "marcador_segmentos": null,
+          "marcador_txt": {
+            "posicion": 6589,
+            "palabras": "Parte 3"
+          },
+          "puente": {
+            "tipo": "afirmacion_puente",
+            "pendiente": "Si es un problema ajeno."
+          },
+          "funcion_titulo": "giro",
+          "relacion_con_pendiente": "desplaza",
+          "primer_cambio": {
+            "descripcion": "Interpela al espectador y prueba 30 segundos de silencio. El TXT termina aquí."
+          }
+        }
+      ]
+    }
+  ]
+}

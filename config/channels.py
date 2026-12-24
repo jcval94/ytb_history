@@ -1,9 +1,9 @@
 """Lista ampliada de canales para monitoreo de YouTube.
 
-Total: 650 canales únicos.
+Total: 693 URL únicas.
 Base original del usuario: 176 canales.
 Ampliación previa: 250 canales.
-Nueva ampliación: 224 canales adicionales.
+Ampliaciones posteriores: 267 URL adicionales (incluyen las de afinidad).
 
 Objetivo: cubrir un espectro muy amplio de YouTube: streaming, gaming, música,
 infantil/familiar, ciencia, educación, IA, tecnología, finanzas, noticias,
@@ -535,7 +535,7 @@ CHANNEL_URLS = [
     'https://www.youtube.com/@AndrewKirby',
 
     # ============================================================
-    # NUEVA AMPLIACIÓN HASTA 650
+    # NUEVA AMPLIACIÓN
     # ============================================================
     # --- Tecnología, IA y programación extra (18) ---
     'https://www.youtube.com/@Apple',
@@ -1009,8 +1009,10 @@ ORIGINAL_CHANNEL_CATEGORIES = {
 
 ORIGINAL_CHANNELS_COUNT = 176
 PREVIOUS_ADDED_CHANNELS_COUNT = 250
-NEW_ADDED_CHANNELS_COUNT = 264
-TOTAL_CHANNELS_COUNT = 690
+NEW_ADDED_CHANNELS_COUNT = 267
+TOTAL_CHANNELS_COUNT = 693
+
+assert ORIGINAL_CHANNELS_COUNT + PREVIOUS_ADDED_CHANNELS_COUNT + NEW_ADDED_CHANNELS_COUNT == TOTAL_CHANNELS_COUNT
 
 assert len(CHANNEL_URLS) == TOTAL_CHANNELS_COUNT
 assert len(CHANNEL_URLS) == len(set(url.lower().rstrip("/") for url in CHANNEL_URLS))
