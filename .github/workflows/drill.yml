@@ -1,0 +1,63 @@
+name: Drill
+on:
+  push:
+    branches: [tmp/publish-drill]
+permissions:
+  contents: read
+jobs:
+  train-model:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      bundle: ${{ steps.pack.outputs.bundle }}
+      files: ${{ steps.pack.outputs.files }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: pack
+        run: |
+          git config user.name drill && git config user.email drill@users.noreply.github.com
+          echo "bundle=ytb-registry-update-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
+          mkdir -p data/drill && echo modelo > data/drill/modelo.txt && git add data/drill
+          python scripts/ci/git_publish.py pack --id "drill-${{ github.run_id }}-${{ github.run_attempt }}" --message "Ensayo" --out build/registry_update
+          git reset -q --hard && echo bot > bot_concurrente.txt && git add bot_concurrente.txt && git commit -qm "Bot concurrente"
+          git push origin HEAD:refs/heads/tmp/publish-drill-target
+      - name: Upload model registry updates
+        if: steps.pack.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pack.outputs.bundle }}
+          path: build/registry_update
+          if-no-files-found: error
+          retention-days: 30
+
+  publish-registry:
+    needs: train-model
+    if: needs.train-model.outputs.files > 0
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Download model registry updates
+        uses: actions/download-artifact@v5
+        with:
+          name: ${{ needs.train-model.outputs.bundle }}
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
+          path: registry_update
+
+      - name: Fallo simulado en el primer intento
+        if: github.run_attempt == 1
+        run: exit 1
+
+      - name: Publish model registry updates
+        run: |
+          git config user.name "youtube-tracker-bot"
+          git config user.email "youtube-tracker-bot@users.noreply.github.com"
+          python3 scripts/ci/git_publish.py publish --bundle registry_update --branch tmp/publish-drill-target
