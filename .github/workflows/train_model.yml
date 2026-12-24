@@ -6,12 +6,14 @@ on:
     - cron: '30 10 * * 1,4'
 
 permissions:
-  contents: write
-  actions: read
+  contents: read
 
 jobs:
   train-model:
     runs-on: ubuntu-latest
+    outputs:
+      bundle: ${{ steps.pack.outputs.bundle }}
+      files: ${{ steps.pack.outputs.files }}
 
     steps:
       - name: Checkout
@@ -95,11 +97,12 @@ jobs:
             --workflow-run-id ${{ github.run_id }} \
             --artifact-dir build/model_artifact
 
-      - name: Commit and push model registry updates
+      # Desde aquí el entrenamiento ya está hecho. Se guarda lo que falta publicar para no repetirlo.
+      - name: Pack model registry updates
+        id: pack
         if: steps.train_suite.outputs.train_status == 'success'
         run: |
-          git config user.name "youtube-tracker-bot"
-          git config user.email "youtube-tracker-bot@users.noreply.github.com"
+          echo "bundle=ytb-registry-update-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
           git add data/model_registry/ data/model_reports/ \
             data/modeling/formats/ \
             data/modeling/latest_model_readiness_diagnostics.json \
@@ -108,9 +111,44 @@ jobs:
             data/modeling/latest_training_gap_report.json \
             data/modeling/latest_model_readiness_report.md \
             data/modeling/latest_model_readiness_report.html
-          if git diff --cached --quiet; then
-            echo "No registry/report changes to commit"
-            exit 0
-          fi
-          git commit -m "Update model suite registry for run ${{ github.run_id }}"
-          git push
+          python scripts/ci/git_publish.py pack \
+            --id "train-model-${{ github.run_id }}-${{ github.run_attempt }}" \
+            --message "Update model suite registry for run ${{ github.run_id }}" \
+            --out build/registry_update
+
+      - name: Upload model registry updates
+        if: steps.pack.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pack.outputs.bundle }}
+          path: build/registry_update
+          if-no-files-found: error
+          retention-days: 30
+
+  # Si falla, "Re-run failed jobs" repite solo este trabajo. Ver docs/ci/publicacion_segura.md
+  publish-registry:
+    needs: train-model
+    if: needs.train-model.outputs.files > 0
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Download model registry updates
+        uses: actions/download-artifact@v5
+        with:
+          name: ${{ needs.train-model.outputs.bundle }}
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
+          path: registry_update
+
+      - name: Publish model registry updates
+        run: |
+          git config user.name "youtube-tracker-bot"
+          git config user.email "youtube-tracker-bot@users.noreply.github.com"
+          python3 scripts/ci/git_publish.py publish --bundle registry_update --branch main
