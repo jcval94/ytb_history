@@ -1,245 +1,180 @@
 execution_date,channel_id,channel_name,videos_tracked,new_videos,total_views,total_views_delta,total_likes_delta,total_comments_delta,avg_engagement_rate,median_views_delta,top_video_id,top_video_title,top_video_views_delta,shorts_count,mid_count,long_count
-2026-05-25T12:46:56.763303+00:00,UCX6OQ3DkcsbYNE6H8uQQuVA,MrBeast,5,0,648274224,51512354,425863,4116,0.014279,8163061,QAkEMtJpq3c,"Hit The Button, Win $1,000",21364565,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCK8sQmJBp8GCxrOtXWBpyEA,Google,10,1,33287072,6500658,395,26,0.030742,2300,uW4B6ziQqvY,What is Gemini Omni?,6485442,9,1,0
-2026-05-25T12:46:56.763303+00:00,UCWsDFcIhY2DBi3GB5uykGXA,IShowSpeed,4,0,30933247,1959752,49646,758,0.039959,223675.5,bpi1C_2a-tk,"EAT THE WORLD's BIGGEST BURGER, OR GET SPANKED 💥 💥",1475588,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCGmnsW623G1r-Chmo5RB4Yw,KSI,4,0,88085856,1686213,33139,73,0.020877,191280,A_TI_Wct288,"$1 vs $50,000 Katana",1294974,4,0,0
-2026-05-25T12:46:56.763303+00:00,UC415bOPUcGSamy543abLmRA,Cleo Abram,18,0,73948738,2061728,72318,551,0.043235,46039.5,H7e43lhxd4Y,The First Ever Footage of a Giant Squid,1026636,16,2,0
-2026-05-25T12:46:56.763303+00:00,UCvCfpQXRXdJdL07pzTIA6Cw,Kai Cenat Live,26,0,77022754,3563779,64831,309,0.020311,39240.5,t5BxJhllmi4,Fanum Can't Get Over How Tall Kai Cenat Is 😭,923037,26,0,0
-2026-05-25T12:46:56.763303+00:00,UCJ5v_MCY6GNUBTO8-D3XoAg,WWE,157,3,76026532,2994318,42238,445,0.027755,2310.5,AS840hdgzsI,Montez Ford is in full-form tonight,895757,157,0,0
-2026-05-25T12:46:56.763303+00:00,UCWBWgCD4oAqT3hUeq40SCUw,Sambucha,70,2,121415329,2289016,67935,582,0.046448,5441,oW8Tb4Mpd3s,I Tested Every Zack D. Films Video,601403,70,0,0
-2026-05-25T12:46:56.763303+00:00,UCE_M8A5yxnLfW0KghEeajjw,Apple,7,0,11649514,1485002,921,0,0.012286,291280,-jripWHy4sw,Watch Molly Baz turn her new recipe into a video,476330,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCYiGq8XF7YQD00x7wAd62Zg,JuegaGerman,2,0,9646069,472653,9245,77,0.030467,236326.5,mHHiGoNqzS0,Sin Brazos Ni Piernas 🦵,438138,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCOWFKaCN-rzmYk502JFWnqg,Eze Martínez,9,0,23989783,720158,16676,1117,0.056475,14199,VNB9_9HuXfo,¿Rojo o Azul?,402663,9,0,0
-2026-05-25T12:46:56.763303+00:00,UC_x5XG1OV2P6uZZ5FSM9Ttw,Google for Developers,8,0,12255012,1403690,27,1,0.009352,154661,NkGPm95Awuo,Google I/O 2026 Developer Keynote Recap,394869,8,0,0
-2026-05-25T12:46:56.763303+00:00,UCurvRE5fGcdUgCYWgh-BDsg,DAZN Boxing,183,8,25391241,3104726,28410,1726,0.012971,2588,LQmggrwqJ4w,WOW! Anthony Joshua & Canelo REACT to Oleksandr Usyk knocking out Rico Verhoeven 🤯,387050,180,3,0
-2026-05-25T12:46:56.763303+00:00,UCrPseYLGpNygVi34QpGNqpA,Ludwig,12,1,21918898,935294,20041,108,0.02812,57156,_iQKpZvj7UQ,Maybe I shouldn't have lied to him...,378966,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCQHX6ViZmPsWiYSFAyS0a3Q,GothamChess,34,2,74175016,1860550,43180,287,0.028649,24195.5,ifXSKulXVvs,BLOCKED BY GM 💀,348212,34,0,0
-2026-05-25T12:46:56.763303+00:00,UCRijo3ddMTht_IHyNSNXpNQ,Dude Perfect,3,1,34587731,363224,3829,21,0.016979,181612,fp77qbUJJbQ,"Break The Glass, YOU LOSE",342424,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCH4BNI0-FOK2dMXoFtViWHw,Be Smart,2,0,837405,249085,8937,181,0.054159,124542.5,Z0H2lWnri10,"Wait, are octopuses building cities now?",248498,0,2,0
-2026-05-25T12:46:56.763303+00:00,UCLe_q9axMaeTbjN0hy1Z9xA,Caleb Hammer,100,3,145279946,1333124,31226,637,0.028838,3277,ob2AH2_wlqU,Military Veteran Escaping American Debt,170647,100,0,0
-2026-05-25T12:46:56.763303+00:00,UC-J-KZfRV8c13fOCkhXdLiQ,Dua Lipa,1,0,871332,151545,1743,22,0.02314,151545,I6LZ72lIVTs,Live From Mexico the concert film is out now and the album drops everywhere at midnight😭,151545,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCbCmjCuTUZos6Inko4u57UQ,Cocomelon - Nursery Rhymes,9,2,10878716,593834,4037,0,0.009172,100133,dGlonEIK7Io,A is for Apple🍎! Learn ABCs with JJ!,151044,9,0,0
-2026-05-25T12:46:56.763303+00:00,UCvgfXK4nTYKudb0rFR6noLA,UFC,62,5,11603079,405289,6987,68,0.017095,559,bN78MvnoNxQ,Carlos Prates KO's Leon Edwards #ufc,150788,58,4,0
-2026-05-25T12:46:56.763303+00:00,UCBYyJBCtCvgqA4NwtoPMwpQ,The Wild Project,7,0,3353327,162127,8795,48,0.026603,3322,WgvMTuBZ_34,Las secuelas físicas del boxeo…,132626,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCoLrcjPV5PbUrUyXq5mjc_A,MLB,152,15,12326485,379217,4602,86,0.019623,210,bjz_F0LK-88,This moment between Mookie and Shohei 🤝,119971,152,0,0
-2026-05-25T12:46:56.763303+00:00,UC52hytXteCKmuOzMViTK8_w,CdeCiencia,30,1,27048828,238110,6110,68,0.053957,1137,gM1DToU76x4,Misiles conducidos por PALOMAS,94161,30,0,0
-2026-05-25T12:46:56.763303+00:00,UCeY0bbntWzzVIaj2z3QigXg,NBC News,180,8,3862836,157973,2458,198,0.012446,24,Qix4OwbHThs,Colbert returns to late night to host public access program,93584,180,0,0
-2026-05-25T12:46:56.763303+00:00,UCY1kMZp36IQSyNx_9h4mpCg,Mark Rober,2,0,23691026,128845,1672,4,0.019269,64422.5,NnvIwG0S8WE,Tennis Ball Cannon vs Human Strength,85345,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCUyDOdBWhC1MCxEjC46d-zw,Alex Hormozi,210,8,14462320,190397,4452,50,0.033582,52.5,JZOMOId-Ip0,The  Menu  Upsell,84477,210,0,0
-2026-05-25T12:46:56.763303+00:00,UCM-GvgUy0EAZU7ZwXKLarkg,López-Dóriga,41,0,3347145,221349,3298,70,0.027701,125,RbtEUyeH2x8,¡A mí me respetas! Así puse en su lugar a Sergio Mayer,79971,41,0,0
-2026-05-25T12:46:56.763303+00:00,UCK1i2UviaXLUNrZlAFpw_jA,El Reino Infantil,5,0,2024747,171550,1039,0,0.008187,13546,3UW3HIfih5Y,Familia Granja ¿Dónde estás?  #Shorts #LaGranjaDeZenon,79449,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCiWLfSweyRNmLpgEHekhoAg,ESPN,452,50,13822445,553356,6464,286,0.015683,27,5BVosF5BtZY,MSG's celeb row is always elite 😮‍💨,75343,451,1,0
-2026-05-25T12:46:56.763303+00:00,UC36xmz34q02JYaZYKrMwXng,Nate Gentile,6,0,3391428,78452,1389,51,0.028154,961,ImKo5rVlFfI,"🤖: ""Quiero más RAM.""",73790,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCaY_-ksFSQtTGk0y1HA_3YQ,Ibai,2,0,4507016,77019,2178,16,0.067488,38509.5,G-gtlAc65-A,A Roro se le ha ido la cabeza,73436,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCjiXtODGCCulmhwypZAWSag,Jynxzi,2,0,2038909,78251,2407,11,0.027397,39125.5,dOl-IZ7uzpY,Jynxzi Gets Trolled By FAN At R6 Major 😂,72356,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCKAqou7V9FAWXpZd9xtOg3Q,Little Baby Bum - Nursery Rhymes & Kids Songs,9,1,1543327,153117,643,0,0.006285,12984,Ivjwp_sviTY,Learn Colors With LBB Train 🌈🚂 #color #train #LBB,70501,9,0,0
-2026-05-25T12:46:56.763303+00:00,UCq-Fj5jknLsUf-MWSy4_brA,T-Series,22,1,2881768,109133,2133,6,0.011036,633,_XF34f2imG0,Hindi Medium: Hum Khandani Gareeb Hain🤣 | Deepak Dobriyal | Irrfan Khan | Saba Qamar,69780,22,0,0
-2026-05-25T12:46:56.763303+00:00,UC-cnbLlplnXA4oc7rR21qzg,Lyna,2,0,7979865,92241,670,32,0.011307,46120.5,u97JbeRu8DU,Cuando le COPIAS el OUTFIT a tu AMIGO en Brookhaven Roblox,68563,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCUsm-fannqOY02PNN67C0KA,NMás,308,21,4677237,209888,1118,110,0.019075,18,46fijNFeC3g,Dan paletas de hielo a monos de Chapultepec para combatir el calor | N+,68051,253,55,0
-2026-05-25T12:46:56.763303+00:00,UCujyjxsq5FZNVnQro51zKSQ,fuslie,14,1,2141542,116655,2767,11,0.025782,2800,HC03ZrUDdEc,"""they said you sound like an owl"" 💀",67232,13,1,0
-2026-05-25T12:46:56.763303+00:00,UCKqH_9mk1waLgBiL2vT5b9g,VanossGaming,1,0,310510,61793,2363,18,0.063293,61793,H8gSnJXbVDI,Come On Down to Olive Garden,61793,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCupvZG-5ko_eiXAupbDfxWw,CNN,153,4,18728546,257024,5952,528,0.021975,186,u7COn-_TH4E,'Sold his soul': Former WH lawyer eviscerates Todd Blanche,55244,130,23,0
-2026-05-25T12:46:56.763303+00:00,UCpEhnqL0y41EpW2TvWAHD7Q,SET India,100,0,6123293,295972,3127,26,0.008749,701.5,K8DrfSlC5U8,OG Udit Ji Ne Gaya 'Ladki Badi Anjani' | Indian Idol S16 | #indianidol #musicshow #shorts,54455,79,21,0
-2026-05-25T12:46:56.763303+00:00,UCtoaZpBnrd0lhycxYJ4MNOQ,HasanAbi,3,0,1554277,99513,2399,52,0.036874,42425,Qqk7B-Yc7gc,Zohran Mamdani’s first twitch steam did not go well,52292,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCjgl7IsyBNE6bl7d5RnnFXg,Cocina con Coqui,2,0,482600,55094,1395,6,0.055462,27547,9KVznWTXLg8,Mayakeando Delicias 😋,52251,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCAOtE1V7Ots4DjM8JLlrYgg,Peppa Pig - Official Channel,10,1,2681573,182203,1586,0,0.01115,13786,Xe0tGbC6kI0,Squashpuff Shake #PeppaPig #Shorts,52075,10,0,0
-2026-05-25T12:46:56.763303+00:00,UCoz3Kpu5lv-ALhR4h9bDvcw,shroud,2,1,528643,52032,1041,14,0.015416,52032,N6jUOpkMCMg,cache turns me into a DEMON,52032,2,0,0
-2026-05-25T12:46:56.763303+00:00,UChBEbMKI1eCcejTtmI32UEw,Joshua Weissman,1,0,1179001,47077,908,18,0.015719,47077,JZy3yPf7dkc,Steak Sandwich w/@tomsegura,47077,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCu59yAFE8fM0sVNTipR4edw,Masha and The Bear,6,0,1371092,122708,1203,0,0.010663,13930,jt9uId1GzXQ,White back? No! Purple! 🐻🟣 #AprilFoolsDay #MashaAndTheBear #Shorts #mashaandthebear #kids #cartoons,42685,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCTl3QQTvqHFjurroKxexy2Q,Olympics,51,7,3281065,80774,1367,11,0.018556,243,CPBwFSBdvmE,"It's not the fall that defines you, but how you get back up and move forward. 💪",42059,51,0,0
-2026-05-25T12:46:56.763303+00:00,UCcdwLMPsaU2ezNSJU1nFoBQ,Baby Shark - Pinkfong Kids’ Songs & Stories,5,1,1877330,85854,831,0,0.008574,18958.5,3UpRdYLWPbs,What's your favorite color? 💛💗💚💙💜 #art #viral #babyshark,38062,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCYQo8CdhXD22qfwUBUw591Q,El Payaso Plim Plim,6,0,2343101,140521,0,0,0,19533,L8FsRxiGg7c,"Soy Un Pequeño Constructor, En Mi Excavadora... ¡Aquí Voy! 👷🎵 #CancionesInfantiles #PlimPlim #Shorts",36643,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCJHA_jMfCvEnv-3kRjTCQXw,Binging with Babish,5,0,679883,63617,1542,8,0.020856,1539,AtawWdAgyE8,Mozzarella sticks: upgraded!,32953,5,0,0
-2026-05-25T12:46:56.763303+00:00,UC2xjgvWb9cx5F637XjsUNxw,toycantando,6,0,956687,72366,432,0,0.009298,8749.5,jEBrYu09ta8,Mariposita 🦋 estaba en la cocina 💃🏼,31528,6,0,0
-2026-05-25T12:46:56.763303+00:00,UChqUTb7kYRX8-EiaN3XFrSQ,Reuters,308,23,2782147,64881,431,100,0.019719,11,tMXy8Ev9P9E,Turkey opposition leader calls court ouster a 'coup',31484,308,0,0
-2026-05-25T12:46:56.763303+00:00,UCoGDh1Xa3kUCpok24JN5DKA,enchufetv,9,0,2730992,55016,1483,17,0.046604,2163,qRKYM3C5kAc,Calentamiento Mortal,29800,9,0,0
-2026-05-25T12:46:56.763303+00:00,UClHVl2N3jPEbkNJVx-ItQIQ,HealthyGamerGG,24,2,1861289,71060,3246,104,0.047369,1448,bF-yc6HIDOU,Why Anorexia Is So Hard To Treat,28905,8,16,0
-2026-05-25T12:46:56.763303+00:00,UCBJycsmduvYEL83R_U4JriQ,Marques Brownlee,1,0,2432547,28051,643,3,0.029364,28051,VIE2Ri2DQJg,Why Fitbit Air Could Be Huge,28051,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC9CoOnJkIBMdeijd9qYoT_g,Ariana Grande,3,0,733933,37096,3155,69,0.163449,4847,_UQZzRBh_t4,"May 23, 2026",27446,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCafNntv_qTQB26AvbEQNHPw,Aristegui Noticias,66,2,4356526,73974,1860,112,0.02528,67.5,w0xLNwqtWgQ,Atletas indígenas mexicanos conquistan la Gran Muralla China con cinco medallas,25708,66,0,0
-2026-05-25T12:46:56.763303+00:00,UCey-eDTR5J6xU6pZ2f4guoA,Adin Live,16,2,1014574,71673,1263,41,0.026052,807.5,mkvq031hawI,Supah Hot Fire PRESSES Ray J!🤣🤣🤣🤣 #adinross #kimkardashian #rayj #supahotfire,24828,16,0,0
-2026-05-25T12:46:56.763303+00:00,UCBi2mrWuNuyYy4gbM6fU18Q,ABC News,75,5,2870067,54463,478,64,0.018333,77,MiCQa7MhkAo,"Secret Service, FBI respond to reports of 'shots fired' near White House",24346,75,0,0
-2026-05-25T12:46:56.763303+00:00,UC4NALVCmcmL5ntpV0thoH6w,LooLoo Kids - Nursery Rhymes and Children's Songs,2,0,472954,34260,353,0,0.008559,17130,pZ8pzwEDS28,Kids Learn To Share Candy 🍬 Sharing is Caring!,22997,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCpcTrCXblq78GZrTUTLWeBw,FIFA,46,2,2444801,63802,641,5,0.030787,318.5,KSBF0ElGiKE,Roberto Carlos Rockets His Only World Cup Goal #shorts #robertocarlos #brazil,22796,43,3,0
-2026-05-25T12:46:56.763303+00:00,UCnsvJeZO4RigQ898WdDNoBw,EL PAÍS,223,9,2123954,96936,975,48,0.019802,17,b-r7G5-BFjg,Así ha sido el lanzamiento del nuevo Starship con el que SpaceX aspira a llegar a la Luna #shorts,22678,121,102,0
-2026-05-25T12:46:56.763303+00:00,UC4PooiX37Pld1T8J5SYT-SQ,Good Mythical Morning,6,1,1466725,45988,1350,6,0.028681,2532,KD2SP20I2ag,There are just some things you have to do yourself 🏃,22582,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCYLNGLIzMhRTi6ZOLjAPSmw,Shakira,1,0,249314,22380,888,27,0.048465,22380,QiTWdB3WNC0,@fifa World Cup vibes 🐺⚽️,22380,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC16niRr50-MSBwiO3YDb3RA,BBC News,139,4,8436464,105251,1153,133,0.013266,106,uS2qUG6CJkA,Reporter recalls moment shots rang out at White House. #WhiteHouse #BBCNews,22148,139,0,0
-2026-05-25T12:46:56.763303+00:00,UCzYfz8uibvnB7Yc1LjePi4g,Aphmau,6,0,4140956,72364,1304,55,0.028328,11215,I8poL_Uxv8I,QUICK! HIDE!... Tutorial (Part 3),22144,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCNye-wNBqNL5ZzHSJj3l8Bg,Al Jazeera English,181,16,3475787,67179,2429,235,0.04615,26,w6UE1-kfPJ8,India’s Gen Z ‘Cockroach Party’ is going viral | AJ #shorts,21818,104,77,0
-2026-05-25T12:46:56.763303+00:00,UCXZCJLdBC09xxGZ6gcdrc6A,OpenAI,6,0,231012,22894,459,28,0.029301,169,ksfHQLmV-Fg,Personal Finance in ChatGPT,21041,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCuFFtHWoLl5fauMMD5Ww2jA,CBC News,9,1,952420,29695,585,0,0.013245,335.5,InDbkyr7qug,Carney responds to U.S. walking away from defence board with Canada,20009,9,0,0
-2026-05-25T12:46:56.763303+00:00,UCM55RjebjSevVWPnj2LEymw,viyaura,14,0,2522499,30498,921,24,0.05761,642.5,VW6AZNWQ6-s,Roblox Speed Draw but... #art #artist #drawing,19094,14,0,0
-2026-05-25T12:46:56.763303+00:00,UCFxHplbcoJK9m70c4VyTIxg,MILENIO,109,4,1823435,69603,1385,49,0.015683,25,FNp-ClAYvDE,Presidenta Sheinbaum hace gesto Six Seven con estudiantes,18734,106,3,0
-2026-05-25T12:46:56.763303+00:00,UCGXbLrVe8vnkiFv7q2vYv3w,El Mundo,413,17,4511700,133356,1448,449,0.016273,11,MEBzm2u970Y,Altercados y cargas policiales a la llegada de miembros de la Flotilla a Bilbao,18418,401,12,0
-2026-05-25T12:46:56.763303+00:00,UCTrQ7HXWRRxr7OsOtodr2_w,Channel 4 News,84,2,1893289,49661,290,57,0.014058,37,KDx7UUnz0NY,Teens' rape sentencing to be reviewed after criticism,18172,84,0,0
-2026-05-25T12:46:56.763303+00:00,UCUP6qv-_EIL0hwTsJaKYnvw,Azteca Noticias,173,5,8165166,95957,2443,302,0.028445,43,7NF-jVS-tgg,🐾 ¡HÉROES AL RESCATE! Perrito desata el pánico y paraliza la Avenida 5 de Febrero en Querétaro,17840,173,0,0
-2026-05-25T12:46:56.763303+00:00,UCUBIrDsIVzRpKsClMlSlTpQ,BBC News Mundo,22,0,1674317,37070,342,12,0.026573,195,PMuja9qaKTs,Quiso probar su Tesla Cybertruck en un lago y terminó siendo detenido,17617,20,2,0
-2026-05-25T12:46:56.763303+00:00,UCWJ2lWNubArHWmf3FIHbfcQ,NBA,243,11,21507351,211537,2341,64,0.021282,103,1GMeBPImes8,Some stars in the building 🔥,17438,243,0,0
-2026-05-25T12:46:56.763303+00:00,UC5rJaxmE3UyVz59OGxbPdAg,Noticias Robotitus ,2,0,254385,18025,395,8,0.038644,9012.5,SdBWkx6gi-s,Encuentran Extrañas Formaciones en Marte 🤯,17214,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCgFXm4TI8htWmCyJ6cVPG_A,Toys and Colors,1,0,520270,16747,191,0,0.011913,16747,s97mv7dh-xg,Ben Gets Saved by Spiderman!,16747,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC5PYHgAzJ1wLEidB58SK6Xw,Blippi - Educational Videos for Kids,9,1,1513843,96088,637,0,0.008277,10986.5,AMh2aSEdmrU,Can Cardboard turn a T-REX into Blippi 🦖🔵🟠?! DIY Makeover!,16741,9,0,0
-2026-05-25T12:46:56.763303+00:00,UCV6KDgJskWaEckne5aPA0aQ,Graham Stephan,12,1,862947,34829,578,10,0.017335,1947,d1LP0js0N18,Why I Lost Money on Robinhood...,16481,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCUHW94eEFW7hkUMVaZz4eDg,minutephysics,1,0,438216,16110,387,34,0.019075,16110,sEQvDbyFNbo,Why Driving Backwards Is So Hard,16110,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCnB5W_ZJgiDFnklejRGADxw,Pocoyó 🇪🇸 Español - Canal Oficial,1,0,73175,16029,98,0,0.007557,16029,tGcFPFQSxdA,"🤣 ¿Pocoyo hace... seis, siete? #pocoyo #67 | Pocoyo 🇪🇸 Español",16029,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCTHaNTsP7hsVgBxARZTuajw,LUZU TV,71,3,2997231,85527,2039,28,0.024622,57.5,HiYxWS3Z2XI,Alguien puede pensar en Juli? #nadiedicenada #luzutv,15731,71,0,0
-2026-05-25T12:46:56.763303+00:00,UCsN32BtMd0IoByjJRNF12cw,60 Minutes,53,0,913866,23958,489,36,0.019056,40,JUgPbv7iQY4,$800 million oil bet raises insider trading questions #shorts,15460,21,32,0
-2026-05-25T12:46:56.763303+00:00,UC2wKfjlioOCLP4xQMOWNcgg,Typical Gamer,1,0,306547,14846,523,33,0.059501,14846,IZFambTgDQA,My Biggest Announcement EVER...,14846,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCTv-XvfzLX3i4IGWAm4sbmA,LALIGA EA SPORTS,107,5,8873867,49913,906,3,0.031568,76,D95d9PUEKTo,𝐷𝑎𝑛𝑖𝑒𝑙 𝐶𝑎𝑟𝑣𝑎𝑗𝑎𝑙 𝑅𝑎𝑚𝑜𝑠🤍 La despedida de un LEYENDA.,13239,107,0,0
-2026-05-25T12:46:56.763303+00:00,UC4YImPQT-_0kCh5joATwyhw,Blippi en Español,4,0,301317,37975,251,0,0.008546,9752,EdBDy7csgQQ,A Blippi le gusta construir 🚧👷 #Videoseducativos #Blippi #Construcción,13097,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCUe6ZpY6TJ0no8jI4l2iLxw,Nick Jr.,5,0,325464,32985,314,0,0.01202,4705,gQGbmI7RbtU,chase saves a kitten that's lost at sea!,12664,5,0,0
-2026-05-25T12:46:56.763303+00:00,UChGJGhZ9SOOHvBB0Y4DOO_w,Ryan's World,14,0,1049954,47188,299,0,0.00782,2691.5,EAE0gs8l7qQ,Mommy's Secret Squishy Collection!,12292,14,0,0
-2026-05-25T12:46:56.763303+00:00,UCoookXUzPciGrEZEXmh4Jjg,Sesame Street,3,0,223158,21250,282,0,0.012603,8335,8soMsKA4lMo,Opposite Day on Sesame Street! #sesamestreet,12022,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCTkXRDQl0luXxVQrRQvWS6w,Dream,1,0,1102850,11836,527,9,0.054939,11836,G9I2qfuXIIg,Peaceful Mode...,11836,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCwd8Byi93KbnsYmCcKLExvQ,Negocios TV,151,5,3379976,48476,976,31,0.019417,38.5,TDBbxhI_Lik,¡Pánico en los despachos de la banca privada!,10891,122,29,0
-2026-05-25T12:46:56.763303+00:00,UC3IZKseVpdzPSBaWxBxundA,HYBE LABELS,30,3,6622069,68624,3389,60,0.088187,1428,V9ttgoD6fDw,LE SSERAFIM (르세라핌) 'BOOMPALA' MV TEASER 1,10612,30,0,0
-2026-05-25T12:46:56.763303+00:00,UCi7TVXyvrIwqeS9tfYD8UDA,DjMaRiiO,24,2,4080040,60296,1545,28,0.032663,1433,DvtnE2gVFVU,EL MEJOR PENALTI DE LA HISTORIA EN LA KINGS LEAGUE 😳 #djmariio #kingsleague,9960,24,0,0
-2026-05-25T12:46:56.763303+00:00,UC0QHWhjbe5fGJEPz3sVb6nw,Doctor Mike,1,0,2203247,9642,320,10,0.044482,9642,xskMnb6Z9kY,The Problem With Donating A Kidney,9642,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCXuqSBlHAE6Xw-yeJA0Tunw,Linus Tech Tips,2,0,5933208,12524,437,6,0.027175,6262,mXFKM4jzR2A,Building a PC to Beat the PS5,9424,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCaVPhFg-Ax873wvhbNitsrQ,El Robot de Platón,10,0,705606,12964,414,13,0.053396,322,pl61yDGyN9E,La Quinta Dimensión,9309,10,0,0
-2026-05-25T12:46:56.763303+00:00,UCYVinkwSX7szARULgYpvhLw,Ali-A,12,0,870349,27138,556,33,0.023489,1371,_bo1ePPKTu8,Can YOU Find It? (99% FAIL) 🔍👀,9264,12,0,0
-2026-05-25T12:46:56.763303+00:00,UC0C-w0YjGpqDXGB8IHb662A,Ed Sheeran,6,0,1439512,20041,453,17,0.042164,1291.5,kwDpOBEStIM,"Me and Martin B2B live now. One of my favourite moments on stage ever, go check it out x",9099,6,0,0
-2026-05-25T12:46:56.763303+00:00,UC52X5wxOL_s5yw0dQk7NtgA,Associated Press,230,12,2512595,44890,627,209,0.02263,20,3ocm5xf2r6M,US military conduct a rapid response exercise at the US Embassy in Venezuela,8845,225,5,0
-2026-05-25T12:46:56.763303+00:00,UCz8QaiQxApLq8sLNcszYyJw,Firstpost,179,15,4129773,72337,431,68,0.009392,33,-L0xF_O5rNE,WATCH: Eyewitness Captures Gunfire Ringing Out Near White House | Firstpost News | N18G,8747,179,0,0
-2026-05-25T12:46:56.763303+00:00,UC08mnbiC4FykqpHqbEWgFcg,ESPN Deportes,91,4,1663849,36274,2194,20,0.028914,24,ovQJoJwXhnk,Historia en las gradas: cuando el Barça Femení jugó ante 91 mil 648 espectadores 🏟️ #shorts,8497,78,13,0
-2026-05-25T12:46:56.763303+00:00,UCmObdAaNbtVVR1OkKUsdgqg,Las Recetas de MJ,5,1,163596,12635,200,2,0.031977,2120,HMyUx08Lo3A,Patatas mozárabes #shorts,8258,1,4,0
-2026-05-25T12:46:56.763303+00:00,UCA2tt9GSU2sl8rAqjlLR3mQ,GeorgeNotFound,1,0,830699,8173,233,0,0.041859,8173,XZhtfrppsqo,Minecraft Arrow Toss...,8173,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCY30JRSgfhYXA6i6xX1erWg,Smosh,4,0,439316,13526,638,2,0.053098,2354.5,zPpMjAnS6Xg,What's in the POND?,8103,3,1,0
-2026-05-25T12:46:56.763303+00:00,UC-2hhqBG5Su7s91_HmhaODQ,Fox Deportes,160,14,777989,40665,368,22,0.01335,2,geT6MI0f-HY,LA HORA DE LA VERDAD. 👀🔥 ¿Quién será el nuevo campeón de la Liga MX? ¿Pumas o Cruz Azul? #PuntoFinal,7780,160,0,0
-2026-05-25T12:46:56.763303+00:00,UCcHtke0raf8vNYLM1Hbq3Jw,Imagen Noticias,176,3,889017,25028,537,48,0.016221,9,tQDFxXzaP4E,Colaboradoras de un ministro usaron instalaciones de la SCJN para grabar comerciales | #Shorts,7615,134,42,0
-2026-05-25T12:46:56.763303+00:00,UC8p1vwvWtl6T73JiExfWs1g,CBS News,40,0,1180110,28882,276,65,0.012706,33,CWbN2ShJQL4,New UFO files include firsthand account from senior intelligence officer #shorts,7441,15,25,0
-2026-05-25T12:46:56.763303+00:00,UCF0L4jd9LcSIxsj5gKITMqQ,Jaime Higuera,342,13,4226739,61912,4312,106,0.080503,1,xlnGHxZGRlE,Escucha esto atentamente #shorts,6878,304,38,0
-2026-05-25T12:46:56.763303+00:00,UCH3h4jRKn3lJo0uORqqESPg,Acenix,2,0,365249,12622,272,12,0.039669,6311,5RDweB6uipg,El MUNDO de Minecraft Rebota 💀💀,6864,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCWxlUwW9BgGISaakjGM37aw,Valkyrae,6,1,946744,17922,441,3,0.031058,3447,R0j041PikAI,Rae’s Best Advice 😭,6446,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCqynl7rdtktKMQESdSBmE-g,Sapnap,2,0,2084726,7446,155,1,0.038025,3723,aEqsCOxrQ3Y,Minecraft Arrow Toss...,6140,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCjIA3wwhi0QjSOXAZwOXbPA,Ozuna,1,0,38543,6047,131,7,0.036349,6047,L06VJvU2JLc,Borre #MiYoDeAntes 💔🧸 #ozuna #musica #reggaeton,6047,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCoOae5nYA7VqaXzerajD0lg,Ali Abdaal,17,0,669794,14519,375,4,0.028054,181,lR6n1fCcPyc,Try walking Zoom calls,5991,17,0,0
-2026-05-25T12:46:56.763303+00:00,UCIRYBXDze5krPDzAEOxFGVA,Guardian News,12,0,207198,6883,101,49,0.012747,33,MCS3qEU7knE,Buddhist hall housing 'eternal flame' in Japan destroyed by fire,5947,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCRzPUBhXUZHclB7B5bURFXw,Eater,3,0,1259528,11282,252,7,0.026675,3046,v1HaeSCvIXw,It took 2 years to perfect the atta chicken at Ambassadors Clubhouse #shorts,5834,0,3,0
-2026-05-25T12:46:56.763303+00:00,UCEAZeUIeJs0IjQiqTCdVSIg,Yahoo Finance,38,0,429544,12825,93,6,0.012585,24,9fyjYy89DWo,Google CEO announces new AI agent Gemini Spark.,5446,38,0,0
-2026-05-25T12:46:56.763303+00:00,UCPdaxSov0mgwh77JvjQO2jQ,Man Carrying Thing,5,0,1437861,10295,412,46,0.090754,1611,QHE2QO8peRA,high gas prices when a Democrat is president vs a Republican,4923,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCv85NiROLKddHa0fBATwTzw,Victor Robles WEB,5,0,39896,4866,60,1,0.013953,12,PPyOWHTf9Xk,Cuando estas aprendiendo varios lenguajes de programación a la vez... #programador,4790,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCdNnEDbRWhanA1O8zhCn3ZA,Omar - Educación Financiera,18,1,751178,14788,485,7,0.043075,345,2ddZXIrkzb8,¿Conviene comprar un auto híbrido? #shorts #auto #finanzas #ahorro,4663,8,10,0
-2026-05-25T12:46:56.763303+00:00,UC3tNpTOHsTnkmbwztCs30sA,Northernlion,1,0,1082131,4609,120,2,0.030874,4609,Z1MoI-YdUOA,they cooked me with this one,4609,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCcgVECVN4OKV6DH1jLkqmcA,Jake Paul,7,0,1423332,12498,157,5,0.02146,1088,Kn_9qBbOT4k,Generational anthem,4572,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCVzLLZkDuFGAE2BGdBuBNBg,Bluey - Official Channel,1,0,138291,4320,76,0,0.016024,4320,uvvc3AlsV4Q,Unicorse LOVES heavy metal!🎸🦄🤘| Bluey,4320,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCDVYQ4Zhbm3S2dlz7P1GBDg,NFL,7,0,323519,10621,204,8,0.020474,960,LQjliIya77E,Get it together guys 😅,3947,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCiMhD4jzUqG-IgPzUmmytRQ,Queen Official,7,0,345186,8710,434,29,0.068363,635,anCR64AvCpY,Let us know your favourite songs from The Miracle in the comments ⬇️  #queen,3845,7,0,0
-2026-05-25T12:46:56.763303+00:00,UC55-mxUj5Nj3niXFReG44OQ,Platzi,23,0,542545,8106,63,2,0.02784,6,qz0DaT5bMRs,¿Vale la pena programar si la AI lo hace por ti?,3811,23,0,0
-2026-05-25T12:46:56.763303+00:00,UCvksjnr7kInzcIjMpJpqF2A,Little Angel: Nursery Rhymes & Kids Songs,4,0,101505,5986,31,0,0.006608,904,xYFuA5NZK_o,It's Gonna Be A Pink Day 🎶🩷 #littleangel,3608,4,0,0
-2026-05-25T12:46:56.763303+00:00,UC9vUu4vlIlMC0dHQCTvQPbg,The Money Guy Show,13,1,357394,11286,133,-13,0.014828,400,hAS8P3MRXK8,Same Investment… Wildly Different Outcome,3585,13,0,0
-2026-05-25T12:46:56.763303+00:00,UCxFACDJ98idvo9Gq9M9AQgg,Moris Dieck | Finanzas e Inversiones ,6,0,49704,3787,69,0,0.038398,10,wr2QUAS6W4c,¿No soy bueno en nada?,3513,6,0,0
-2026-05-25T12:46:56.763303+00:00,UC2iUwfYi_1FCGGqhOUNx-iA,ScreenRant,10,1,158102,4288,45,1,0.015147,55,pX4EYjN_d1Y,Fast & Furious Is Taking a Risk Before the Finale 🚗🔥 #fastandfurious,3313,10,0,0
-2026-05-25T12:46:56.763303+00:00,UCfyehHM_eo4g5JUyWmms2LA,Sorted Food,5,0,253466,7156,70,0,0.01701,859,R88EDmO3qXs,A Professional Cheese Cutter?,3280,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCtwslQPB_xJfaFuZv0OETNw,Kings League Spain,77,1,1073509,10633,126,1,0.02258,26,BsOkflHO7gg,"Nuestra porra para el Barça - Lyon 👀 (con Gerard Piqué, Bartra, los Buyer, Spursito, Perxitaa...)",3057,77,0,0
-2026-05-25T12:46:56.763303+00:00,UCbulh9WdLtEXiooRcYK7SWw,Metallica,3,0,163468,5977,148,8,0.032986,1749,o2L8JLLXAUc,Michal K. is our week two #GetTheReLoadOut winner for his smashing “Better Than You” cover!,3042,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCknLrEdhRCp1aegoMqRaCZg,DW News,37,1,634575,12450,107,21,0.021026,55,QH7wVZCOiro,Suspect dead after opening fire near White House | DW News,2994,37,0,0
-2026-05-25T12:46:56.763303+00:00,UCs8qka8tfhdc69wzXYdtZ3A,LosPolinesios,1,0,33236,2989,135,2,0.066013,2989,sHDp53XckrY,Creo que no le gusta la aventura a mamá polinesia jajaja,2989,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCDK9qD5DAQML-pzrtA7A4oA,OfflineTV,2,0,730979,4056,57,1,0.028832,2028,XCl8XOIu5qY,It smelled good btw 🙂,2830,2,0,0
-2026-05-25T12:46:56.763303+00:00,UC3IEYr87JpgBeVbbc0gP9DA,Irene Albacete,2,0,239450,5134,369,14,0.067377,2567,AubqxANZ9aI,Proteger tu mente de lo que ya no suma es la mejor decisión que puedes tomar. #inteligenciaemocional,2822,2,0,0
-2026-05-25T12:46:56.763303+00:00,UC5mQQ4Ur6oA8lsGFkvH2lyg,Noche De Chicxs,10,0,176046,2723,30,1,0.02966,1.5,2IMVKLIRwZ0,Es el roomie perfecto #chisme #comedia #podcast,2670,10,0,0
-2026-05-25T12:46:56.763303+00:00,UCGy7SkBjcIAgTiwkXEtPnYg,Andrei Jikh,6,1,171951,8140,174,8,0.024943,2050,1nJ3Drn18BY,Palantir Is Building the World’s Data Grid,2644,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCok_yhjwg4WSx3s_2Yh8ZjQ,Topes de Gama,7,1,165582,3979,113,4,0.064806,134.5,_WQytlU9E_g,Google destroza el ecosistema de Apple con Gemini Intelligence 💻,2570,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCGq-a57w-aPwyi3pW7XLiHw,The Diary Of A CEO,3,0,525961,4062,56,4,0.018667,1216,aJVHah_EAUs,MEN STRUGGLE WITH THIS,2569,3,0,0
-2026-05-25T12:46:56.763303+00:00,UC4JX40jDee_tINbkjycV4Sg,Tech With Tim,18,1,209226,5925,256,3,0.038297,28,DN-19EhBEpM,"Senior AI engineers are making $400,000 plus in total compensation right now 🤯",2492,17,1,0
-2026-05-25T12:46:56.763303+00:00,UChl76B7zqfMcNzfMi9vJruw,Mizkif,2,0,19138,2521,25,3,0.01433,1260.5,Wcm3X-JbI88,They grew up so fast 😭,2314,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCCEmjNPpJYhGDgaEqeeA4HA,TheGrefg,4,0,1223947,4312,103,1,0.031097,863.5,Az7HwLCX_2o,?????,2232,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCP7jMXSY2xbc3KCAE0MHQ-A,Google DeepMind,2,0,32284,2376,41,1,0.03094,1188,EF1BFaNZN9U,"SynthID, our imperceptible watermark for AI-generated content, is expanding to more partners.",2191,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCMmaBzfCCwZ2KqaBJjkj0fw,Kings and Generals,1,0,92064,2094,51,27,0.032152,2094,9MF9mPaFTn0,Ukraine Under Mongol Control The Forgotten Century #history #ukraine #shorts,2094,0,1,0
-2026-05-25T12:46:56.763303+00:00,UC9MAhZQQd9egwWCxrwSIsJQ,HISTORY,19,2,230982,6852,143,7,0.028059,119,FPACJWcTOmk,Winston Churchill Warns His Country | World War II With Tom Hanks | #Shorts,2066,6,13,0
-2026-05-25T12:46:56.763303+00:00,UCwIWAbIeu0xI0ReKWOcw3eg,Unspeakable,1,0,31794,1969,43,2,0.039127,1969,t3ftrRvYO8w,"We used @AdobeFirefly to plan, shoot, and finish this video faster! Check it out! #adobepartner",1969,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC7DdEm33SyaTDtWYGO2CwdA,Physics Girl,2,0,1684862,2445,45,0,0.03534,1222.5,4s9LuOSR3Q4,What would happen if the Sun dissapeared?,1954,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCqLiW00gUvXG0J5vlZZNJ1g,FranqitoM,1,0,922548,1940,58,0,0.059266,1940,U5l0Z8T4tCk,Spotify ?,1940,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC1viRct91s1a3Z5yvk7FJXw,Diego Ruzzarin,2,1,349268,1746,108,-9,0.069716,1746,ArA_8v8LTfY,"hay una CRISIS en China, ¡todo mundo tiene casa propia!",1746,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCP15FVAA2UL-QOcGhy7-ezA,EDteam,9,0,163886,4351,268,5,0.059328,26,nwjFG7GGEKc,Ya se acabó el hype de la IA,1663,5,4,0
-2026-05-25T12:46:56.763303+00:00,UCoMdktPbSTixAyNGwb-UYkQ,Sky News,29,0,846330,4455,44,2,0.011055,41,WC0BhEZQ1Ps,UK enjoys bank holiday heatwave,1625,24,5,0
-2026-05-25T12:46:56.763303+00:00,UCQX_MZRCaluNKxkywkLEgfA,Date un Vlog,5,0,2839371,3933,140,2,0.051815,677,SRq2k75uLVo,Trump desclasifica informes del FBI sobre... extraterrestres,1603,0,5,0
-2026-05-25T12:46:56.763303+00:00,UCHhYXsLBEVVnbvsq57n1MTQ,The AI Advantage,4,0,45299,2263,56,1,0.020651,320.5,F8LuVrMKRgU,Claude for Small Businesses Explained,1518,4,0,0
-2026-05-25T12:46:56.763303+00:00,UC06rPIABrthG0hwLTVhINLA,ElMariana,2,0,40533,2431,197,4,0.148632,1215.5,aAARShZgKfs,EL MAYOR SUSTO DE MI VIDA 💀,1489,2,0,0
-2026-05-25T12:46:56.763303+00:00,UClLLRs_mFTsNT5U-DqTYAGg,La Vanguardia,93,1,627001,6897,59,-49,0.019145,4.5,Ve80rLDwIy8,Rosalía sube al olimpo musical tras recibir el Ivors de Compositora Internacional del Año,1448,93,0,0
-2026-05-25T12:46:56.763303+00:00,UCHnyfMqiRRG1u-2MsSQLbXA,Veritasium,1,0,1101141,1420,10,0,0.020045,1420,iRach9lpIlg,Wombats Poop Cubes,1420,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC52kszkc08-acFOuogFl5jw,Tibees,4,0,132733,2644,92,0,0.062496,553,ms2TUal9xmI,New book alert 🚨,1394,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCtqOng3GVhQVu1Gl-3UlyAQ,Christian Nodal,2,0,24540,2391,52,3,0.051483,1195.5,xPPWlHEfLR0,Serías tú la que con el puesto se quedaría ❤️‍🔥,1344,2,0,0
-2026-05-25T12:46:56.763303+00:00,UC5PwIMtLiIBCBhsu8f_-6UQ,Santiago Bilinkis,128,0,10584482,4342,137,1,0.040893,1,rok3xsLD5ek,Tu cerebro cree que conoce a los famosos,1309,127,1,0
-2026-05-25T12:46:56.763303+00:00,UC6n8I1UDTKP1IWjQMg6_TwA,The B1M,2,0,94702,1406,28,1,0.02358,703,GDKYXgIvsis,Toronto's $27BN Subway GAMBLE,1269,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCYUQQgogVeQY8cMQamhHJcg,CinemaSins,17,1,402196,1658,40,0,0.013039,37.5,dNqZwZOunks,"They got ""screaming goat"" instead...#apex #cinemasins",1218,17,0,0
-2026-05-25T12:46:56.763303+00:00,UCFJJziTVsiIVSyRKvXHX37g,Canticos - Bilingual Nursery Rhymes & Kids Songs,9,0,80560,6119,28,0,0.008271,593,FDMd7r3ikB8,Brush Your Teeth! 🪥Good Hygiene Habits Nursery Rhymes & Kids Songs @canticosworld,1174,9,0,0
-2026-05-25T12:46:56.763303+00:00,UCq2otJm7A6jGGcGFEks0HVw,Se Regalan Dudas Podcast,7,0,55004,1767,32,1,0.027264,80,1WZxPuofYqE,"Puedo sola, pero ya no quiero sola.",987,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCkJEpR7JmS36tajD34Gp4VA,Psych2Go,1,0,23609,937,27,1,0.048033,937,qzsdeNEMtFw,Why You Can't Stop Overthinking (Let's Figure It Out Together),937,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCpuqYFKLkcEryEieomiAv3Q,Therapy in a Nutshell,1,0,8887,921,9,0,0.028919,921,_Fj0kjyX9xQ,Setting Boundaries with Emotionally Immature People,921,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCzKnSeOq30zVvgosDFlne5g,Finect - Invertir mejor,12,0,22677,1405,14,-1,0.016458,21.5,aBZjD6ICPIM,¿Por qué los FONDOS son el mejor instrumento de INVERSIÓN? 📈🏆 | Finect,917,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCB34YbuG6ThXJzJsDAII5Dw,math2me,6,0,40285,2597,95,7,0.026547,432,VpB9VoD6ocE,9 gráficas que debes dominar si estudias una ingenieria #matematicas,902,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCWn_0MmgojB711LFX-jaCDQ,El Rincón Del Dev,12,0,73399,2310,105,2,0.052713,20,pm7bHCvM12E,Empieza siempre por el mobile ✌🏻 #desarrolloweb #programacion,852,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCwd_qoS94df5orGoPLPnsxQ,Franco Pisso,10,0,332035,3323,186,3,0.063459,183,3lb8-UX829U,No es algo tuyo…,824,10,0,0
-2026-05-25T12:46:56.763303+00:00,UCX16cLWl6dCjlZMgUBxgGkA,CuriosaMente,2,0,135761,1556,109,2,0.118651,778,WRet-v_byD8,¿Ojos sanpaku?,816,0,2,0
-2026-05-25T12:46:56.763303+00:00,UC8butISFwT-Wl7EV0hUK0BQ,freeCodeCamp.org,13,2,76608,1237,24,1,0.011582,31,V9q-XvAwJQY,Why understanding key ML concepts really helps you use LLMs more effectively,771,13,0,0
-2026-05-25T12:46:56.763303+00:00,UCucNB6GOncGkTMB55ZrjYvg,Recetas de Esbieta,5,2,79165,1466,34,0,0.027528,657,mkUGesjgU8k,Cómo conservar el bizcocho para que no se seque,717,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCTJXx9onKH6g4cWHS9pLqsQ,El HuffPost,24,1,285818,2396,24,12,0.023895,12,dVwBnvUWHY8,"Jordi Wild: ""Los cánticos que insultan a Pedro Sánchez son libertad de expresión""",649,24,0,0
-2026-05-25T12:46:56.763303+00:00,UCeiYXex_fwgYDonaTcSIk6w,MinuteEarth,1,0,18974,646,1,0,0.041952,646,CpK4PxPOITQ,These bioluminescent creatures are giving ✨glow✨,646,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCddn8dUxYdgJz3Qr5mjADtA,NutritionFacts.org,5,0,34398,813,40,0,0.064218,60,LIrqDNMl4SE,Black Bean Burgers  #dailydozen #healthyfood #easyhealthymeals,637,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCBHcMCGaiJhv-ESTcWGJPcw,NVIDIA Developer,1,0,22863,635,10,1,0.014696,635,pUo8RdgtYI0,Jensen Huang on What Makes NVIDIA's Architecture Unique,635,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC2UXDak6o7rBm23k3Vv5dww,Tina Huang,7,0,146377,1142,29,0,0.030326,83,qYbPJ-pY3kA,Brutally Honest AI Advice,597,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCx2Y_55MBCq3lkc3aOtmAiw,profesor10demates,1,0,4823,577,47,0,0.079826,577,hXlbLhQ7GSo,PAU 2026 ¿ Cuál es el ejercicio de matemáticas que más veces ha caído en selectividad?,577,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCEQXxiYxNZbym9Fad7-n2Lg,Doctor Fisión,4,0,183606,707,32,0,0.063641,75.5,jFZPpkVszCg,ESTE ES EL MAPA 3D MÁS GRANDE DEL UNIVERSO 🌌,537,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCcyq283he07B7_KUX07mmtA,Business Insider,2,0,9515,535,8,1,0.012675,267.5,SShkU-d5HrQ,Is AI poised to become conscious? A former #OpenAI researcher explains. #AIagents #superintelligence,512,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCtT7zEoC9-HNyLYb8cYWoww,Ale Marin,64,0,155164,2398,60,2,0.032247,4,UwH_Eqkuv40,La parte más humana de Coscu 💔,495,62,2,0
-2026-05-25T12:46:56.763303+00:00,UCaO6TYtlC8U5ttz62hTrZgg,JYP Entertainment,4,0,1194108,1534,75,5,0.097116,384.5,KpUycVAiDSM,ITZY “Motto” M/V TEASER 2,468,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCmE44gpkHmf5bKIVTPSwxnQ,Judith Tiral,4,0,75973,602,10,0,0.024414,66,ipIOj3KS3JU,¿CLASES de PARTO estando EMBARAZADO?,444,4,0,0
-2026-05-25T12:46:56.763303+00:00,UCX9NJ471o7Wie1DQe94RVIg,Fazt,2,0,36560,420,13,0,0.0426,210,viIPFFEXphk,¿Un desarrollador trabajando 24/7? Ya existe #openclaw,418,1,1,0
-2026-05-25T12:46:56.763303+00:00,UCjSVqRtdOsxQDss_pJpp_Yg,COMPUESTOS Podcast,22,0,104591,830,43,1,0.042356,1,7Gzxk3_8A7A,¿Cuánto Paga Spotify? 💵 #Compuestos #AndresGarza #Karlo #Spotify,415,22,0,0
-2026-05-25T12:46:56.763303+00:00,UC6ZFN9Tx6xh-skXCuRHCDpQ,PBS NewsHour,23,0,242602,1384,25,0,0.023673,15,eA16KBomOdw,Woman gets 42-year fraud sentence for COVID-19 scheme,385,21,2,0
-2026-05-25T12:46:56.763303+00:00,UC9WGON3pXofvE958Uq3Lw3Q,Éxito Financiero — Finanzas Personales Y Educación,2,0,7020,458,14,1,0.043887,229,s_FM2PbYKxg,Reglas Para Usar La Tarjeta De Crédito Inteligentemente,384,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCzR-rom72PHN9Zg7RML9EbA,PBS Eons,2,0,158414,436,10,0,0.037339,218,Re9uBHP_Aqo,Did this ancient mole go on an adventure?,357,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCeLHszkByNZtPKcaVXOCOQQ,Post Malone,1,0,52145,345,4,35,0.055729,345,c9m0zR0_h4k,I’m heading to Nashville on June 30th and I want to bring one of you with me 🍻 meetpostmalone.com,345,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCLXo7UDZvByw2ixzpQCufnA,Vox,3,0,150490,470,3,0,0.034621,108,cf48eRXPRYE,The Republican party and psychedelics,335,1,2,0
-2026-05-25T12:46:56.763303+00:00,UCPQ2dheMajZPnIleYZHzblg,Pablo Gil Trader,6,1,58195,697,26,0,0.032919,181,wD4xDXf0YRc,La década MÁS importante de NUESTRAS VIDAS,304,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCcAd5Np7fO8SeejB1FVKcYw,Best Ever Food Review Show,1,0,44690,283,6,0,0.017968,283,SOwAtRoJyAc,BEFRS Won A Webby Award!! 🏆,283,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCl5-lvQyfILb-l2abPk4Ntg,Inteligencia Artificial,86,0,893666,1917,44,1,0.028193,3,Prr18frJAKs,👉🏻 Te dejo el link para apuntarte al Curso GRATIS de IA fijado en los comentarios de este vídeo.,270,86,0,0
-2026-05-25T12:46:56.763303+00:00,UCEf_Bc-KVd7onSeifS3py9g,SMTOWN,1,0,53762,241,10,1,0.147539,241,294X5o83_Ic,TAEYONG 태용 'WYLD' MV Teaser,241,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC30ajuhy8cViP2DiM1QLjmg,98grados,6,0,104581,257,15,0,0.07757,4,jMYbCJxA-x0,He automatizado mi trabajo. Es un camino de ida #ia #claude #make #ai,234,6,0,0
-2026-05-25T12:46:56.763303+00:00,UC3gWLlG7mTnOS5KW9aM9fZQ,Roier,1,0,4659,233,24,0,0.131359,233,z6w1FF4-Vho,Por qué los pingüinos NO deberían volar?...,233,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCvQECJukTDE2i6aCoMnS-Vg,Big Think,1,0,15340,229,6,0,0.02751,229,xitFlW5HhLM,How do I know if I have childhood trauma? | Nicole Lepera,229,1,0,0
-2026-05-25T12:46:56.763303+00:00,UChhw6DlKKTQ9mYSpTfXUYqA,Starter Story,8,1,179480,619,12,0,0.025717,64,K5yJobNciYQ,"To the outside world, it's really boring... But it makes $60K a month 😳",220,8,0,0
-2026-05-25T12:46:56.763303+00:00,UCoXtmmnLCbXDiSo8GxsmOzA,La gata de Schrödinger,1,0,86045,201,4,0,0.039991,201,EJBfmLrc-iw,¿Esto es lo que ven los niños ahora?,201,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCS0lmlVIYVz2qeWlZ_ynIWg,AJ+ Español,6,1,83324,367,35,6,0.116067,65,Va4VzBispnA,Soldados israelíes m*tan a chico que protegía ovejas,152,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCMsgXPD3wzzt8RxHJmXH7hQ,Cartoon Network,1,0,12453,151,1,0,0.03196,151,NC_Eo4HEpC0,You know who else can build a hovercraft? 🐦🦝✈️,151,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCBVjMGOIkavEAhyqpxJ73Dw,Maroon 5,1,0,23013,135,-1,0,0.033633,135,FshjwEAJk88,Need tour right now…🎥 @bootswallace,135,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC71VTsUKOsh6QEGnzaa2KuQ,Rankia,1,0,6055,132,1,0,0.019653,132,NFHfriGAHo8,"Trade Republic sube al 3,04% TAE",132,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCYZLVhSSwdBllvn4tw5a4uQ,Rob Paper Sheet,2,0,91962,162,5,0,0.051245,81,-6t20SnbOyc,"Un buen clasista no es aquel que juzga, es que el describe la realidad.",131,2,0,0
-2026-05-25T12:46:56.763303+00:00,UC6RTPEfYFMcb0-HLLMEpLdw,Caja de Peliculas,1,0,17444,131,3,0,0.063518,131,SdCa5nTCtxw,Le PAGARON por CADA PIQUETE de ABEJA 🐝💸 #Shorts #Viral #Peliculas #Terror #Datos,131,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCDOSaJ0pnglwzfkR6fYbisA,Luis Mi Negocios,1,0,77307,113,8,0,0.069981,113,6CyjL4X8e7g,Estas PALABRAS destruyen la MENTALIDAD FINANCIERA de tus HIJOS,113,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC9mrBfjgyOsqJ0J-zw7kZLQ,Atherion,12,0,66907,297,22,0,0.087803,8.5,TUUUOn3X7yQ,¿cuántas veces al día ves a esos pequeños “flotantes”?,110,12,0,0
-2026-05-25T12:46:56.763303+00:00,UCt-k6JwNWHMXDBGm9IYHdsg,J Balvin,1,0,9844,105,2,0,0.028545,105,OI5z9S48LlI,OSCAR MAYDON en la casa #cdmx,105,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC4FHiPgS1KXkUMx3dxBUtPg,HolaMundo,7,0,83241,160,5,0,0.04039,11,Ocx5uE7vjIw,¿se puede programar con agentes con 32GB de RAM?,102,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCC552Sd-3nyi_tk2BudLUzA,AsapSCIENCE,1,0,57253,98,3,0,0.03378,98,MKL0tk-3UM8,Send this to a dad you know,98,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCrsyfsHNdpB5U_FHENCuB2A,El Cubil de Peter,1,0,87727,97,4,0,0.030116,97,jZVixFS9WlM,Encuentran DIENTE de NEANDERTAL que deja DESCONCERTADOS a los arqueologos #shorts,97,0,1,0
-2026-05-25T12:46:56.763303+00:00,UCyM-2pRapEv6V2q7UNO9icg,Emprende Aprendiendo,19,0,1009912,324,7,0,0.027125,8,pwcrn5bdr9c,Se hizo millonaria reinventando la ropa de gimnasio,94,19,0,0
-2026-05-25T12:46:56.763303+00:00,UCyJbb85EUgWjl38GcF236Jg,Eva Maria Beristain,2,0,268867,166,2,1,0.026271,83,nZ4JI34_Q_g,Bts en México: de quién es culpa que haya sucedido esto?,86,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCvPGx8qh8AkrFZW06tESvaA,Dot Dager,5,0,51217,160,0,0,0.051897,12,vtjFXdFGkBc,DE CHULO AL PROGRAMADOR #dev #programacion,86,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCEK0oX3X2yK9y27khCsrNKg,Mis Propias Finanzas,25,0,68170,210,13,0,0.038341,2,Ly59C5yFw7k,Solo quedan 5 días para que puedas ser parte de nuestro mejor programa de inversiones,85,25,0,0
-2026-05-25T12:46:56.763303+00:00,UCShHFwKyhcDo3g7hr4f1R8A,World Science Festival,3,0,39637,156,4,0,0.013224,57,bY8RFbMbI4c,"Gary Marcus explains the “Eliza Effect."" #worldsciencefestival #briangreene #garymarcus",65,3,0,0
-2026-05-25T12:46:56.763303+00:00,UC04FyDIvYXNecpbG8gyOw4A,Meta,3,1,8496,116,2,0,0.016985,58,pUbyqNTt2AY,Flower or Weed,62,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCLv7Gzc3VTO6ggFlXY0sOyw,Harvard University,1,0,11898,61,2,0,0.010758,61,00NnpBvip98,Goat Yoga at HMS,61,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCb8GKeOvI7WsFUkB4UVAeXA,Cordura Artificial,1,0,25330,48,1,0,0.077971,48,0SSctcuOy0o,Mi nuevo lector de E-books #productividad #libros #lectura #tecnologia,48,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCHMSzZaVrEjK35aYK3J7Htw,Pequeño Cerdo Capitalista,7,0,28022,54,4,0,0.047356,1,9k1kCrLQDG0,Evita estos desastres financieros antes de que sea tarde 📉 #finanzaspersonales #shorts,46,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCW39zufHfsuGgpLviKh297Q,DW Documentary,2,1,11947,45,1,0,0.018093,45,5ryzfpKwm18,The impact of color | DW Documentary,45,2,0,0
-2026-05-25T12:46:56.763303+00:00,UCtu2BCnJoFGRBOuIh570QWw,Sodapoppin,1,0,18571,42,1,0,0.014,42,3COUSQteLGE,Katchii Gives Poor People Advice,42,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCsMica-v34Irf9KVTh6xx-g,Microsoft Developer,7,0,7832,122,4,0,0.017167,5,AX4Axl52uBQ,"Official trailer for POSETTE: An Event for Postgres 2026, a free & virtual developer conference",41,7,0,0
-2026-05-25T12:46:56.763303+00:00,UCK7tptUDHh-RYDsdxO1-5QQ,The Wall Street Journal,1,0,13619,36,0,0,0.011822,36,MrIW-XUFbjo,The Best Way to Pass Down Wealth to Your Kids,36,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCOvzFyIAr32yspwxx77BHcQ,Rob Paper Clips,1,0,14578,27,2,0,0.051928,27,3skIuC1lP00,"Las mujeres tienen pepino… y están guangas, según esta fan del temach",27,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCLXRGxAzeaLDGaOphqapzmg,codigofacilito,6,0,6645,75,3,0,0.014215,11,_lmVqFKEApw,¡La feria de cursos gratis continúa y aún puedes coleccionar tus propias cartas! 🆓🔥,27,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCt7k7y_xTkkc1Jeh7cdAjDQ,SinEmbargo Al Aire,1,0,12997,22,0,0,0.069555,22,mm4ASkDweTg,Detienen en EU a exsecretario de Seguridad de Sinaloa,22,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCHhfu5p0zydyM-_nw3IJvig,Urban Tecno,1,0,2797,21,0,0,0.033965,21,met02sYUMm8,FitBit Air Unboxing!! 📦,21,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCm5iBOcQ0GET_2FqFI61QDA,Cara Nicole,3,0,27287,27,1,0,0.051692,12,2MInIAO3bFA,Little changes can turn into big savings 💸,13,3,0,0
-2026-05-25T12:46:56.763303+00:00,UCtoo4_P6ilCj7jwa4FmA5lQ,Soy Dalto,1,0,11918,11,1,0,0.062762,11,s2NSwy8xraQ,Con ESTO tu vida podria ser MÁS FÁCIL,11,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCUXLlsi8mQeP0TvGbmSn8iw,Sopitas,5,0,14167,20,1,0,0.027767,3,wWMeZv4-6Dk,Ver futbol con botanita está bien… pero hacerlo con el postre perfecto suena todavía mejor. 🍮⚽,11,5,0,0
-2026-05-25T12:46:56.763303+00:00,UCBBWpss2iXVXtTzl7-4eWbg,Jessica Fernández García,1,0,5952,10,0,0,0.030242,10,sHXJob_Yxmw,Escúchalo completo en Más Allá del Rosa en YouTube,10,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCdfnfXWCGkBAx2cN2l-4u2w,Semo Historia,6,0,11069,37,0,0,0.049975,6,ylIZ2D5Td4I,Ciudad Esponja en CDMX  ¿Se está haciendo algo?,8,6,0,0
-2026-05-25T12:46:56.763303+00:00,UCqaOSuXiGdnuoqXBda-XD2A,Canal Once,4,0,5952,14,0,0,0.020584,2.5,8fEH7IlbD3Q,Brasil vs Francia [Francia 1998] - Contrincantes,7,4,0,0
-2026-05-25T12:46:56.763303+00:00,UChXKjLEzAB1K7EZQey7Fm1Q,Pokimane,1,0,32566,6,0,0,0.057821,6,embu3gLFECI,im flying my friends out for my birthday…,6,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCiqJoWIT-vm-hJoXilFGiUQ,Inversión Inteligente - Alain Cortés,15,0,11760,3,0,0,0.024804,0,tLlucpJbi5E,La retención de ISR en tus ganancias de Revolut,2,15,0,0
-2026-05-25T12:46:56.763303+00:00,UCP7PV59jal4PobLeo5cSG_Q,Santiago Amat,4,0,5659,2,0,0,0.042395,0.5,sPHe-L95K0o,Estrategia Gaps Tesla,1,4,0,0
-2026-05-25T12:46:56.763303+00:00,UC4QZ_LsYcvcq7qOsOhpAX4A,ColdFusion,1,1,3693,0,0,0,0.027078,,,,,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCF1fG3gT44nGTPU2sVLoFWg,Patrick (H) Willems,1,1,21553,0,0,0,0.04199,,,,,1,0,0
-2026-05-25T12:46:56.763303+00:00,UC_wSuaxwUYsJOBZDWwHIQZg,QuarterJade,1,1,36545,0,0,0,0.032727,,,,,1,0,0
-2026-05-25T12:46:56.763303+00:00,UCk8GzjMOrta8yxDcKfylJYw,✿ Kids Diana Show,3,3,625251,0,0,0,0.009741,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCHnyfMqiRRG1u-2MsSQLbXA,Veritasium,10,0,127220823,13670826,203807,2258,0.025876,164285,itSkBESLZeY,What happens if you cut the green rope?,5852502,8,2,0
+2026-12-25T16:39:49.605826+00:00,UC5PwIMtLiIBCBhsu8f_-6UQ,Santiago Bilinkis,148,0,12650511,60666,555,-61,0.039539,63.5,xoZlPwksaWw,El lado oscuro de la fama,9418,147,1,0
+2026-12-25T16:39:49.605826+00:00,UCti03qHTTTuFIKGhfgzIyEA,Alan Flores,3,0,1938852,4617,-97,-1,0.03216,756,gYF-PybXavg,Los Perros De Raza...  #perro #pets #pastoralemán,3582,3,0,0
+2026-12-25T16:39:49.605826+00:00,UC_JilJOwGV6UBVyj2s_iZHg,NO Es Posible ,36,0,1141409,1909,-76,-17,0.030837,13.5,oM10FZ0_ADE,"Por qué EE.UU. declaró a un profesor de Harvard ""el hombre más peligroso"" 😳",852,33,3,0
+2026-12-25T16:39:49.605826+00:00,UCEK0oX3X2yK9y27khCsrNKg,Mis Propias Finanzas,4,4,2018,0,0,0,0.038459,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCvzk_MwdXD6jQa4Se-6B9ZQ,Adrià Solà Pastor,2,2,83361,0,0,0,0.052047,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCxFACDJ98idvo9Gq9M9AQgg,Moris Dieck | Finanzas e Inversiones ,4,4,15944,0,0,0,0.026059,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCDOSaJ0pnglwzfkR6fYbisA,Luis Mi Negocios,5,5,33949,0,0,0,0.06954,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCHMSzZaVrEjK35aYK3J7Htw,Pequeño Cerdo Capitalista,1,1,512,0,0,0,0.046875,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCUyDOdBWhC1MCxEjC46d-zw,Alex Hormozi,11,11,157011,0,0,0,0.042062,,,,,11,0,0
+2026-12-25T16:39:49.605826+00:00,UCLe_q9axMaeTbjN0hy1Z9xA,Caleb Hammer,21,21,11383879,0,0,0,0.022846,,,,,21,0,0
+2026-12-25T16:39:49.605826+00:00,UChhw6DlKKTQ9mYSpTfXUYqA,Starter Story,4,4,15760,0,0,0,0.032171,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCF0L4jd9LcSIxsj5gKITMqQ,Jaime Higuera,105,105,120126,0,0,0,0.096888,,,,,101,4,0
+2026-12-25T16:39:49.605826+00:00,UCdNnEDbRWhanA1O8zhCn3ZA,Omar - Educación Financiera,1,1,26364,0,0,0,0.041344,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCl5-lvQyfILb-l2abPk4Ntg,Inteligencia Artificial,12,12,42395,0,0,0,0.029585,,,,,12,0,0
+2026-12-25T16:39:49.605826+00:00,UC55-mxUj5Nj3niXFReG44OQ,Platzi,6,6,26100,0,0,0,0.01847,,,,,6,0,0
+2026-12-25T16:39:49.605826+00:00,UCvPGx8qh8AkrFZW06tESvaA,Dot Dager,8,8,118965,0,0,0,0.045464,,,,,8,0,0
+2026-12-25T16:39:49.605826+00:00,UCWn_0MmgojB711LFX-jaCDQ,El Rincón Del Dev,1,1,3111,0,0,0,0.031823,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCX9NJ471o7Wie1DQe94RVIg,Fazt,7,7,76992,0,0,0,0.05172,,,,,0,7,0
+2026-12-25T16:39:49.605826+00:00,UCEQXxiYxNZbym9Fad7-n2Lg,Doctor Fisión,3,3,115536,0,0,0,0.08805,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UC52hytXteCKmuOzMViTK8_w,CdeCiencia,5,5,1106266,0,0,0,0.03484,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UC7DdEm33SyaTDtWYGO2CwdA,Physics Girl,1,1,40015,0,0,0,0.059703,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCbfYPyITQ-7l4upoX8nvctg,Two Minute Papers,2,2,16737,0,0,0,0.015401,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCR1IuLEqb6UEA_zQ81kwXfg,Real Engineering,1,1,120116,0,0,0,0.012954,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UC415bOPUcGSamy543abLmRA,Cleo Abram,1,1,291949,0,0,0,0.035688,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCQHX6ViZmPsWiYSFAyS0a3Q,GothamChess,7,7,34926974,0,0,0,0.02732,,,,,7,0,0
+2026-12-25T16:39:49.605826+00:00,UCwd_qoS94df5orGoPLPnsxQ,Franco Pisso,12,12,180551,0,0,0,0.0753,,,,,12,0,0
+2026-12-25T16:39:49.605826+00:00,UCM55RjebjSevVWPnj2LEymw,viyaura,1,1,86831,0,0,0,0.031625,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCOWFKaCN-rzmYk502JFWnqg,Eze Martínez,2,2,587686,0,0,0,0.072312,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCQX_MZRCaluNKxkywkLEgfA,Date un Vlog,1,1,89562,0,0,0,0.051942,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCDupeqPlIEnjmtPmUEvgvLg,Antonio García Villarán,1,1,5825,0,0,0,0.059914,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCw7Bz6EHxlnOoBUBlJZCWCw,Te lo resumo,1,1,141346,0,0,0,0.036662,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCoOae5nYA7VqaXzerajD0lg,Ali Abdaal,5,5,43591,0,0,0,0.044647,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UC5mQQ4Ur6oA8lsGFkvH2lyg,Noche De Chicxs,4,4,8301,0,0,0,0.038003,,,,,2,2,0
+2026-12-25T16:39:49.605826+00:00,UCWBWgCD4oAqT3hUeq40SCUw,Sambucha,14,14,7795786,0,0,0,0.038456,,,,,14,0,0
+2026-12-25T16:39:49.605826+00:00,UCzKnSeOq30zVvgosDFlne5g,Finect - Invertir mejor,2,2,1494,0,0,0,0.027499,,,,,1,1,0
+2026-12-25T16:39:49.605826+00:00,UCPQ2dheMajZPnIleYZHzblg,Pablo Gil Trader,2,2,5387,0,0,0,0.019083,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCwd8Byi93KbnsYmCcKLExvQ,Negocios TV,25,25,1419218,0,0,0,0.010731,,,,,25,0,0
+2026-12-25T16:39:49.605826+00:00,UCB8h5BJZmSi3k15t8FCPyvA,Vilma OS,8,8,3867,0,0,0,0.03832,,,,,8,0,0
+2026-12-25T16:39:49.605826+00:00,UCV6KDgJskWaEckne5aPA0aQ,Graham Stephan,3,3,183132,0,0,0,0.009811,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCGy7SkBjcIAgTiwkXEtPnYg,Andrei Jikh,15,15,252431,0,0,0,0.024813,,,,,15,0,0
+2026-12-25T16:39:49.605826+00:00,UC9vUu4vlIlMC0dHQCTvQPbg,The Money Guy Show,7,7,73456,0,0,0,0.016088,,,,,7,0,0
+2026-12-25T16:39:49.605826+00:00,UCvJJ_dzjViJCoLf5uKUTwoA,CNBC,3,3,15289,0,0,0,0.019394,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCEAZeUIeJs0IjQiqTCdVSIg,Yahoo Finance,20,20,229225,0,0,0,0.014703,,,,,20,0,0
+2026-12-25T16:39:49.605826+00:00,UCBJycsmduvYEL83R_U4JriQ,Marques Brownlee,1,1,1299182,0,0,0,0.039153,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCXZCJLdBC09xxGZ6gcdrc6A,OpenAI,5,5,179447,0,0,0,0.015229,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCsMica-v34Irf9KVTh6xx-g,Microsoft Developer,1,1,1484,0,0,0,0.012129,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCKWaEZ-_VweaEx1j62do_vQ,IBM Technology,2,2,8399,0,0,0,0.02046,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCBHcMCGaiJhv-ESTcWGJPcw,NVIDIA Developer,3,3,5442,0,0,0,0.037653,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCHhYXsLBEVVnbvsq57n1MTQ,The AI Advantage,5,5,31850,0,0,0,0.013984,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UC4JX40jDee_tINbkjycV4Sg,Tech With Tim,7,7,28806,0,0,0,0.042025,,,,,7,0,0
+2026-12-25T16:39:49.605826+00:00,UCv85NiROLKddHa0fBATwTzw,Victor Robles WEB,2,2,2233,0,0,0,0.02486,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCdulIs-x_xrRd1ezwJZR9ww,pildorasinformaticas,3,3,6083,0,0,0,0.049273,,,,,0,3,0
+2026-12-25T16:39:49.605826+00:00,UCftwRNsjfRo08xYE31tkiyw,WIRED,1,1,395308,0,0,0,0.017607,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCZYTClx2T1of7BRZ86-8fow,SciShow,3,3,57515,0,0,0,0.034493,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCX16cLWl6dCjlZMgUBxgGkA,CuriosaMente,1,1,16241,0,0,0,0.149252,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCv05qOuJ6Igbe-EyQibJgwQ,Academia Play,1,1,24566,0,0,0,0.036921,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCrsyfsHNdpB5U_FHENCuB2A,El Cubil de Peter,1,1,5720,0,0,0,0.038986,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCB34YbuG6ThXJzJsDAII5Dw,math2me,3,3,14348,0,0,0,0.019606,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCanMxWvOoiwtjLYm08Bo8QQ,Matemáticas profe Alex,4,4,48602,0,0,0,0.046228,,,,,3,1,0
+2026-12-25T16:39:49.605826+00:00,UCUBIrDsIVzRpKsClMlSlTpQ,BBC News Mundo,10,10,1291149,0,0,0,0.03844,,,,,7,3,0
+2026-12-25T16:39:49.605826+00:00,UC16niRr50-MSBwiO3YDb3RA,BBC News,32,32,1191331,0,0,0,0.019428,,,,,32,0,0
+2026-12-25T16:39:49.605826+00:00,UCupvZG-5ko_eiXAupbDfxWw,CNN,44,44,3526922,0,0,0,0.020593,,,,,44,0,0
+2026-12-25T16:39:49.605826+00:00,UCBi2mrWuNuyYy4gbM6fU18Q,ABC News,65,65,1310496,0,0,0,0.016271,,,,,65,0,0
+2026-12-25T16:39:49.605826+00:00,UC8p1vwvWtl6T73JiExfWs1g,CBS News,5,5,77209,0,0,0,0.02357,,,,,3,2,0
+2026-12-25T16:39:49.605826+00:00,UCeY0bbntWzzVIaj2z3QigXg,NBC News,66,66,2422152,0,0,0,0.011333,,,,,66,0,0
+2026-12-25T16:39:49.605826+00:00,UCnsvJeZO4RigQ898WdDNoBw,EL PAÍS,100,100,3390201,0,0,0,0.021688,,,,,46,54,0
+2026-12-25T16:39:49.605826+00:00,UCGXbLrVe8vnkiFv7q2vYv3w,El Mundo,107,107,2553762,0,0,0,0.012516,,,,,107,0,0
+2026-12-25T16:39:49.605826+00:00,UClLLRs_mFTsNT5U-DqTYAGg,La Vanguardia,46,46,512536,0,0,0,0.020853,,,,,46,0,0
+2026-12-25T16:39:49.605826+00:00,UCS0lmlVIYVz2qeWlZ_ynIWg,AJ+ Español,10,10,599099,0,0,0,0.067722,,,,,10,0,0
+2026-12-25T16:39:49.605826+00:00,UCafNntv_qTQB26AvbEQNHPw,Aristegui Noticias,24,24,1218099,0,0,0,0.027835,,,,,24,0,0
+2026-12-25T16:39:49.605826+00:00,UCUsm-fannqOY02PNN67C0KA,NMás,101,101,2181695,0,0,0,0.032105,,,,,82,19,0
+2026-12-25T16:39:49.605826+00:00,UCM-GvgUy0EAZU7ZwXKLarkg,López-Dóriga,13,13,43527,0,0,0,0.042743,,,,,13,0,0
+2026-12-25T16:39:49.605826+00:00,UCUP6qv-_EIL0hwTsJaKYnvw,Azteca Noticias,69,69,5432396,0,0,0,0.034783,,,,,69,0,0
+2026-12-25T16:39:49.605826+00:00,UCcHtke0raf8vNYLM1Hbq3Jw,Imagen Noticias,41,41,123596,0,0,0,0.01222,,,,,32,9,0
+2026-12-25T16:39:49.605826+00:00,UCTJXx9onKH6g4cWHS9pLqsQ,El HuffPost,12,12,118886,0,0,0,0.01919,,,,,6,6,0
+2026-12-25T16:39:49.605826+00:00,UCq-Fj5jknLsUf-MWSy4_brA,T-Series,5,5,1386577,0,0,0,0.010742,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCpEhnqL0y41EpW2TvWAHD7Q,SET India,39,39,3593993,0,0,0,0.011792,,,,,24,15,0
+2026-12-25T16:39:49.605826+00:00,UCbCmjCuTUZos6Inko4u57UQ,Cocomelon - Nursery Rhymes,4,4,1287946,0,0,0,0.012717,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCK1i2UviaXLUNrZlAFpw_jA,El Reino Infantil,2,2,66636,0,0,0,0.011557,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCcdwLMPsaU2ezNSJU1nFoBQ,Baby Shark - Pinkfong Kids’ Songs & Stories,4,4,312852,0,0,0,0.011709,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCKAqou7V9FAWXpZd9xtOg3Q,Little Baby Bum - Nursery Rhymes & Kids Songs,4,4,198527,0,0,0,0.005879,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCJ5v_MCY6GNUBTO8-D3XoAg,WWE,64,64,21125291,0,0,0,0.027247,,,,,64,0,0
+2026-12-25T16:39:49.605826+00:00,UCvgfXK4nTYKudb0rFR6noLA,UFC,6,6,4641466,0,0,0,0.015302,,,,,6,0,0
+2026-12-25T16:39:49.605826+00:00,UCWJ2lWNubArHWmf3FIHbfcQ,NBA,127,127,18189815,0,0,0,0.024209,,,,,127,0,0
+2026-12-25T16:39:49.605826+00:00,UCDVYQ4Zhbm3S2dlz7P1GBDg,NFL,172,172,12083724,0,0,0,0.014967,,,,,172,0,0
+2026-12-25T16:39:49.605826+00:00,UCpcTrCXblq78GZrTUTLWeBw,FIFA,14,14,893779,0,0,0,0.033258,,,,,13,1,0
+2026-12-25T16:39:49.605826+00:00,UCTl3QQTvqHFjurroKxexy2Q,Olympic Games,20,20,643270,0,0,0,0.021881,,,,,20,0,0
+2026-12-25T16:39:49.605826+00:00,UCTv-XvfzLX3i4IGWAm4sbmA,LALIGA EA SPORTS,70,70,5729802,0,0,0,0.035717,,,,,70,0,0
+2026-12-25T16:39:49.605826+00:00,UCiWLfSweyRNmLpgEHekhoAg,ESPN,121,121,3925449,0,0,0,0.017779,,,,,121,0,0
+2026-12-25T16:39:49.605826+00:00,UC08mnbiC4FykqpHqbEWgFcg,ESPN Deportes,50,50,1195229,0,0,0,0.025987,,,,,45,5,0
+2026-12-25T16:39:49.605826+00:00,UCX6OQ3DkcsbYNE6H8uQQuVA,MrBeast,1,1,242653005,0,0,0,0.015009,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCRijo3ddMTht_IHyNSNXpNQ,Dude Perfect,8,8,9382200,0,0,0,0.018533,,,,,8,0,0
+2026-12-25T16:39:49.605826+00:00,UCY30JRSgfhYXA6i6xX1erWg,Smosh,2,2,115013,0,0,0,0.051554,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UC4PooiX37Pld1T8J5SYT-SQ,Good Mythical Morning,3,3,655687,0,0,0,0.02533,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCcgVECVN4OKV6DH1jLkqmcA,Jake Paul,10,10,1245470,0,0,0,0.014493,,,,,10,0,0
+2026-12-25T16:39:49.605826+00:00,UCYiGq8XF7YQD00x7wAd62Zg,JuegaGerman,1,1,172295,0,0,0,0.120172,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCCEmjNPpJYhGDgaEqeeA4HA,TheGrefg,3,3,1605006,0,0,0,0.031684,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCTHaNTsP7hsVgBxARZTuajw,LUZU TV,12,12,298965,0,0,0,0.019021,,,,,12,0,0
+2026-12-25T16:39:49.605826+00:00,UCs8qka8tfhdc69wzXYdtZ3A,LosPolinesios,3,3,143352,0,0,0,0.048266,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCBYyJBCtCvgqA4NwtoPMwpQ,The Wild Project,1,1,322291,0,0,0,0.03185,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCq2otJm7A6jGGcGFEks0HVw,Se Regalan Dudas Podcast,2,2,2771,0,0,0,0.022024,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCUFoQUaVRt3MVFxqwPUMLCQ,StudioBinder,19,19,40208,0,0,0,0.026584,,,,,14,5,0
+2026-12-25T16:39:49.605826+00:00,UC2iUwfYi_1FCGGqhOUNx-iA,ScreenRant,5,5,473971,0,0,0,0.015155,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCMmaBzfCCwZ2KqaBJjkj0fw,Kings and Generals,2,2,40661,0,0,0,0.058217,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCyEd6QBSgat5kkC6svyjudA,Mark Wiens,1,1,161640,0,0,0,0.02857,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCbpMy0Fg74eXXkvxJrtEn3w,Bon Appétit,2,2,38933,0,0,0,0.013418,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCfyehHM_eo4g5JUyWmms2LA,Sorted Food,3,3,61337,0,0,0,0.024052,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCRzPUBhXUZHclB7B5bURFXw,Eater,4,4,164205,0,0,0,0.038758,,,,,2,2,0
+2026-12-25T16:39:49.605826+00:00,UCjgl7IsyBNE6bl7d5RnnFXg,Cocina con Coqui,1,1,167519,0,0,0,0.049976,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCmObdAaNbtVVR1OkKUsdgqg,Las Recetas de MJ,1,1,8966,0,0,0,0.02476,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCRfa8Ea9f96LGXE3nvEYm7w,Mundukos,2,2,7546,0,0,0,0.042612,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UC2D2CMWXMOVWx7giW1n3LIg,Andrew Huberman,2,2,40827,0,0,0,0.020805,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCkJEpR7JmS36tajD34Gp4VA,Psych2Go,2,2,65645,0,0,0,0.103395,,,,,1,1,0
+2026-12-25T16:39:49.605826+00:00,UClHVl2N3jPEbkNJVx-ItQIQ,HealthyGamerGG,14,14,821579,0,0,0,0.047799,,,,,2,12,0
+2026-12-25T16:39:49.605826+00:00,UCE_M8A5yxnLfW0KghEeajjw,Apple,1,1,108510,0,0,0,0.018459,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCK8sQmJBp8GCxrOtXWBpyEA,Google,6,6,17928218,0,0,0,0.007484,,,,,6,0,0
+2026-12-25T16:39:49.605826+00:00,UC04FyDIvYXNecpbG8gyOw4A,Meta,3,3,5187,0,0,0,0.024659,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UC5WjFrtBdufl6CZojX3D8dQ,Tesla,1,1,91446,0,0,0,0.03355,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCbY9xX3_jW5c2fjlZVBI4cg,TheAIGRID,1,1,40139,0,0,0,0.016792,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCbx_d228PdYwgB4Jz202SIQ,Gentleman Programming,2,2,7784,0,0,0,0.022659,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCuFFtHWoLl5fauMMD5Ww2jA,CBC News,3,3,107504,0,0,0,0.008241,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCoMdktPbSTixAyNGwb-UYkQ,Sky News,8,8,92170,0,0,0,0.014987,,,,,8,0,0
+2026-12-25T16:39:49.605826+00:00,UCIRYBXDze5krPDzAEOxFGVA,Guardian News,7,7,310202,0,0,0,0.007392,,,,,7,0,0
+2026-12-25T16:39:49.605826+00:00,UChqUTb7kYRX8-EiaN3XFrSQ,Reuters,77,77,772813,0,0,0,0.022065,,,,,77,0,0
+2026-12-25T16:39:49.605826+00:00,UC52X5wxOL_s5yw0dQk7NtgA,Associated Press,63,63,1128173,0,0,0,0.019878,,,,,63,0,0
+2026-12-25T16:39:49.605826+00:00,UCNye-wNBqNL5ZzHSJj3l8Bg,Al Jazeera English,92,92,1754393,0,0,0,0.033549,,,,,61,31,0
+2026-12-25T16:39:49.605826+00:00,UCknLrEdhRCp1aegoMqRaCZg,DW News,15,15,201536,0,0,0,0.025454,,,,,15,0,0
+2026-12-25T16:39:49.605826+00:00,UCz8QaiQxApLq8sLNcszYyJw,Firstpost,51,51,367914,0,0,0,0.01153,,,,,51,0,0
+2026-12-25T16:39:49.605826+00:00,UCTrQ7HXWRRxr7OsOtodr2_w,Channel 4 News,18,18,738396,0,0,0,0.016876,,,,,18,0,0
+2026-12-25T16:39:49.605826+00:00,UCsN32BtMd0IoByjJRNF12cw,60 Minutes,20,20,314015,0,0,0,0.022154,,,,,9,11,0
+2026-12-25T16:39:49.605826+00:00,UC6ZFN9Tx6xh-skXCuRHCDpQ,PBS NewsHour,2,2,13027,0,0,0,0.063481,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCFxHplbcoJK9m70c4VyTIxg,MILENIO,47,47,283841,0,0,0,0.015898,,,,,42,5,0
+2026-12-25T16:39:49.605826+00:00,UCt7k7y_xTkkc1Jeh7cdAjDQ,SinEmbargo Al Aire,3,3,26742,0,0,0,0.090183,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCW39zufHfsuGgpLviKh297Q,DW Documentary,2,2,56293,0,0,0,0.015039,,,,,0,2,0
+2026-12-25T16:39:49.605826+00:00,UCcyq283he07B7_KUX07mmtA,Business Insider,3,3,6931,0,0,0,0.009973,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCH4BNI0-FOK2dMXoFtViWHw,Be Smart,1,1,52626,0,0,0,0.068844,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCeiYXex_fwgYDonaTcSIk6w,MinuteEarth,2,2,173375,0,0,0,0.047061,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCrPseYLGpNygVi34QpGNqpA,Ludwig,4,4,1235433,0,0,0,0.02957,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCoz3Kpu5lv-ALhR4h9bDvcw,shroud,1,1,144297,0,0,0,0.01253,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCvCfpQXRXdJdL07pzTIA6Cw,Kai Cenat Live,6,6,4895378,0,0,0,0.017821,,,,,6,0,0
+2026-12-25T16:39:49.605826+00:00,UCWsDFcIhY2DBi3GB5uykGXA,IShowSpeed,4,4,9804294,0,0,0,0.036918,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCey-eDTR5J6xU6pZ2f4guoA,Adin Live,8,8,1824393,0,0,0,0.021015,,,,,8,0,0
+2026-12-25T16:39:49.605826+00:00,UCRAEUAmW9kletIzOxhpLRFw,Sykkuno,4,4,17603,0,0,0,0.031205,,,,,4,0,0
+2026-12-25T16:39:49.605826+00:00,UCWxlUwW9BgGISaakjGM37aw,Valkyrae,1,1,205930,0,0,0,0.018929,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCujyjxsq5FZNVnQro51zKSQ,fuslie,8,8,312925,0,0,0,0.043429,,,,,4,4,0
+2026-12-25T16:39:49.605826+00:00,UC_wSuaxwUYsJOBZDWwHIQZg,QuarterJade,3,3,230097,0,0,0,0.031741,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCDK9qD5DAQML-pzrtA7A4oA,OfflineTV,2,2,32796,0,0,0,0.025332,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCtu2BCnJoFGRBOuIh570QWw,Sodapoppin,7,7,1493010,0,0,0,0.011692,,,,,2,5,0
+2026-12-25T16:39:49.605826+00:00,UChl76B7zqfMcNzfMi9vJruw,Mizkif,1,1,9756,0,0,0,0.019885,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCbj2fqhdwB66kORY_x2kFFQ,Mayichi,10,10,27994,0,0,0,0.046413,,,,,8,2,0
+2026-12-25T16:39:49.605826+00:00,UCi7TVXyvrIwqeS9tfYD8UDA,DjMaRiiO,21,21,2784223,0,0,0,0.035008,,,,,21,0,0
+2026-12-25T16:39:49.605826+00:00,UCaY_-ksFSQtTGk0y1HA_3YQ,Ibai,2,2,3378367,0,0,0,0.037667,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCvGiJYBPgVP7W1ypE3DKOqA,byViruZz,1,1,24042,0,0,0,0.021254,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCYVinkwSX7szARULgYpvhLw,Ali-A,5,5,386158,0,0,0,0.020357,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UC2wKfjlioOCLP4xQMOWNcgg,Typical Gamer,2,2,155527,0,0,0,0.042753,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCfLuMSIDmeWRYpuCQL0OJ6A,Kwebbelkop,14,14,111926,0,0,0,0.014639,,,,,14,0,0
+2026-12-25T16:39:49.605826+00:00,UC-cnbLlplnXA4oc7rR21qzg,Lyna,1,1,1641658,0,0,0,0.01448,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UC_Av98lDjf5KvFib5elhpYg,Rauw Alejandro,1,1,28913,0,0,0,0.05648,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCeLHszkByNZtPKcaVXOCOQQ,Post Malone,2,2,69201,0,0,0,0.051694,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UC3IZKseVpdzPSBaWxBxundA,HYBE LABELS,1,1,23044,0,0,0,0.12385,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCaO6TYtlC8U5ttz62hTrZgg,JYP Entertainment,1,1,64953,0,0,0,0.196434,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCiMhD4jzUqG-IgPzUmmytRQ,Queen Official,5,5,267777,0,0,0,0.0558,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCw0aKHSGFGyrnMeVnHeYMyw,Camilo,2,2,16518,0,0,0,0.071079,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UChGJGhZ9SOOHvBB0Y4DOO_w,Ryan's World,13,13,494751,0,0,0,0.008374,,,,,13,0,0
+2026-12-25T16:39:49.605826+00:00,UCgFXm4TI8htWmCyJ6cVPG_A,Toys and Colors,3,3,595646,0,0,0,0.00587,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCBnZ16ahKA2DZ_T5W0FPUXg,ChuChu TV Nursery Rhymes & Kids Songs,3,3,260758,0,0,0,0.009897,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCVzLLZkDuFGAE2BGdBuBNBg,Bluey - Official Channel,1,1,79438,0,0,0,0.019059,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UCAOtE1V7Ots4DjM8JLlrYgg,Peppa Pig - Official Channel,1,1,456567,0,0,0,0.009206,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UC5PYHgAzJ1wLEidB58SK6Xw,Blippi - Educational Videos for Kids,5,5,249131,0,0,0,0.013141,,,,,5,0,0
+2026-12-25T16:39:49.605826+00:00,UCUe6ZpY6TJ0no8jI4l2iLxw,Nick Jr.,2,2,26441,0,0,0,0.012132,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCu59yAFE8fM0sVNTipR4edw,Masha and The Bear,3,3,237971,0,0,0,0.011397,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UCvksjnr7kInzcIjMpJpqF2A,Little Angel: Nursery Rhymes & Kids Songs,2,2,32048,0,0,0,0.007446,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCYQo8CdhXD22qfwUBUw591Q,El Payaso Plim Plim,1,1,38369,0,0,0,0,,,,,0,1,0
+2026-12-25T16:39:49.605826+00:00,UCFJJziTVsiIVSyRKvXHX37g,Canticos - Bilingual Nursery Rhymes & Kids Songs,3,3,10652,0,0,0,0.019258,,,,,3,0,0
+2026-12-25T16:39:49.605826+00:00,UC4YImPQT-_0kCh5joATwyhw,Blippi en Español,2,2,22230,0,0,0,0.009341,,,,,2,0,0
+2026-12-25T16:39:49.605826+00:00,UCtwslQPB_xJfaFuZv0OETNw,Kings League Spain,1,1,13957,0,0,0,0.01913,,,,,1,0,0
+2026-12-25T16:39:49.605826+00:00,UC-2hhqBG5Su7s91_HmhaODQ,Fox Deportes,20,20,99905,0,0,0,0.014465,,,,,20,0,0
+2026-12-25T16:39:49.605826+00:00,UCurvRE5fGcdUgCYWgh-BDsg,DAZN Boxing,109,109,7995822,0,0,0,0.013872,,,,,109,0,0

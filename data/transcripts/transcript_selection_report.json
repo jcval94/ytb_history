@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-09-07T05:18:20.693172+00:00",
-  "limit": 0,
-  "expected_ranked_count": 0,
-  "expected_selected_count": 50,
+  "generated_at": "2026-12-25T16:46:13.198310+00:00",
+  "limit": 10,
+  "expected_ranked_count": 10,
+  "expected_selected_count": 19,
   "ranked_shortfall": 0,
-  "candidates_considered": 24841,
-  "available_ranked_count": 24292,
+  "candidates_considered": 33033,
+  "available_ranked_count": 32479,
   "source_artifacts": {
     "decision": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\decision\\latest_action_candidates.csv",
+      "path": "data/decision/latest_action_candidates.csv",
       "exists": true,
-      "row_count": 6215,
-      "modified_at": "2026-05-26T03:35:05.470960+00:00"
+      "row_count": 4591,
+      "modified_at": "2026-12-25T16:46:05.298894+00:00"
     },
     "model_intelligence": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\model_intelligence\\latest_hybrid_recommendations.csv",
+      "path": "data/model_intelligence/latest_hybrid_recommendations.csv",
       "exists": true,
-      "row_count": 18848,
-      "modified_at": "2026-05-26T03:35:05.804670+00:00"
+      "row_count": 26780,
+      "modified_at": "2026-12-25T16:46:06.620907+00:00"
     },
     "topic": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\topic_intelligence\\latest_topic_opportunities.csv",
+      "path": "data/topic_intelligence/latest_topic_opportunities.csv",
       "exists": true,
       "row_count": 16,
-      "modified_at": "2026-05-26T03:35:06.377111+00:00"
+      "modified_at": "2026-12-25T16:46:08.093404+00:00"
     },
     "creative": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\creative_packages\\latest_creative_packages.csv",
+      "path": "data/creative_packages/latest_creative_packages.csv",
       "exists": true,
-      "row_count": 5862,
-      "modified_at": "2026-05-26T03:35:05.275967+00:00"
+      "row_count": 4093,
+      "modified_at": "2026-12-25T16:46:09.237932+00:00"
     },
     "analytics_scores": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\analytics\\latest\\latest_video_scores.csv",
+      "path": "data/analytics/latest/latest_video_scores.csv",
       "exists": true,
-      "row_count": 24454,
-      "modified_at": "2026-05-26T03:35:05.087919+00:00"
+      "row_count": 8915,
+      "modified_at": "2026-12-25T16:45:37.922629+00:00"
     },
     "analytics_metrics": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\analytics\\latest\\latest_video_metrics.csv",
+      "path": "data/analytics/latest/latest_video_metrics.csv",
       "exists": true,
-      "row_count": 24454,
-      "modified_at": "2026-05-26T03:35:05.042860+00:00"
+      "row_count": 8915,
+      "modified_at": "2026-12-25T16:45:37.824629+00:00"
     },
     "latest_snapshots": {
-      "path": "C:\\Users\\ASUS\\Documents\\GitHub\\ytb_history\\data\\snapshots\\dt=2026-09-06\\run=230920-0600\\snapshots.jsonl.gz",
+      "path": "data/snapshots/dt=2026-12-25/run=163949Z/snapshots.jsonl.gz",
       "exists": true,
-      "row_count": 24722,
-      "modified_at": "2026-09-07T05:18:17.696554+00:00"
+      "row_count": 8915,
+      "modified_at": "2026-12-25T16:45:16.234424+00:00"
     }
   },
-  "selected_count": 50,
-  "selected_forced_count": 50,
-  "selected_ranked_count": 0,
+  "selected_count": 19,
+  "selected_forced_count": 9,
+  "selected_ranked_count": 10,
   "forced_channels_configured": [
     "https://www.youtube.com/@bilinkis",
     "https://www.youtube.com/@Veritasium",
@@ -61,49 +61,43 @@
     "https://www.youtube.com/@MitosyMentes"
   ],
   "forced_channels_matched": [
-    "https://www.youtube.com/@Alan-Flores",
-    "https://www.youtube.com/@MitosyMentes",
-    "https://www.youtube.com/@Veritasium",
     "https://www.youtube.com/@bilinkis",
     "https://www.youtube.com/@noesposible"
   ],
   "forced_channels_without_matches": [],
   "forced_match_counts": {
-    "https://www.youtube.com/@bilinkis": 366,
-    "https://www.youtube.com/@Veritasium": 92,
-    "https://www.youtube.com/@noesposible": 142,
-    "https://www.youtube.com/@Alan-Flores": 18,
+    "https://www.youtube.com/@bilinkis": 345,
+    "https://www.youtube.com/@Veritasium": 84,
+    "https://www.youtube.com/@noesposible": 143,
+    "https://www.youtube.com/@Alan-Flores": 17,
     "https://www.youtube.com/@MitosyMentes": 39
   },
-  "forced_candidate_pool_count": 657,
-  "available_forced_before_truncation": 283,
-  "forced_window_cutoff_date": "2025-09-11",
-  "latest_upload_date": "2026-09-06",
+  "forced_candidate_pool_count": 628,
+  "available_forced_before_truncation": 9,
+  "forced_window_cutoff_date": "2026-12-11",
+  "latest_upload_date": "2026-12-25",
   "forced_channels_max_per_run": 50,
-  "registry_existing_success_count": 499,
-  "persisted_transcript_success_count": 499,
+  "registry_existing_success_count": 546,
+  "persisted_transcript_success_count": 546,
   "artifact_only_success_count": 0,
   "registry_existing_in_progress_count": 0,
   "registry_existing_recent_failed_count": 0,
-  "skipped_already_transcribed": 499,
+  "skipped_already_transcribed": 545,
   "skipped_in_progress": 0,
   "skipped_recent_failures": 0,
-  "skipped_forced_already_transcribed": 277,
+  "skipped_forced_already_transcribed": 293,
   "skipped_forced_in_progress": 0,
   "skipped_forced_recent_failures": 0,
-  "skipped_forced_outside_window": 97,
+  "skipped_forced_outside_window": 326,
   "skipped_duplicate_selected": 0,
   "skipped_invalid_video_id_count": 0,
   "skipped_invalid_video_ids": [],
   "top_selected": [
-    "oR94cicO7xM",
-    "4_jn_5aEKos",
-    "5Jw06yoLefQ",
-    "LqNbQsr2I_U",
-    "F5_G0AHfYhI"
+    "VzcEBKZdm5o",
+    "tWmNkzM4rLY",
+    "GYEKO785718",
+    "a0fvnrC4LM8",
+    "0E8EYLB4YnA"
   ],
-  "warnings": [
-    "forced_channels_window_anchored_to_latest_upload_date",
-    "forced_channels_truncated_max_per_run"
-  ]
+  "warnings": []
 }

@@ -4,88 +4,88 @@
 - Cliente/perfil: Pilot Agency Prospect
 - Categoria: Negocios, finanzas e IA en espanol
 - Oferta: Pilot Radar - USD 750/mes - hasta 50 canales
-- Generado: 2026-05-25T13:01:26.240692+00:00
+- Generado: 2026-12-25T16:46:12.355156+00:00
 - Vender como Weekly YouTube Opportunity Radar para Negocios, finanzas e IA en espanol, no como dashboard generico.
 - Oferta recomendada: Pilot Radar desde USD 750/mes para hasta 50 canales.
-- Esta corrida resume 13668 videos y 333 canales en el alcance comercial configurado.
+- Esta corrida resume 4763 videos y 254 canales en el alcance comercial configurado.
 - El entregable muestra senales y oportunidades, no promesas de views ni causalidad.
 - El dashboard queda como anexo de evidencia; la venta principal es claridad editorial semanal.
 
 ## 2. Que hacer esta semana
 | Tipo | Prioridad | Recomendacion | Score | Evidencia |
 | --- | --- | --- | --- | --- |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.87 | Señal channel_high_growth activada con score ajustado 99.77 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.86 | Señal channel_volatility_warning activada con score ajustado 99.75 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.59 | Señal channel_volatility_warning activada con score ajustado 99.26 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.48 | Señal channel_high_growth activada con score ajustado 99.07 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.46 | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.35 | Señal channel_high_growth activada con score ajustado 98.83 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.32 | Señal channel_volatility_warning activada con score ajustado 98.77 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.18 | Señal channel_volatility_warning activada con score ajustado 98.53 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.09 | Señal channel_high_growth activada con score ajustado 98.37 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.05 | Señal channel_volatility_warning activada con score ajustado 98.28 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 88.00 | Señal channel_high_growth activada con score ajustado 100.0 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.86 | Señal channel_high_growth activada con score ajustado 99.74 y confianza high. |
+| benchmark_channel | high | Revisar estrategia reciente del canal. | 87.86 | Señal channel_momentum_up activada con score ajustado 99.74 y confianza high. |
+| benchmark_channel | high | Revisar estrategia reciente del canal. | 87.86 | Señal channel_momentum_up activada con score ajustado 99.74 y confianza high. |
+| benchmark_channel | high | Revisar estrategia reciente del canal. | 87.86 | Señal channel_momentum_up activada con score ajustado 99.74 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.71 | Señal channel_high_growth activada con score ajustado 99.48 y confianza high. |
+| benchmark_channel | high | Revisar estrategia reciente del canal. | 87.57 | Señal channel_momentum_up activada con score ajustado 99.22 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.43 | Señal channel_high_growth activada con score ajustado 98.97 y confianza high. |
+| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 85.90 | Señal channel_volatility_warning activada con score ajustado 96.22 y confianza high. |
+| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 84.52 | Señal channel_volatility_warning activada con score ajustado 96.65 y confianza high. |
 
 ## 3. Videos acelerando
 | Video | Canal | Views delta | Lectura |
 | --- | --- | --- | --- |
-| Shakira, Burna Boy - Dai Dai (Official Video) | Shakira | 4638021 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| ENGLAND VS FRANCE: ELEVEN ALL STARS [OFFICIAL STREAM] | Sidemen | 3656280 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| LE SSERAFIM (르세라핌) 'BOOMPALA' OFFICIAL MV | HYBE LABELS | 1396912 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| The First Ever Footage of a Giant Squid | Cleo Abram | 1026636 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| LISA, Anitta, Rema, FIFA Sound - Goals (FIFA World Cup 2026™) [Offi... | FIFA | 964908 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| Fanum Can't Get Over How Tall Kai Cenat Is 😭 | Kai Cenat Live | 923037 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| Drake - Janice STFU | DrakeVEVO | 578893 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| TWS (투어스) '너의 모든 가능성이 되어 줄게' Official MV | HYBE LABELS | 543749 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| Google Maps is unreasonably fast. Let me explain | Veritasium | 877112 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| The Perfect Battery Material Is Dangerous | Veritasium | 840387 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| The Most Radioactive Place On Earth | Veritasium | 710301 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| We Made A Giant Zipper To Explain How It Works | Veritasium | 669771 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| The Most Controversial Idea In Biology | Veritasium | 651649 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| The Most Controversial Thought Experiment In Physics | Veritasium | 458394 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| El Precio de la Verdad: La Historia de Julian Assange | Mitos y Mentes | 291279 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| El Hombre Que Le Robó MILLONES A Un Cartel De Colombia | Alan Flores | 275803 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
 
 ## 4. Canales a observar
 | Canal | Momentum | Views delta | Que mirar |
 | --- | --- | --- | --- |
-| Kai Cenat Live | 93.22 | 3563779 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| LALIGA EA SPORTS | 93.22 | 887390 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| SET India | 93.22 | 1084241 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| Markiplier | 93.22 | 594593 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| HasanAbi | 93.22 | 389447 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| shakiraVEVO | 93.22 | 68615 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Santiago Bilinkis | 99.22 | 1963424 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Alan Flores | 98.97 | 1143235 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Mariano Trejo | 49.35 | 0 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Mis Propias Finanzas | 49.35 | 0 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| César Dabián Finanzas | 49.35 | 0 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Moris Dieck \| Finanzas e Inversiones | 49.35 | 0 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
 
 ## 5. Temas y patrones de titulo
 Temas:
 | Tema | Tipo | Score | Accion |
 | --- | --- | --- | --- |
-| ai_tools | watch_topic | 72.44 | Monitorear señales y validar subtemas antes de escalar |
-| tutorial | watch_topic | 69.98 | Monitorear señales y validar subtemas antes de escalar |
-| ai_tools | watch_topic | 69.94 | Monitorear señales y validar subtemas antes de escalar |
-| ai_tools | evergreen_angle | 57.80 | Escalar variante evergreen y reciclar mejores títulos |
-| tutorial | low_priority | 53.77 | Mantener en backlog y revisar siguiente ventana |
+| tutorial | watch_topic | 54.29 | Monitorear señales y validar subtemas antes de escalar |
+| ai_tools | watch_topic | 54.17 | Monitorear señales y validar subtemas antes de escalar |
+| ai_tools | watch_topic | 51.26 | Monitorear señales y validar subtemas antes de escalar |
+| tutorial | low_priority | 50.99 | Mantener en backlog y revisar siguiente ventana |
+| unknown | evergreen_angle | 35.83 | Escalar variante evergreen y reciclar mejores títulos |
 
 Patrones:
 | Patron | Score | Views delta prom. | Ejemplos |
 | --- | --- | --- | --- |
-| promise_save | 35.08 | 1002.68 | "Invirtiendo" Todo Mi Dinero HASTA HACERME MILLONARIO \| Crisis total en Tulum: Arribo masivo de sargazo y altos costos ahuyentan al turismo \| Estos Hacks De Claude Te Harán Gana... |
-| semantic_finance | 32.63 | 660.44 | 5 NEGOCIOS que GENERAN INGRESOS todos los DÍAS 💵 \| "Invirtiendo" Todo Mi Dinero HASTA HACERME MILLONARIO \| Estos Hacks De Claude Te Harán Ganar Dinero Tan Rápido Que Parece Ilegal |
-| comparison | 31.84 | 30849.52 | $1 vs $50,000 Katana \| iShowSpeed vs Jamal Jump Challenge \| Tennis Ball Cannon vs Human Strength |
-| mistake | 31.82 | 840.45 | ¿Error humano o algo más? Esto es lo que ocurrió en la expedición submarina en Maldivas \| Máxima tensión entre México y EU \| Los enviados de Trump llegarán con mensaje sobre nar... |
-| promise_save | 31.77 | 266.58 | Inversiones a largo plazo #shorts #dinero #inversiones #finanzas \| Ahorrar intereses en crédito hipotecario #shorts #credito #hipoteca \| Acciones de Starbucks #shorts #acciones... |
+| mistake | 24.37 | 82.00 | El error mental que te mantiene pobre \| El error que está rompiendo la democracia \| El GRAN ERROR del sistema educativo |
+| contrarian | 23.28 | 136.37 | La "letra chica" de la IA que nadie te cuenta \| La verdad sobre las cábalas que nadie te contó \| Nadie vio venir esto de la IA |
+| warning | 18.00 | 79.97 | El peligro de usar mucho ChatGPT \| El error mental que te mantiene pobre \| Nunca había pensado esto sobre Argentina |
+| contrarian | 16.56 | 10363.45 | El Precio de la Verdad: La Historia de Julian Assange \| La Verdad Detrás Del Equipo De Trineo Jamaiquino \| El problema que nadie quiere admitir: ¿hay demasiados humanos? |
+| new_tool | 16.52 | 101.57 | El peligro de usar mucho ChatGPT \| Lo más importante de la IA no es ChatGPT ni Claude \| Hoy se cayó ChatGPT! En pocos años, trabajar sin IA será como intentar trabajar hoy sin I... |
 
 ## 6. Paquetes creativos accionables
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 79.61 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.85 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.71 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.62 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.49 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque watchlist para create_evergreen** | formato: video explicativo | score: 69.79 | titulo: create_evergreen: lo que conviene observar antes de decidir | hook: ¿Qué cambia realmente con create_evergreen?
+- **Enfoque watchlist para create_evergreen** | formato: video explicativo | score: 69.77 | titulo: create_evergreen: lo que conviene observar antes de decidir | hook: ¿Qué cambia realmente con create_evergreen?
+- **Enfoque evergreen explainer para create_evergreen** | formato: video explicativo | score: 69.76 | titulo: Cómo entender create_evergreen sin complicarte | hook: ¿Qué cambia realmente con create_evergreen?
+- **Enfoque watchlist para create_evergreen** | formato: video explicativo | score: 69.64 | titulo: create_evergreen: lo que conviene observar antes de decidir | hook: ¿Qué cambia realmente con create_evergreen?
+- **Enfoque watchlist para create_evergreen** | formato: video explicativo | score: 69.48 | titulo: create_evergreen: lo que conviene observar antes de decidir | hook: ¿Qué cambia realmente con create_evergreen?
 
 ## 7. Alertas y riesgos
-- **channel_high_growth** (critical): Google -> Canal dominante en crecimiento; revisar estrategia.
-- **channel_volatility_warning** (critical): Jessica Fernández García -> Interpretar señales del canal con cautela por alta volatilidad.
-- **accelerating_video** (critical): Togi Bought a LAMBO at an 18% Interest Rate -> Monitorear próximas corridas; posible video en aceleración.
-- **channel_volatility_warning** (critical): SET India -> Interpretar señales del canal con cautela por alta volatilidad.
-- **channel_high_growth** (critical): WWE -> Canal dominante en crecimiento; revisar estrategia.
+- **channel_high_growth** (critical): Veritasium -> Canal dominante en crecimiento; revisar estrategia.
+- **channel_high_growth** (critical): Mitos y Mentes -> Canal dominante en crecimiento; revisar estrategia.
+- **channel_momentum_up** (critical): Veritasium -> Canal acelerando; revisar últimos videos y frecuencia.
+- **channel_momentum_up** (critical): NO Es Posible -> Canal acelerando; revisar últimos videos y frecuencia.
+- **channel_momentum_up** (critical): Mitos y Mentes -> Canal acelerando; revisar últimos videos y frecuencia.
 
 ## 8. Cuota y margen operativo
 - Estado: ok
 - Metodo: Proxy based on the latest run quota report and scoped channel share; not a billing meter.
-- Canales en alcance: 333 de base 690
-- Cuota estimada proxy: 1750.9 unidades
-- Cuota observada proxy: 810.78 unidades
+- Canales en alcance: 254 de base 693
+- Cuota estimada proxy: 1209.89 unidades
+- Cuota observada proxy: 491.14 unidades
 
 ## 9. Politica comercial y metodologia
 - El radar vende insights derivados; no redistribuye un feed crudo de datos de YouTube.

@@ -1,4 +1,377 @@
 grain,period_start,period_end,channel_id,channel_name,period_video_count,period_new_videos,period_views_delta,period_likes_delta,period_comments_delta,period_avg_engagement_rate,period_top_video_id,period_top_video_title,period_top_video_views_delta
+monthly,2026-12-01,2026-12-31,UCHnyfMqiRRG1u-2MsSQLbXA,Veritasium,74,0,94257224,694732,15194,0.027466,MiUHjLxm3V0,The Closest Thing We Have to Alien Technology,36013345
+monthly,2026-12-01,2026-12-31,UCa1fgYaJ1uCIzW8GhlNH6mw,Mitos y Mentes,39,0,4462704,64303,1927,0.037002,DF8V57fZw2M,Stephen Hawking: el Genio Invencible que Miró Más Allá,665856
+monthly,2026-12-01,2026-12-31,UC5PwIMtLiIBCBhsu8f_-6UQ,Santiago Bilinkis,197,8,1902758,25352,1240,0.048969,4_jn_5aEKos,La IA que no quiere que la apagues,275251
+monthly,2026-12-01,2026-12-31,UCti03qHTTTuFIKGhfgzIyEA,Alan Flores,14,0,1138618,16355,313,0.049459,MNHLeFi6srY,El Hombre Que Le Robó MILLONES A Un Cartel De Colombia,275803
+monthly,2026-12-01,2026-12-31,UC_JilJOwGV6UBVyj2s_iZHg,NO Es Posible ,107,1,771344,15026,657,0.037721,4mSLC4p-ShM,Por qué rechazar un millón de dólares es la decisión más lógica del mundo,177372
+monthly,2026-12-01,2026-12-31,UCOxW1h1VV379Q8GDdUJOhgw,Mariano Trejo,1,1,0,0,0,0.02515,De-oVJkFRjU,"Tengo 26 Años, esto le diría a mi yo de 18 sobre DINERO",0
+monthly,2026-12-01,2026-12-31,UCEK0oX3X2yK9y27khCsrNKg,Mis Propias Finanzas,22,22,0,0,0,0.035086,ZSTczoub5vc,Así vivimos  la primera Black Building Session - Mis Propias Finanzas,0
+monthly,2026-12-01,2026-12-31,UCvzk_MwdXD6jQa4Se-6B9ZQ,Adrià Solà Pastor,5,5,0,0,0,0.05928,H9tDcRuhR5Q,Especial Navidad: ¿Fue Jesús Dios? La Conversación Más Profunda Que Escucharás | José Carlos,0
+monthly,2026-12-01,2026-12-31,UCaZ5txM63JGqgzRTVXy5e9g,César Dabián Finanzas,1,1,0,0,0,0.025641,H5Md7UP85y0,"Por el bien de tu dinero, mira esto antes del 1 de enero",0
+monthly,2026-12-01,2026-12-31,UCxFACDJ98idvo9Gq9M9AQgg,Moris Dieck | Finanzas e Inversiones ,9,9,0,0,0,0.024911,vSnsWdqnsDk,"La gasolina barata, aún le cuesta a México",0
+monthly,2026-12-01,2026-12-31,UCVt4ugq2txl_szlXAO7B3-g,Adrián Sáenz,3,3,0,0,0,0.025874,ulfWiilQ5qQ,Claude Acaba De Cambiar Instagram Para Siempre,0
+monthly,2026-12-01,2026-12-31,UCysHQr5Pnvlv4Nka5jBQDKQ,Finanzas para todos,2,2,0,0,0,0.022282,-EmVxFbKn6w,China va con represalias tras la votación en EE. UU. sobre los chips de Nvidia,0
+monthly,2026-12-01,2026-12-31,UCDOSaJ0pnglwzfkR6fYbisA,Luis Mi Negocios,11,11,0,0,0,0.048172,3kL368lSzCs,Navidad: CUIDADO con los meses sin intereses ENGAÑOSOS 🚫,0
+monthly,2026-12-01,2026-12-31,UCLYoURyGHMUuQ5YrfX55PWg,Aprendiz Financiero,2,2,0,0,0,0.069373,cOj-sbmhd4M,¿No Puedes Vencer la Procrastinación? Haz ESTO,0
+monthly,2026-12-01,2026-12-31,UCHMSzZaVrEjK35aYK3J7Htw,Pequeño Cerdo Capitalista,1,1,0,0,0,0.028118,yj-Sg607Duo,10 lecciones de dinero que me dejó el 2026 | Sofía Macías.,0
+monthly,2026-12-01,2026-12-31,UCUyDOdBWhC1MCxEjC46d-zw,Alex Hormozi,9,9,0,0,0,0.035886,OtYtYzWW3ag,If you’re picking what kind of business model will make you the most money in an exit.,0
+monthly,2026-12-01,2026-12-31,UCLe_q9axMaeTbjN0hy1Z9xA,Caleb Hammer,1,1,0,0,0,0.015654,7MW3ngL1wJg,Financial Audit’s Biggest Crashout,0
+monthly,2026-12-01,2026-12-31,UChhw6DlKKTQ9mYSpTfXUYqA,Starter Story,3,3,0,0,0,0.020341,c1SRIwKD42Q,He solved his own problem by building mac apps which now generate him $10k MRR 😮,0
+monthly,2026-12-01,2026-12-31,UCF0L4jd9LcSIxsj5gKITMqQ,Jaime Higuera,2,2,0,0,0,0.019737,ipOsbpbmMPI,Dame 15 Minutos y Te Hago Asquerosamente Bueno Con Claude,0
+monthly,2026-12-01,2026-12-31,UCdNnEDbRWhanA1O8zhCn3ZA,Omar - Educación Financiera,1,1,0,0,0,0.022145,JmHtamQKzyo,La tarjeta de crédito con más cashback y SIN ANUALIDAD,0
+monthly,2026-12-01,2026-12-31,UCDV1MWcRLthxSrmb2Zv-jeg,Ricardo Alca2,1,1,0,0,0,0.04429,Beca_wC3SWA,El Último Video Variado (y opinión de Doomsday),0
+monthly,2026-12-01,2026-12-31,UCiqJoWIT-vm-hJoXilFGiUQ,Inversión Inteligente - Alain Cortés,1,1,0,0,0,0.035442,EBlb5CItATo,🚨 Otra SOFIPO perdió su licencia… ¿Cuál podría ser la siguiente? | NICAP Octubre 2026,0
+monthly,2026-12-01,2026-12-31,UCL8w_A8p8P1HWI3k6PR5Z6w,Two Cents,1,1,0,0,0,0.03715,9CPKRGs6UYA,Are checkout donations a SCAM? #money #spending #charity,0
+monthly,2026-12-01,2026-12-31,UCOHxDwCcOzBaLkeTazanwcw,Bravos Research,2,2,0,0,0,0.016263,K5D-_7Ci9-I,The Biggest Gold Trap In Financial History Is Set.,0
+monthly,2026-12-01,2026-12-31,UCP7PV59jal4PobLeo5cSG_Q,Santiago Amat,9,9,0,0,0,0.051645,Qa0NqJo0RVw,Las jubilaciones subieron el doble ?,0
+monthly,2026-12-01,2026-12-31,UCm5iBOcQ0GET_2FqFI61QDA,Cara Nicole,2,2,0,0,0,0.02185,GZAT-irZUGc,ai doesn't care if you go broke,0
+monthly,2026-12-01,2026-12-31,UCGq-a57w-aPwyi3pW7XLiHw,The Diary Of A CEO,3,3,0,0,0,0.019177,cZsGxbTu6cg,Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy,0
+monthly,2026-12-01,2026-12-31,UCl5-lvQyfILb-l2abPk4Ntg,Inteligencia Artificial,3,3,0,0,0,0.018333,YMuIKGqvyoQ,NUEVO PODCAST 🎙️  Un programador júnior con IA podría quitarle el trabajo a un sénior - Jordi Cabot,0
+monthly,2026-12-01,2026-12-31,UCFBpVaKCC0ajGps1vf0AgBg,Humphrey Yang,3,3,0,0,0,0.035619,YUVHLDahnVk,The 401K Limits Go Up in 2027...,0
+monthly,2026-12-01,2026-12-31,UCTfQ65AxquXmih3r6rZmK-Q,jefillysh,1,1,0,0,0,0.023456,qUWYwZ4Gcj0,La Gente Tóxica te ENVEJECE - Ciencia Simplificada EP #95,0
+monthly,2026-12-01,2026-12-31,UCP15FVAA2UL-QOcGhy7-ezA,EDteam,8,8,0,0,0,0.032141,rje3_C7NVYU,En vivo: Nvidia quiere liderar la IA abierta. ¿Problemas para Anthropic y OpenAI?,0
+monthly,2026-12-01,2026-12-31,UC55-mxUj5Nj3niXFReG44OQ,Platzi,12,12,0,0,0,0.01667,Yk3nMDtyIpo,"Skydive, Gemini y Claude: la IA se salió del chat",0
+monthly,2026-12-01,2026-12-31,UC36xmz34q02JYaZYKrMwXng,Nate Gentile,1,1,0,0,0,0.024774,IU4K1kJNTWI,Me equivoqué: GTA 6 en PC ya está aquí (y en Linux),0
+monthly,2026-12-01,2026-12-31,UCsmEAwbV7WbYndpQKbY4Ntw,Juan Villalvazo,1,1,0,0,0,0.023919,Ybhg5S6qouE,El Éxito del Programador Vende Humo,0
+monthly,2026-12-01,2026-12-31,UCvPGx8qh8AkrFZW06tESvaA,Dot Dager,5,5,0,0,0,0.037848,LBvF_DgmRnU,SON DEMASIADAS COSAAAAAAAS (y otras cosas) | !discord !falopa !links,0
+monthly,2026-12-01,2026-12-31,UCWn_0MmgojB711LFX-jaCDQ,El Rincón Del Dev,2,2,0,0,0,0.017374,TgcockDpIgI,Cree una aplicación para aparcar gratis en mi ciudad,0
+monthly,2026-12-01,2026-12-31,UCX9NJ471o7Wie1DQe94RVIg,Fazt,4,4,0,0,0,0.015319,Z3n0IzKz3l4,La IA está resolviendo las matemáticas más difíciles del mundo (y la NSA quiere controlarlo),0
+monthly,2026-12-01,2026-12-31,UC3nwmvE2aDzUSJ4evQ1NhoA,IA Innova,8,8,0,0,0,0.01788,K3i-Y_AwZ8g,¿Gemini 4 Neon 2 FILTRADO? ¡Kimi K3.2 Flash iguala a GPT-6.2 Astra por 30 CÉNTIMOS y MÁS!,0
+monthly,2026-12-01,2026-12-31,UCqcbQf6yw5KzRoDDcZ_wBSw,Wes Roth,3,3,0,0,0,0.018327,uBql_pSw8q8,here's how to remove ALL guardrails...,0
+monthly,2026-12-01,2026-12-31,UCxcDzs-4quJV4QsairlFYNg,Alejavi Rivera,2,2,0,0,0,0.020806,N8gHhtN7aM4,Al fin... Vídeos largos con audio por IA GRATIS y SIN Límites,0
+monthly,2026-12-01,2026-12-31,UCiT9RITQ9PW6BhXK0y2jaeg,Ken Jee,1,1,0,0,0,0.008006,6ICbrEOGn4k,Stanford’s New Warning for AI Power Users,0
+monthly,2026-12-01,2026-12-31,UC4FHiPgS1KXkUMx3dxBUtPg,HolaMundo,1,1,0,0,0,0.011345,J4r5Y8Zav4Y,"Tu futuro de desarrollador es brillante, siempre que tengas esto claro",0
+monthly,2026-12-01,2026-12-31,UCs0QXHkbkBDM_NwnRiGFoTA,Crea Y Transforma,2,2,0,0,0,0.017342,IENuIA4K9tU,El SECRETO DETRÁS de lo barato de Marshalls,0
+monthly,2026-12-01,2026-12-31,UC2UXDak6o7rBm23k3Vv5dww,Tina Huang,2,2,0,0,0,0.029143,helapNnGz90,Pi Brain,0
+monthly,2026-12-01,2026-12-31,UCwicfou4Ewu-koikmga-bEg,AI In Context,1,1,0,0,0,0.037058,CEZZj0rRjkk,not buying the comparison,0
+monthly,2026-12-01,2026-12-31,UCEQXxiYxNZbym9Fad7-n2Lg,Doctor Fisión,6,6,0,0,0,0.079822,j7y8I_9o_Gw,SpaceX Logra lo Imposible con Starship 🚀,0
+monthly,2026-12-01,2026-12-31,UCyJbb85EUgWjl38GcF236Jg,Eva Maria Beristain,2,2,0,0,0,0.027667,H3m3xUBCERY,ASÍ ES VIVIR EN LAS VECINDADES DE TEPITO - Ruido Social ,0
+monthly,2026-12-01,2026-12-31,UCbdSYaPD-lr1kW27UJuk8Pw,QuantumFracture,2,2,0,0,0,0.030125,73p0-r5ce9Y,"Las Palabras Más Usadas en el League of Legends (y no es ""gg"")",0
+monthly,2026-12-01,2026-12-31,UCoXtmmnLCbXDiSo8GxsmOzA,La gata de Schrödinger,1,1,0,0,0,0.031825,bKiRf_e5BUQ,¿Y si encontrar vida extraterrestre fuera la peor de las noticias? EL GRAN FILTRO,0
+monthly,2026-12-01,2026-12-31,UC52hytXteCKmuOzMViTK8_w,CdeCiencia,1,1,0,0,0,0.04152,AZcbymiw2Rk,¿Qué hay debajo de la Antártida?,0
+monthly,2026-12-01,2026-12-31,UCaVPhFg-Ax873wvhbNitsrQ,El Robot de Platón,2,2,0,0,0,0.03215,U92QJn8E9mM,¿Ha Cambiado el Clima para Siempre?,0
+monthly,2026-12-01,2026-12-31,UC6107grRI4m0o2-emgoDnAA,SmarterEveryDay,1,1,0,0,0,0.014851,wuKlZtYJzCA,It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319,0
+monthly,2026-12-01,2026-12-31,UC7_gcs09iThXybpVgjHZ_7g,PBS Space Time,1,1,0,0,0,0.019454,lTlqnlOp7Zk,So You're Wondering Where All the Aliens Are?,0
+monthly,2026-12-01,2026-12-31,UC1VLQPn9cYSqx8plbk9RxxQ,The Action Lab,1,1,0,0,0,0.011158,UPRpsqS7XkU,This Bubble Could End the Entire Universe,0
+monthly,2026-12-01,2026-12-31,UCoxcjq-8xIDTYp3uz647V5A,Numberphile,2,2,0,0,0,0.018286,71h5lav3Gss,Spots & Stripes - Numberphile,0
+monthly,2026-12-01,2026-12-31,UCbfYPyITQ-7l4upoX8nvctg,Two Minute Papers,1,1,0,0,0,0.019446,DUvM458rSL4,OpenAI Just Dropped A Million Dollar Math Bombshell,0
+monthly,2026-12-01,2026-12-31,UCDnUOd6PIlQAL9bPUTf9BkQ,Sapiencia práctica,1,1,0,0,0,0.030797,c4uw5KU7_Nc,Lo que tu POSTURA AL DORMIR dice sobre ti,0
+monthly,2026-12-01,2026-12-31,UCV5G678sZwW5IcF3pCfRbHQ,La Hiperactina,1,1,0,0,0,0.064155,jpW5gs53KCU,¿Por qué te da FLATO al correr?,0
+monthly,2026-12-01,2026-12-31,UCY1kMZp36IQSyNx_9h4mpCg,Mark Rober,1,1,0,0,0,0.023476,Vd0ZKnoib7A,I Built a Secret Engineering School,0
+monthly,2026-12-01,2026-12-31,UCR1IuLEqb6UEA_zQ81kwXfg,Real Engineering,1,1,0,0,0,0.015105,3edb4xqo-k4,Why Solar Won't Work on the Moon,0
+monthly,2026-12-01,2026-12-31,UC415bOPUcGSamy543abLmRA,Cleo Abram,4,4,0,0,0,0.037738,AYJb2HVLPHY,"Doomsday: What Next, with Marvel Head Kevin Feige",0
+monthly,2026-12-01,2026-12-31,UC1yNl2E66ZzKApQdRuTQ4tw,Sabine Hossenfelder,3,3,0,0,0,0.018512,inUFH88D9iI,"Global Energy Crunch Is Coming, Experts Warn",0
+monthly,2026-12-01,2026-12-31,UCSju5G2aFaWMqn-_0YBtq5A,Stand-up Maths,1,1,0,0,0,0.012584,JKVvMnfQrAo,I asked a darts pro what they hate. Then I built it.,0
+monthly,2026-12-01,2026-12-31,UCdp4_l1vPmpN-gDbUwhaRUQ,Branch Education,2,2,0,0,0,0.034288,6Vz6FdzikMQ,How do Video Game Consoles Work?,0
+monthly,2026-12-01,2026-12-31,UC52kszkc08-acFOuogFl5jw,Tibees,1,1,0,0,0,0.028553,Dpg6xwo8uMY,The story behind this famous math GIF,0
+monthly,2026-12-01,2026-12-31,UCbUYAYd1WUznxEEl498z7vA,Woshingo Streams,5,5,0,0,0,0.021258,qTHgVQ_KyBs,JOSÉ TORRES SIN CONTEXTO 😭🤠,0
+monthly,2026-12-01,2026-12-31,UCQHX6ViZmPsWiYSFAyS0a3Q,GothamChess,8,8,0,0,0,0.033173,MjadgkqoWzs,FUNNIEST GUESS THE ELO OF ALL TIME,0
+monthly,2026-12-01,2026-12-31,UCuhw3KIv3wM14By2-LcxDGw,El Consejero,4,4,0,0,0,0.018105,VTBmJsCnJH4,Metacognición — El Arte de Pensar Sobre el Propio Pensamiento | Carl Jung,0
+monthly,2026-12-01,2026-12-31,UCwd_qoS94df5orGoPLPnsxQ,Franco Pisso,4,4,0,0,0,0.068713,Ah0Caij11Hs,Suscribite para más comunicación ♥️,0
+monthly,2026-12-01,2026-12-31,UCF7UoUGGOUcSSNcVDndq7KQ,Itzcalli,3,3,0,0,0,0.053415,3utgFe6C8ZA,Tienes problemas en tus relaciones porque al chile no sabes hablar (y no mandas cartas),0
+monthly,2026-12-01,2026-12-31,UCM55RjebjSevVWPnj2LEymw,viyaura,1,1,0,0,0,0.03326,truktPu3gP4,I Tried Viral OC Art Trends,0
+monthly,2026-12-01,2026-12-31,UC1viRct91s1a3Z5yvk7FJXw,Diego Ruzzarin,9,9,0,0,0,0.048088,arQSb5RYtjs,TENSIÓN GEOPOLÍTICA: ¿Qué pasará si U.S.A ataca a Cuba!?,0
+monthly,2026-12-01,2026-12-31,UCPdaxSov0mgwh77JvjQO2jQ,Man Carrying Thing,3,3,0,0,0,0.032437,gqtdcaTvNP0,maybe the best book i've ever read,0
+monthly,2026-12-01,2026-12-31,UC30ajuhy8cViP2DiM1QLjmg,98grados,1,1,0,0,0,0.029311,MoF-q4IiBRo,Cualquier PC podrá con GTA 6... Requisitos Mínimos,0
+monthly,2026-12-01,2026-12-31,UCNYW2vfGrUE6R5mIJYzkRyQ,DrossRotzank,8,8,0,0,0,0.07453,PN9-__F2qYk,3 llamadas escalofriantes grabadas en Navidad (REAL),0
+monthly,2026-12-01,2026-12-31,UCOvzFyIAr32yspwxx77BHcQ,Rob Paper Clips,1,1,0,0,0,0.025254,r5l09PK1XqA,La mayor HUMILLACIÓN de Ruzzarin...,0
+monthly,2026-12-01,2026-12-31,UCYZLVhSSwdBllvn4tw5a4uQ,Rob Paper Sheet,2,2,0,0,0,0.024922,oo3kXplcRBw,Por qué CAYÓ Par de Tres...,0
+monthly,2026-12-01,2026-12-31,UC0N6ZYT8Q9bdQkGrgl9g9Ug,Pinwin,1,1,0,0,0,0.038067,2BWh8JCYXMM,Mira este Video Antes de Navidad.,0
+monthly,2026-12-01,2026-12-31,UCRlBDnRQduDk4tmm1OtpSRg,UN POCO MEJOR,1,1,0,0,0,0.023161,fQEy7ZPWWCE,30 Años de Finanzas Personales en 12 Minutos,0
+monthly,2026-12-01,2026-12-31,UCPgVPrgqpALC1s2e63fgKyg,elWacky,7,7,0,0,0,0.051942,RqbQ2G0J_-8,No Tienen Vergüenza,0
+monthly,2026-12-01,2026-12-31,UCOWFKaCN-rzmYk502JFWnqg,Eze Martínez,1,1,0,0,0,0.036231,yTgQI6bZKio,El mayor misterio de Internet (Parte 4),0
+monthly,2026-12-01,2026-12-31,UCb8GKeOvI7WsFUkB4UVAeXA,Cordura Artificial,1,1,0,0,0,0.033598,Vc9ddMYd0Yw,DESAPRENDE estas 5 IDEAS TÓXICAS que nos ENSEÑARON,0
+monthly,2026-12-01,2026-12-31,UCf_MY8uWjWH8gwzFK6vCAmg,Esquizofrenia_Natural,1,1,0,0,0,0.029553,Bt3_lbmWVkc,¿En qué NIVEL de CONSCIENCIA te ENCUENTRAS?,0
+monthly,2026-12-01,2026-12-31,UCOQEA3qmyzFmJdi6Z137yrA,Monitor fantasma,2,2,0,0,0,0.043399,p3RgzFaqnwc,Por qué la Navidad es la única fiesta que merece existir,0
+monthly,2026-12-01,2026-12-31,UCQX_MZRCaluNKxkywkLEgfA,Date un Vlog,6,6,0,0,0,0.064185,shGCtMPiNwg,¿Estrella o planeta? 3 pistas para distinguirlos sin telescopio,0
+monthly,2026-12-01,2026-12-31,UCJQQVLyM6wtPleV4wFBK06g,VisualPolitik,5,5,0,0,0,0.021616,8fQg2KLkkqo,¿Quién ha sido el MAYOR DESASTRE y la mayor SORPRESA de 2026? @VisualPolitik,0
+monthly,2026-12-01,2026-12-31,UC4QZ_LsYcvcq7qOsOhpAX4A,ColdFusion,1,1,0,0,0,0.016749,31-bhwAcNe0,Inside the $6.3 Billion Heist That Shook Crypto,0
+monthly,2026-12-01,2026-12-31,UCyNtlmLB73-7gtlBz00XOQQ,Folding Ideas,1,1,0,0,0,0.03361,cw1-W_V0Afw,"The $3,870,000,000,000 Heist",0
+monthly,2026-12-01,2026-12-31,UCeTfBygNb1TahcNpZyELO8g,Jacob Geller,1,1,0,0,0,0.028885,DEZqBzuZarQ,The Ten-ish Best Games of 2026,0
+monthly,2026-12-01,2026-12-31,UClt01z1wHHT7c5lKcU8pxRQ,hbomberguy,1,1,0,0,0,0.038041,5Xhs11FMI0w,Adobe Must Die.,0
+monthly,2026-12-01,2026-12-31,UCs7nPQIEba0T3tGOWWsZpJQ,Like Stories of Old,1,1,0,0,0,0.018269,o7xd93C9md4,The 10 Best Movies of 2026,0
+monthly,2026-12-01,2026-12-31,UCvt0OljLuvQW017ppgmSVog,La filmoteca maldita,1,1,0,0,0,0.04325,wVUCsORRxq0,LA CIA FINANCIÓ 1984,0
+monthly,2026-12-01,2026-12-31,UCVBkwO6Ok1De0UfNZdo7-Ag,DayoScript,2,2,0,0,0,0.040757,BFZs56XuZgs,Qué ha sido de 2026 - Post Script,0
+monthly,2026-12-01,2026-12-31,UCXjmz8dFzRJZrZY8eFiXNUQ,Nerdstalgic,2,2,0,0,0,0.013998,zMSjBkfHlD4,The Real Reason Young Sheldon Had To End,0
+monthly,2026-12-01,2026-12-31,UCDupeqPlIEnjmtPmUEvgvLg,Antonio García Villarán,1,1,0,0,0,0.027757,KLOlGc2y8hY,En busca de EL GRECO en TOLEDO. Intento ver más de 50 obras. ¿Lo conseguiré?,0
+monthly,2026-12-01,2026-12-31,UCw7Bz6EHxlnOoBUBlJZCWCw,Te lo resumo,1,1,0,0,0,0.04609,yF4VVkFC0XY,🚨SPOILER🚨 ¿Es DOCTOR DOOM Una Variante De TONY STARK? 🟢AVENGERS DOOMSDAY 🟢,0
+monthly,2026-12-01,2026-12-31,UCQIUhtP5WYIx_pMG8UvMYHg,Cristina Dayz ,1,1,0,0,0,0.018046,wJvd1dT3i3Y,15 Hábitos Frugales que debemos NORMALIZAR YA,0
+monthly,2026-12-01,2026-12-31,UCoOae5nYA7VqaXzerajD0lg,Ali Abdaal,5,5,0,0,0,0.057261,o5Sg1fEvl2w,Why most people fail their New Year's resolutions,0
+monthly,2026-12-01,2026-12-31,UCJ24N4O0bP7LGLBDvye7oCA,Matt D'Avella,1,1,0,0,0,0.028576,2OgJRfSeE2Q,I'm tired.,0
+monthly,2026-12-01,2026-12-31,UCtIdb7KRqOTcOogKsos_QRw,Lord Draugr,2,2,0,0,0,0.018744,emz6-RDs-Qk,POR QUÉ VAN A CERRAR EL EXTRAÑO FORO DE WAR THUNDER,0
+monthly,2026-12-01,2026-12-31,UC5mQQ4Ur6oA8lsGFkvH2lyg,Noche De Chicxs,10,10,0,0,0,0.041073,9jhJ44LWlBI,"¡Le cobró $1,400 a sus SUEGROS por cada invitado extra en su boda! 💸👰",0
+monthly,2026-12-01,2026-12-31,UC-bFpJCtP1lXn5vBxJ0b9dw,Diego Revuelta,1,1,0,0,0,0.016089,gOHHk_wnsNE,Lo dejé TODO en ESPAÑA para VIVIR en COLOMBIA,0
+monthly,2026-12-01,2026-12-31,UC4mg-nKTVI9CWodPPqB5d3A,Luna Martínez ,2,2,0,0,0,0.050472,gfqdsP7GsdM,ESTAS TEORIAS CONSPIRATIVAS TIENEN QUE SER REALES..👀😰| Luna Martínez,0
+monthly,2026-12-01,2026-12-31,UC1m55IoeEf7LKC9s68PDHDg,DonebyLaura,1,1,0,0,0,0.027017,NGxlbwx2VJw,Intento ganar dinero con una App creada con IA en 30 días | Ep 2,0
+monthly,2026-12-01,2026-12-31,UC4jlzJyMNQkkcEcCN3EFG7g,Brin,1,1,0,0,0,0.021959,8RKMb04vt4k,Yo a su edad jugaba Pokemón pero el MATO a su MAMÁ mientras dormia,0
+monthly,2026-12-01,2026-12-31,UCWBWgCD4oAqT3hUeq40SCUw,Sambucha,2,2,0,0,0,0.014603,dmDdk4EgUuo,I Tested Viral Life Hacks,0
+monthly,2026-12-01,2026-12-31,UCZRsSEs1OX74qBh0x5T22tg,EL CACHONDO,2,2,0,0,0,0.028715,4Lsq4pbTGZo,2026 se NOS FUE de LAS MANOS,0
+monthly,2026-12-01,2026-12-31,UCqLiW00gUvXG0J5vlZZNJ1g,FranqitoM,1,1,0,0,0,0.020372,WOmnKLbBsoI,🔴Abriendo mi primer pedido en TEMU 🔴 ,0
+monthly,2026-12-01,2026-12-31,UCRDQzsHtx2cXvzEXnEhbxBg,Mister Krax,7,7,0,0,0,0.068339,U6TC0sTxtUE,México 🇲🇽 empata con UK 🇬🇧 #méxico,0
+monthly,2026-12-01,2026-12-31,UCOD6LXgeBoeiUZTsPLdG-0g,Vida MRR - Programacion web,2,2,0,0,0,0.020041,ZPvYyPTJ2_8,Que es el harness #developers,0
+monthly,2026-12-01,2026-12-31,UCDfbsXLRCyk_LIkrtaTmliQ,PlanetaJuan,2,2,0,0,0,0.023126,2mfNDFdv7OQ,Encontré la ciudad más COOL de CHINA 🇨🇳,0
+monthly,2026-12-01,2026-12-31,UCtUId5WFnN82GdDy7DgaQ7w,Better Ideas,1,1,0,0,0,0.022775,ogj9MaDbNKI,How to de-internet your brain,0
+monthly,2026-12-01,2026-12-31,UCBBWpss2iXVXtTzl7-4eWbg,Jessica Fernández García,9,9,0,0,0,0.018654,lbT9RFMQyTo,Escúchalo completo en Más Allá del Rosa en YouTube,0
+monthly,2026-12-01,2026-12-31,UCJCen5xxTtU7cnVHe3n424A,Lethal Crysis,2,2,0,0,0,0.014428,-UhzPviE22U,La Serpiente Más Letal del Mundo Nos Ataca en el Desierto,0
+monthly,2026-12-01,2026-12-31,UCpLie5obXFdf8T0NG-IRHsA,El podcast de Value School,1,1,0,0,0,0.014493,YgHTQxRb8Sg,"Verdad, mentira y posverdad, con Miguel Ángel Quintana Paz | La forja de la espada",0
+monthly,2026-12-01,2026-12-31,UC71VTsUKOsh6QEGnzaa2KuQ,Rankia,13,13,0,0,0,0.022712,jvVzVHqFKWY,¿PELIGRA el dividendo de Logista tras la OPA de 30.200M £?,0
+monthly,2026-12-01,2026-12-31,UCzKnSeOq30zVvgosDFlne5g,Finect - Invertir mejor,10,10,0,0,0,0.020716,tyk_q5A9u0A,Oro a 3.600 dólares: ¿seguirá subiendo?  🥇📈,0
+monthly,2026-12-01,2026-12-31,UCJ-DXBlPN6AIoUq3YCM8I4A,Paco Lodeiro - Academia de Inversion,1,1,0,0,0,0.025487,Nm7jgH4x_z4,450. Repasando la Cartera 2026 con José Ruiz de Alda,0
+monthly,2026-12-01,2026-12-31,UCPQ2dheMajZPnIleYZHzblg,Pablo Gil Trader,6,6,0,0,0,0.025689,mOSFBpUfEas,¿Coca-Cola le paga a Buffett un 54% al año? CUIDADO con esa cuenta,0
+monthly,2026-12-01,2026-12-31,UC7rmCjnXx6JNr_Rm4n37cFA,Healthy Pockets,2,2,0,0,0,0.02882,ayV-W8NNx1Y,EL PRÓXIMO MOVIMIENTO DEL DINERO PODRÍA CAMBIARLO TODO (Bitcoin),0
+monthly,2026-12-01,2026-12-31,UCwd8Byi93KbnsYmCcKLExvQ,Negocios TV,225,225,0,0,0,0.011001,1SkFFVCPbn4,"ALBERTO ITURRALDE sentencia a Bitcoin tras su desplome: ""Toda la criptofantasía es especulativa""",0
+monthly,2026-12-01,2026-12-31,UCB8h5BJZmSi3k15t8FCPyvA,Vilma OS,3,3,0,0,0,0.031028,_PaXmuPZzJQ,Reflexión - El que copia siempre va detrás  #VilmaNúñez,0
+monthly,2026-12-01,2026-12-31,UCV6KDgJskWaEckne5aPA0aQ,Graham Stephan,1,1,0,0,0,0.017659,uAAVmTB9l9A,I Bought The World’s Rarest Disney Art,0
+monthly,2026-12-01,2026-12-31,UCUvvj5lwue7PspotMDjk5UA,Meet Kevin,7,7,0,0,0,0.02135,5VeiijF_HJI,i JUST sold $4.1 million...,0
+monthly,2026-12-01,2026-12-31,UCGy7SkBjcIAgTiwkXEtPnYg,Andrei Jikh,1,1,0,0,0,0.031169,7-thgLAYWd0,This Is Financial Advice,0
+monthly,2026-12-01,2026-12-31,UCFCEuCsyWP0YkP3CZ3Mr01Q,The Plain Bagel,1,1,0,0,0,0.016944,3m4YYczUUQ0,2026 Finance Year in Review,0
+monthly,2026-12-01,2026-12-31,UC9vUu4vlIlMC0dHQCTvQPbg,The Money Guy Show,3,3,0,0,0,0.012156,yCJiUV22Wbs,Financial Advisors Answer 5 Big Questions About Investing,0
+monthly,2026-12-01,2026-12-31,UCH5_L3ytGbBziX0CLuYdQ1Q,CNBC Make It,2,2,0,0,0,0.007808,_PsKjg9H1nI,How Our Mexican Ice Pop Business Brings In $2 Million/Year,0
+monthly,2026-12-01,2026-12-31,UCvJJ_dzjViJCoLf5uKUTwoA,CNBC,4,4,0,0,0,0.014289,ygRrheRtUCU,Why big pizza chains are struggling,0
+monthly,2026-12-01,2026-12-31,UCEAZeUIeJs0IjQiqTCdVSIg,Yahoo Finance,43,43,0,0,0,0.011844,yki9mVN9xSs,SK Hynix Commits $10 Billion to AI Fund as Questions Grow Over 2028,0
+monthly,2026-12-01,2026-12-31,UCK7tptUDHh-RYDsdxO1-5QQ,The Wall Street Journal,11,11,0,0,0,0.020918,HLq-oaFJxj8,Why 100+ Ex-Astronauts Are Speaking Out About the U.S.’s Future | WSJ,0
+monthly,2026-12-01,2026-12-31,UCBJycsmduvYEL83R_U4JriQ,Marques Brownlee,2,2,0,0,0,0.019349,UuPoIBXOttw,OnePlus 16 Review But I Respect Your Time,0
+monthly,2026-12-01,2026-12-31,UCXuqSBlHAE6Xw-yeJA0Tunw,Linus Tech Tips,4,4,0,0,0,0.018096,Teld-6wky0I,Each Robot Gets Crazier,0
+monthly,2026-12-01,2026-12-31,UCXZCJLdBC09xxGZ6gcdrc6A,OpenAI,16,16,0,0,0,0.020803,0R96QvzoPfI,Get the most out of GPT-6.3 Astra,0
+monthly,2026-12-01,2026-12-31,UC_x5XG1OV2P6uZZ5FSM9Ttw,Google for Developers,5,5,0,0,0,0.017534,2wvRG12xP1c,Hardware hacking with Gemini Neon in Google Antigravity,0
+monthly,2026-12-01,2026-12-31,UCsMica-v34Irf9KVTh6xx-g,Microsoft Developer,2,2,0,0,0,0.020101,z57aWhqqjXY,Path to Production for AI: Extending to Foundry for Greater Control,0
+monthly,2026-12-01,2026-12-31,UCKWaEZ-_VweaEx1j62do_vQ,IBM Technology,6,6,0,0,0,0.012241,HZSI0NxhhFY,Humans aren't out of the loop yet: 4 AI predictions for 2027,0
+monthly,2026-12-01,2026-12-31,UCBHcMCGaiJhv-ESTcWGJPcw,NVIDIA Developer,2,2,0,0,0,0.018921,pSNkVMTdRcU,How to Turn a 6G Network Into a Radar,0
+monthly,2026-12-01,2026-12-31,UCSHZKyawb77ixDdsGog4iWA,Lex Fridman,1,1,0,0,0,0.011184,Ghu6Od2nCuA,"Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",0
+monthly,2026-12-01,2026-12-31,UCZHmQk67mSJgfCCTn7xBfew,Yannic Kilcher,1,1,0,0,0,0.016026,VkgAyJrsYdA,Native Position Reindexing for Sparse Attention [Paper Review],0
+monthly,2026-12-01,2026-12-31,UCHhYXsLBEVVnbvsq57n1MTQ,The AI Advantage,4,4,0,0,0,0.011704,0wNT9Y_y7Ms,How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos,0
+monthly,2026-12-01,2026-12-31,UCsBjURrPoezykLs9EqgamOA,Fireship,3,3,0,0,0,0.010836,aPqG5OIbiJo,Anthropic's best model now comes with a very long naughty list...,0
+monthly,2026-12-01,2026-12-31,UC29ju8bIPH5as8OGnQzwJyA,Traversy Media,2,2,0,0,0,0.032286,ciaK4u1QF8o,How The Web Works & Why It's Important When Building With AI,0
+monthly,2026-12-01,2026-12-31,UCFbNIlppjAuEX4znoulh0Cw,Web Dev Simplified,1,1,0,0,0,0.021584,83OJBMyteWk,Your App Is Less Secure Than You Think,0
+monthly,2026-12-01,2026-12-31,UCfzlCWGWYyIQ0aLC5w48gBQ,sentdex,1,1,0,0,0,0.019459,l_d4oNpXy7I,Anthropic Massively Broadens Claude's AI Research Blocks,0
+monthly,2026-12-01,2026-12-31,UC4JX40jDee_tINbkjycV4Sg,Tech With Tim,3,3,0,0,0,0.016976,kb2Z0mZryNI,Local AI Explained - How to Actually Use It,0
+monthly,2026-12-01,2026-12-31,UCLXRGxAzeaLDGaOphqapzmg,codigofacilito,1,1,0,0,0,0.023423,NkAcacQP7XY,Presentamos: Ganadores del Hackathon AWS,0
+monthly,2026-12-01,2026-12-31,UCv85NiROLKddHa0fBATwTzw,Victor Robles WEB,2,2,0,0,0,0.015262,ZdzvflQxQVE,¿Han Caído los Sueldos de los Programadores en 2027?,0
+monthly,2026-12-01,2026-12-31,UCdulIs-x_xrRd1ezwJZR9ww,pildorasinformaticas,1,1,0,0,0,0.013823,F82vj66Aiyc,"Curso C++ #87 | Manejo de Excepciones: try, catch y errores en tiempo de ejecución",0
+monthly,2026-12-01,2026-12-31,UCXR7VjA26PcHP3vb6F2X3VQ,jonmircha,1,1,0,0,0,0.022527,uddzwR02VOE,"NotiWeb 28: Anthropic frena su propia IA, Skydive de OpenAI, atacan Vite y más",0
+monthly,2026-12-01,2026-12-31,UCgZoKiTvvpEnr1zI6Kv_i7A,ManzDev,1,1,0,0,0,0.021878,fsfohIY2-jg,"CharlaDev: Charla, Programación y Novedades de IA",0
+monthly,2026-12-01,2026-12-31,UCwGX2cE21VPBEJ49hcprP9w,SupraPixel,4,4,0,0,0,0.056651,pbjJDOCejh0,Lo más raro que traje de Japón 🇯🇵,0
+monthly,2026-12-01,2026-12-31,UCFOSg71CRAJ58IPuV_-jMbw,Tecnonauta,1,1,0,0,0,0.075526,Mg66kmZPxCI,LE SACARON ROJA a TIKTOK!!!,0
+monthly,2026-12-01,2026-12-31,UCXk9Voo5cAfoYbnXjrNZhVw,Pro Android,1,1,0,0,0,0.022014,-RiZRxqcYH0,Lo BUENO y lo MALO del Motorola más IMPORTANTE,0
+monthly,2026-12-01,2026-12-31,UCok_yhjwg4WSx3s_2Yh8ZjQ,Topes de Gama,20,20,0,0,0,0.037579,HDXyhhSPKH8,Si todavía no sabes qué regalar estas Navidades… ¡OJO A ESTA TABLET! 🔥,0
+monthly,2026-12-01,2026-12-31,UCxz7sBKlpcpyCiPwXupRymw,Isa Marcial,14,14,0,0,0,0.04596,4llP66-Ev00,"OnePlus Turbo 7 y Turbo 7 Pro son oficiales con baterías de hasta 10,000 mAh",0
+monthly,2026-12-01,2026-12-31,UCHhfu5p0zydyM-_nw3IJvig,Urban Tecno,11,11,0,0,0,0.047834,OyyrJcf6kNg,Geely E2 y Flyme Auto: el mejor software en un coche chino #geelye2 #flymeauto #urbantecno,0
+monthly,2026-12-01,2026-12-31,UCAuUUnT6oDeKwE6v1NGQxug,TED,9,9,0,0,0,0.026024,JL0VqB-Qs7I,Why Intuition Is the Heart of Music | Fabiola Reyna | TED,0
+monthly,2026-12-01,2026-12-31,UCvQECJukTDE2i6aCoMnS-Vg,Big Think,1,1,0,0,0,0.010929,QW6a3Ovty44,"We asked Big Think experts an un-answerable question… | Michelle Thaller, Alex O'Connor, Mark Manson",0
+monthly,2026-12-01,2026-12-31,UCftwRNsjfRo08xYE31tkiyw,WIRED,6,6,0,0,0,0.017592,HzxGq2B7A3Q,Marine Biologist Fact Checks Deep Sea Slop,0
+monthly,2026-12-01,2026-12-31,UCZYTClx2T1of7BRZ86-8fow,SciShow,5,5,0,0,0,0.021951,gOwDSyKlN0g,Mary Creighton's Very Suspicious Eggnog,0
+monthly,2026-12-01,2026-12-31,UCfdNM3NAhaBOXCafH7krzrA,The Infographics Show,13,13,0,0,0,0.008044,7KSNW-eY7L4,What If You Never Pay Your Credit Card,0
+monthly,2026-12-01,2026-12-31,UC4a-Gbdw7vOaccHmFo40b9g,Khan Academy,3,3,0,0,0,0.008114,GueLOnkCsDU,Stars (part 1) | Earth and space science | Khan Academy,0
+monthly,2026-12-01,2026-12-31,UCBa5G_ESCn8Yd4vw5U-gIcg,Stanford Online,9,9,0,0,0,0.008766,zWkOAev1W7w,Stanford Robotics Seminar ENGR319 | Autumn 2026 | The Problem and the Path to Robotic Dexterity,0
+monthly,2026-12-01,2026-12-31,UCLv7Gzc3VTO6ggFlXY0sOyw,Harvard University,2,2,0,0,0,0.012433,28yLedKhHio,Harvard's interfaith community packages meals for the hungry,0
+monthly,2026-12-01,2026-12-31,UC4EY_qnSeAP1xGsh61eOoJA,YaleCourses,1,1,0,0,0,0.007367,qcjWGBpdH9k,"Purposes of a Yale College Education - Purposes of a College Education, Lecture 26",0
+monthly,2026-12-01,2026-12-31,UCShHFwKyhcDo3g7hr4f1R8A,World Science Festival,2,2,0,0,0,0.01463,Ks19ozJKSws,What would you use AI for?,0
+monthly,2026-12-01,2026-12-31,UCX16cLWl6dCjlZMgUBxgGkA,CuriosaMente,2,2,0,0,0,0.066169,DNb7PqlWCGw,¿Cómo saben los animales a dónde migrar?,0
+monthly,2026-12-01,2026-12-31,UCv05qOuJ6Igbe-EyQibJgwQ,Academia Play,2,2,0,0,0,0.044713,BJlFGJrLKd0,La ciudad de Toledo más grande del mundo está en Ohio,0
+monthly,2026-12-01,2026-12-31,UCBIMW0ZhwULY_x7fdaPRPiQ,Pero eso es otra Historia,1,1,0,0,0,0.033303,53ZSUxUfXRI,¿Puedes fabricar un ANTIBIÓTICO en la Edad de Piedra? | Dr. Stone 2,0
+monthly,2026-12-01,2026-12-31,UCPH3Oz99Y_jrVBCQMjQZNSg,Memorias de Pez,3,3,0,0,0,0.015253,mcmFkJuLaDU,Algo MUY EXTRAÑO ha pasado en OpenAI,0
+monthly,2026-12-01,2026-12-31,UCVbOEcs6RMxXXX3WWNtl_Fw,El Mapa de Sebas,3,3,0,0,0,0.062336,CZlVzntUiMQ,La BRONCA entre China e India en 4 mapas 🇨🇳🇮🇳🔥 - #ChismeGeopolítico,0
+monthly,2026-12-01,2026-12-31,UCIkCzk3ezlAxX5r2OFlHLaQ,julioprofe,1,1,0,0,0,0.020323,J6YaAt4_GW8,Sucesiones cuadráticas | Ej. 1 #julioprofe,0
+monthly,2026-12-01,2026-12-31,UCanMxWvOoiwtjLYm08Bo8QQ,Matemáticas profe Alex,1,1,0,0,0,0.023964,IpJV90fBP5s,Límites a menos infinito | Ejemplo 1,0
+monthly,2026-12-01,2026-12-31,UC3SBuQKzSgDfO2xPhxUJu9g,unProfesor,1,1,0,0,0,0.016049,WNzd1GdtdM0,"Cómo dividir paso a paso: 74 cromos entre 3 amigos, ¿cuántos para cada uno?",0
+monthly,2026-12-01,2026-12-31,UCQ1GpKa15ulyoQuxz7H4rng,DW Documental,7,7,0,0,0,0.011699,jexIXnTQKo4,Pastelerías de Dresde - El arte de la dulce seducción | DW Documental,0
+monthly,2026-12-01,2026-12-31,UCUBIrDsIVzRpKsClMlSlTpQ,BBC News Mundo,16,16,0,0,0,0.045496,RrsDbgyXlpU,Cómo el Imperio romano logró a convertir una fiesta pagana en la Navidad | BBC Mundo,0
+monthly,2026-12-01,2026-12-31,UCLXo7UDZvByw2ixzpQCufnA,Vox,11,11,0,0,0,0.029655,ap2TC5UNp1Q,Will HBO’s updated Harry Potter find its magic?,0
+monthly,2026-12-01,2026-12-31,UCmGSJVG3mCRXVOP4yZrU1Dw,Johnny Harris,1,1,0,0,0,0.01366,TH9gLyvOmlA,Why this Ancient City is Being Buried Alive,0
+monthly,2026-12-01,2026-12-31,UCuCkxoKLYO_EQ2GeFtbM_bw,Half as Interesting,1,1,0,0,0,0.016667,hhLw2Il8z4E,How Singapore Solved Traffic,0
+monthly,2026-12-01,2026-12-31,UCwnKziETDbHJtx78nIkfYug,CaspianReport,1,1,0,0,0,0.101691,JSLF-tfypsc,Why Xi Jinping keeps purging China’s generals,0
+monthly,2026-12-01,2026-12-31,UC6n8I1UDTKP1IWjQMg6_TwA,The B1M,1,1,0,0,0,0.01282,lZON1TUmSWg,Inside The World's Biggest Abandoned Buildings,0
+monthly,2026-12-01,2026-12-31,UCZ4AMrDcNrfy3X6nsU8-rPg,Economics Explained,2,2,0,0,0,0.011829,6wO5VvmwlLY,"Unfortunately, Central Banks Broke Their Lever",0
+monthly,2026-12-01,2026-12-31,UCCKpicnIwBP3VPxBAZWDeNA,Money & Macro,1,1,0,0,0,0.02267,_fWEvA-HZOo,Why is education getting worse almost everywhere?,0
+monthly,2026-12-01,2026-12-31,UCSMqateX8OA2s1wsOR2EgJA,TLDR News,2,2,0,0,0,0.01366,jJLm0ET2v4s,Burnham’s Plan for a ‘UK Senate’,0
+monthly,2026-12-01,2026-12-31,UC-eegKVWEgBCa4OzjnK_PtA,TLDR News EU,2,2,0,0,0,0.016496,Y7HnVRfdYMM,The EU’s Plan to Europeanise Netflix,0
+monthly,2026-12-01,2026-12-31,UC16niRr50-MSBwiO3YDb3RA,BBC News,80,80,0,0,0,0.009797,VmxAiswWzoQ,A momentous year for King Charles III and the Royal Family | BBC News,0
+monthly,2026-12-01,2026-12-31,UCupvZG-5ko_eiXAupbDfxWw,CNN,163,163,0,0,0,0.018298,vmWm3EGQudY,Cubans face anxious Christmas amid US pressure,0
+monthly,2026-12-01,2026-12-31,UCBi2mrWuNuyYy4gbM6fU18Q,ABC News,184,184,0,0,0,0.011249,BHadMcWZDm0,Support grows for US chip export bill; Megaspeed faces potential charges in Singapore,0
+monthly,2026-12-01,2026-12-31,UC8p1vwvWtl6T73JiExfWs1g,CBS News,93,93,0,0,0,0.007694,r99CMzKadck,"Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",0
+monthly,2026-12-01,2026-12-31,UCeY0bbntWzzVIaj2z3QigXg,NBC News,183,183,0,0,0,0.009069,wrvvSktSA1g,Full video: Pope Leo leads Christmas Eve Midnight Mass from the Vatican,0
+monthly,2026-12-01,2026-12-31,UCnsvJeZO4RigQ898WdDNoBw,EL PAÍS,100,100,0,0,0,0.010111,CLu9NwKM3eI,DIRECTO | El Papa León XIV celebra la Santa Misa de Navidad en el Vaticano | EL PAÍS,0
+monthly,2026-12-01,2026-12-31,UCGXbLrVe8vnkiFv7q2vYv3w,El Mundo,53,53,0,0,0,0.014215,N7JxDEz25h0,León XIV alerta del egoísmo y de la violencia entre jóvenes #leonxiv,0
+monthly,2026-12-01,2026-12-31,UClLLRs_mFTsNT5U-DqTYAGg,La Vanguardia,94,94,0,0,0,0.012467,TLoU1Xms8yA,El REY pide “RESPETO y CONCORDIA” en la política en su MENSAJE de NAVIDAD,0
+monthly,2026-12-01,2026-12-31,UCS0lmlVIYVz2qeWlZ_ynIWg,AJ+ Español,18,18,0,0,0,0.108858,N5NFLMDpxOs,La cultura del tianguis protege nuestra identidad,0
+monthly,2026-12-01,2026-12-31,UCafNntv_qTQB26AvbEQNHPw,Aristegui Noticias,120,120,0,0,0,0.027594,A9x2KgDKmiA,Caen 27 presuntos colaboradores de La Familia Michoacana en Edomex,0
+monthly,2026-12-01,2026-12-31,UCUsm-fannqOY02PNN67C0KA,NMás,149,149,0,0,0,0.010814,bctUxKTT61w,"Aparatosos Choque en Calzada Vallejo, CDMX, Deja 3 Lesionados",0
+monthly,2026-12-01,2026-12-31,UCM-GvgUy0EAZU7ZwXKLarkg,López-Dóriga,19,19,0,0,0,0.026845,me3wTKSRa3Y,En Vivo | Joaquín López-Dóriga en Fórmula | 24/12/26,0
+monthly,2026-12-01,2026-12-31,UCUP6qv-_EIL0hwTsJaKYnvw,Azteca Noticias,164,164,0,0,0,0.021769,oKx_51P917E,¡Grecia Quiroz busca gobernar Michoacán!,0
+monthly,2026-12-01,2026-12-31,UCcHtke0raf8vNYLM1Hbq3Jw,Imagen Noticias,208,208,0,0,0,0.011186,1pkWvJFni5M,Chihuahua registra temperaturas de hasta -16 grados | De Pisa y Corre con Paola Rojas,0
+monthly,2026-12-01,2026-12-31,UCTJXx9onKH6g4cWHS9pLqsQ,El HuffPost,7,7,0,0,0,0.01214,L4jHVJWjA_k,El Gobierno aprueba el indulto parcial al exfiscal general Álvaro García Ortiz,0
+monthly,2026-12-01,2026-12-31,UCq-Fj5jknLsUf-MWSy4_brA,T-Series,44,44,0,0,0,0.01013,sdC14mN9uec,Dil Tu Sambhal Lega Na - Acoustic Version | Adhure Hum Adhure Tum | Imran Khan | Bhumi Pednekar,0
+monthly,2026-12-01,2026-12-31,UCpEhnqL0y41EpW2TvWAHD7Q,SET India,190,190,0,0,0,0.004895,mexeyeCLwq4,Crime Spanning 2 Cities | Crime Patrol Satark S2 | Inspector Series |Sign up for Sony LIV on YouTube,0
+monthly,2026-12-01,2026-12-31,UCbCmjCuTUZos6Inko4u57UQ,Cocomelon - Nursery Rhymes,3,3,0,0,0,0.001539,B7scxyZCT3Y,Peanut Butter and Jelly Song! | Making Lunch with YoYo & JJ | CoComelon Nursery Rhymes & Kids Songs,0
+monthly,2026-12-01,2026-12-31,UCK1i2UviaXLUNrZlAFpw_jA,El Reino Infantil,5,5,0,0,0,0.002868,4Kg2hIRzmqM,Dulce Navidad 🎄 BICHIKIDS 🐞 El Reino Infantil,0
+monthly,2026-12-01,2026-12-31,UCcdwLMPsaU2ezNSJU1nFoBQ,Baby Shark - Pinkfong Kids’ Songs & Stories,4,4,0,0,0,0.002578,jrB3Vw8ZuOc,[🎅 NEW] Delivery Driver Baby Shark: Fast and Safe Deliveries | Wheels on the Truck | Pinkfong,0
+monthly,2026-12-01,2026-12-31,UCKAqou7V9FAWXpZd9xtOg3Q,Little Baby Bum - Nursery Rhymes & Kids Songs,5,5,0,0,0,0.005028,6FDV6kT0XU4,Merry Christmas! 🎄✨ Holiday Song Medley | Little Baby Bum,0
+monthly,2026-12-01,2026-12-31,UCJ5v_MCY6GNUBTO8-D3XoAg,WWE,69,69,0,0,0,0.017472,5Rm_XfgKaJw,FULL MATCH: Oba Femi vs. Brock Lesnar | Hell in a Cell Match: SummerSlam 2026,0
+monthly,2026-12-01,2026-12-31,UCvgfXK4nTYKudb0rFR6noLA,UFC,2,2,0,0,0,0.007032,0LqXuAWyeVE,Carlos Prates vs Leon Edwards | FULL FIGHT,0
+monthly,2026-12-01,2026-12-31,UCWJ2lWNubArHWmf3FIHbfcQ,NBA,122,122,0,0,0,0.009824,8AR49SFy8Jo,The Association Crew Revisit 10 CLASSIC NBA Christmas Day Games! 🎄,0
+monthly,2026-12-01,2026-12-31,UCDVYQ4Zhbm3S2dlz7P1GBDg,NFL,77,77,0,0,0,0.010239,RgYkDUNpU20,Houston Texans vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 16,0
+monthly,2026-12-01,2026-12-31,UCpcTrCXblq78GZrTUTLWeBw,FIFA,10,10,0,0,0,0.013528,TEDK5snXqt8,Argentina Complete The Ultimate Comeback v Egypt | 2026 World Cup Highlights,0
+monthly,2026-12-01,2026-12-31,UCTl3QQTvqHFjurroKxexy2Q,Olympic Games,8,8,0,0,0,0.014583,RXp_Vzhu8Oo,Incredible badminton rallies at Paris 2024 🏸🔥,0
+monthly,2026-12-01,2026-12-31,UCTv-XvfzLX3i4IGWAm4sbmA,LALIGA EA SPORTS,54,54,0,0,0,0.026384,C61moFMG-nU,Queda mucho por jugarse en la segunda vuelta de LaLiga. #LALIGAAmerica,0
+monthly,2026-12-01,2026-12-31,UCiWLfSweyRNmLpgEHekhoAg,ESPN,129,129,0,0,0,0.010064,z33rP18Q9Lw,The 2026 Sounds of the Year | ESPN,0
+monthly,2026-12-01,2026-12-31,UC08mnbiC4FykqpHqbEWgFcg,ESPN Deportes,148,148,0,0,0,0.009522,TP3w70gfOdg,Vinícius YA NO ES AMO NI SEÑOR dentro del Real Madrid. Su papel ES SECUNDARIO | Es Así y Punto,0
+monthly,2026-12-01,2026-12-31,UC7_YxT-KID8kRbqZo7MyscQ,Markiplier,4,4,0,0,0,0.025598,DP8_I-5DsDc,TIME to WAKE UP,0
+monthly,2026-12-01,2026-12-31,UCRijo3ddMTht_IHyNSNXpNQ,Dude Perfect,1,1,0,0,0,0.011771,2RzXiGd-3O0,Overtime 53: AVENGERS EDITION,0
+monthly,2026-12-01,2026-12-31,UCY30JRSgfhYXA6i6xX1erWg,Smosh,2,2,0,0,0,0.041828,njOQLN1aFGU,BIG STEPPIN’ - Theyo,0
+monthly,2026-12-01,2026-12-31,UC4PooiX37Pld1T8J5SYT-SQ,Good Mythical Morning,3,3,0,0,0,0.018554,Bmm1pTcK0DI,Tell The Truth Or Eat The Nasty Food with Seth Green (Throwback),0
+monthly,2026-12-01,2026-12-31,UCyps-v4WNjWDnYRKmZ4BUGw,Airrack,1,1,0,0,0,0.011625,rboninyLdiU,Overnight In Abandoned Theme Parks,0
+monthly,2026-12-01,2026-12-31,UCG8rbF3g2AMX70yOd8vqIZg,Logan Paul,1,1,0,0,0,0.028799,BKb6fKR7sdQ,"I Secretly Surprised Strangers With $50,000 For Christmas",0
+monthly,2026-12-01,2026-12-31,UCcgVECVN4OKV6DH1jLkqmcA,Jake Paul,6,6,0,0,0,0.008222,iuWTPbqQSYc,Jake Paul vs Cedric Doumbe OFFICIAL WEIGH INS  [LIVE FROM DUBAI],0
+monthly,2026-12-01,2026-12-31,UCGmnsW623G1r-Chmo5RB4Yw,KSI,1,1,0,0,0,0.005934,kOu5c7LiN3w,KSI REACTS TO PRIME FC vs DANNY AARONS RTG FC! (BALLER LEAGUE UK),0
+monthly,2026-12-01,2026-12-31,UCDogdKl7t7NHzQ95aEwkdMw,Sidemen,1,1,0,0,0,0.016165,ghNHKG0wYZ4,"SIDEMEN SPEND $100,000 ON YOUTUBERS: CHRISTMAS EDITION",0
+monthly,2026-12-01,2026-12-31,UCECJDeK0MNapZbpaOzxrUPA,Luisito Comunica,1,1,0,0,0,0.010914,l9cOol5bH0E,Fui a la ciudad con MÁS NIEVE del mundo (impactante),0
+monthly,2026-12-01,2026-12-31,UCYiGq8XF7YQD00x7wAd62Zg,JuegaGerman,3,3,0,0,0,0.024952,uQLRMfRDLwM,No Abras La Puerta A ESTE HOMBRE!!,0
+monthly,2026-12-01,2026-12-31,UCFR2oaNj02WnXkOgLH0iqOA,Auron,3,3,0,0,0,0.020654,ZTDL_K6IGCY,ENSEÑO A JUGAR FORTNITE A FABIANA SEVILLANO,0
+monthly,2026-12-01,2026-12-31,UCam8T03EOFBsNdR0thrFHdQ,VEGETTA777,9,9,0,0,0,0.023232,TLP0HR5EirU,¡SOY PAPÁ NOEL EN MINECRAFT Y REGALO COSAS A MIS SUSCRIPTORES!,0
+monthly,2026-12-01,2026-12-31,UC8rNKrqBxJqL9izOOMxBJtw,Willyrex,7,7,0,0,0,0.014089,70D15UiSrSo,TRABAJE RECOGIENDO 1000 CARTAS,0
+monthly,2026-12-01,2026-12-31,UCCEmjNPpJYhGDgaEqeeA4HA,TheGrefg,3,3,0,0,0,0.022466,jaOW5JjxD_I,ENCONTRÉ A MI SKIN DE FORTNITE EN LA VIDA REAL - TheGrefg,0
+monthly,2026-12-01,2026-12-31,UCTHaNTsP7hsVgBxARZTuajw,LUZU TV,30,30,0,0,0,0.02492,6_QMRtZP3xo,FLASHANDO SECUENCIA - ESPECIAL NAVIDAD,0
+monthly,2026-12-01,2026-12-31,UCoGDh1Xa3kUCpok24JN5DKA,enchufetv,13,13,0,0,0,0.064224,4MwVBBRHOmU,Así es una típica Navidad en mi familia,0
+monthly,2026-12-01,2026-12-31,UC2RFakE0-eLOWgIVGGGn6tg,Alex Tienda,3,3,0,0,0,0.020354,B1QahFM6eGg,Nuevo León y su Nuevo Parque del Agua 💧🦁,0
+monthly,2026-12-01,2026-12-31,UCTJTpwrK4a-ajXs4-Wry09A,alanxelmundo,1,1,0,0,0,0.059544,YhfTgi3EDmw,Q difícil es encontrar el regalo ideal! Con Gemini y su función Tareas: quedó resuelto  #TeamGemini,0
+monthly,2026-12-01,2026-12-31,UCs8qka8tfhdc69wzXYdtZ3A,LosPolinesios,3,3,0,0,0,0.02932,4p9JMqL4rFI,PASAMOS NAVIDAD EN UNA CASA DEL ÁRBOL | LOS POLINESIOS,0
+monthly,2026-12-01,2026-12-31,UCBYyJBCtCvgqA4NwtoPMwpQ,The Wild Project,21,21,0,0,0,0.021428,a-11U8vE-M8,Luka Magnotta: empezó matando gatos y acabó grabando un vídeo SNUFF | Beatriz de Vicente,0
+monthly,2026-12-01,2026-12-31,UCChMGCqNLPD-QA5caC690aQ,dinosaur vlogs,2,2,0,0,0,0.033526,Dmg7KAbdWQI,El CASO Nisman,0
+monthly,2026-12-01,2026-12-31,UC5rJaxmE3UyVz59OGxbPdAg,Noticias Robotitus ,3,3,0,0,0,0.036321,Illz-6SkhBs,Físicos Conectan un Avión en Pleno Vuelo con un solo Átomo,0
+monthly,2026-12-01,2026-12-31,UCMbQbVilo-nezMvwf1BZfAA,CienciaDeSofa,1,1,0,0,0,0.029536,Mdc21Q2J1FQ,¿Por qué el hielo flota en el agua?,0
+monthly,2026-12-01,2026-12-31,UCUXLlsi8mQeP0TvGbmSn8iw,Sopitas,11,11,0,0,0,0.035072,cvkUWY7oTj0,"Que la vergüenza cambie de bando, así es como el periodismo y la literatura rompen el silencio",0
+monthly,2026-12-01,2026-12-31,UCq2otJm7A6jGGcGFEks0HVw,Se Regalan Dudas Podcast,1,1,0,0,0,0.014002,9tmabvVE464,¡Nuestos nuevos libros nos llevaron a la FIL!  Te enseñamos cómo fue| Se Regalan Dudas,0
+monthly,2026-12-01,2026-12-31,UCUFoQUaVRt3MVFxqwPUMLCQ,StudioBinder,1,1,0,0,0,0.017024,2kIr08HHOkM,Christopher Nolan's Unofficial Christmas Movie,0
+monthly,2026-12-01,2026-12-31,UCVjsbqKtxkLt7bal4NWRjJQ,The Take,1,1,0,0,0,0.012644,hv_ofK47_00,Love Actually Gets Weirder The Closer You Look,0
+monthly,2026-12-01,2026-12-31,UC2iUwfYi_1FCGGqhOUNx-iA,ScreenRant,5,5,0,0,0,0.00896,6ztcLPSefds,The Lord of the Rings Trailer Hides a 17-Year Mystery,0
+monthly,2026-12-01,2026-12-31,UCYUQQgogVeQY8cMQamhHJcg,CinemaSins,6,6,0,0,0,0.014361,aTm9Th1nghQ,Everything Wrong With Bad Santa In 27 Minutes Or Less,0
+monthly,2026-12-01,2026-12-31,UCodbH5mUeF-m_BsNueRDjcw,Overly Sarcastic Productions,2,2,0,0,0,0.164276,erOfXenWM9U,Legends Summarized: Journey to the West (Part XIV),0
+monthly,2026-12-01,2026-12-31,UCMmaBzfCCwZ2KqaBJjkj0fw,Kings and Generals,4,4,0,0,0,0.025187,desrbv2D4w4,Babur’s Rise: The Mughal Empire’s Brutal Origins,0
+monthly,2026-12-01,2026-12-31,UC6RTPEfYFMcb0-HLLMEpLdw,Caja de Peliculas,1,1,0,0,0,0.027849,EkUtoWS9C4I,DUNE 3: ¿Demasiado CONFUSA?,0
+monthly,2026-12-01,2026-12-31,UC66soxYX4IBUF4V94EdyYBQ,ZEPfilms,2,2,0,0,0,0.019637,3AUlCmv_4nM,NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER,0
+monthly,2026-12-01,2026-12-31,UCtvu0f5wRLBRYISBw_3NDsg,Fuera de Foco,2,2,0,0,0,0.024321,kxCmSYzj-Ok,FALLECE CLINT EASTWOOD | AVENGERS ¿PERDERÁ DINERO? | PROTESTAS VS JK ROWLING,0
+monthly,2026-12-01,2026-12-31,UCGdQlv3wbQPK6Iv3YAYvTKA,Relatos de la Noche,2,2,0,0,0,0.033266,zrWIHjl1bks,NUNCA ACEPTES REGALOS DE NAVIDAD DE UN EXTRAÑO,0
+monthly,2026-12-01,2026-12-31,UC-UcKEWOSpz0AfY33TrYw3g,Nekojitablog,1,1,0,0,0,0.056282,m1QfGqHUEkw,Así es la COMIDA NAVIDEÑA ARTÍSTICA EN JAPÓN | 4 Recetas Fáciles,0
+monthly,2026-12-01,2026-12-31,UCcAd5Np7fO8SeejB1FVKcYw,Best Ever Food Review Show,2,2,0,0,0,0.049549,KsOTkyV5WJs,Country #71 PANAMA 🇵🇦,0
+monthly,2026-12-01,2026-12-31,UCyEd6QBSgat5kkC6svyjudA,Mark Wiens,2,2,0,0,0,0.008681,cQjiPOmtKSQ,London’s 25 BEST Restaurants to Try in Your Lifetime!! (Full Documentary),0
+monthly,2026-12-01,2026-12-31,UCJHA_jMfCvEnv-3kRjTCQXw,Binging with Babish,1,1,0,0,0,0.01339,agpI2Q9eT-A,Recreating The Big Ball Burger from GTA VI | With Babish,0
+monthly,2026-12-01,2026-12-31,UCbpMy0Fg74eXXkvxJrtEn3w,Bon Appétit,2,2,0,0,0,0.008004,isHce_onJmg,Our 7 Favorite High-Protein Breakfasts | Test Kitchen Talks | Bon Appétit,0
+monthly,2026-12-01,2026-12-31,UCfyehHM_eo4g5JUyWmms2LA,Sorted Food,3,3,0,0,0,0.022222,a6xjsaYmL7U,Can 2 Chefs Make Amazing Dishes From Christmas Scraps? | Sorted Food,0
+monthly,2026-12-01,2026-12-31,UCRzPUBhXUZHclB7B5bURFXw,Eater,1,1,0,0,0,0.010269,4tsRsbo1IO8,Inside NYC's Tiny Korean Fried Chicken Joint Beneath the Subway Tracks — The Experts,0
+monthly,2026-12-01,2026-12-31,UC4ijq8Cg-8zQKx8OH12dUSw,Kara and Nate,2,2,0,0,0,0.026224,LWP3S55hqDo,Being pregnant is magical 🥹 but I’m also excited to enjoy these 6 things again soon 💃🏻,0
+monthly,2026-12-01,2026-12-31,UCjgl7IsyBNE6bl7d5RnnFXg,Cocina con Coqui,1,1,0,0,0,0.066217,ftNiCFpSdIw,Convierto mi casa en un Restaurante Japonés 🍣,0
+monthly,2026-12-01,2026-12-31,UCmObdAaNbtVVR1OkKUsdgqg,Las Recetas de MJ,3,3,0,0,0,0.016507,LoDezsE4PQ0,Aperitivos para Navidad a base de latas: fáciles y festivos,0
+monthly,2026-12-01,2026-12-31,UCucNB6GOncGkTMB55ZrjYvg,Recetas de Esbieta,1,1,0,0,0,0.060315,giBAF7QXs_I,Por qué las angulas cuestan 1.300 € el kilo (y el enigma de su cría),0
+monthly,2026-12-01,2026-12-31,UCLeusrqEwSzLNTDAVxPbi3w,Mariel de Viaje,2,2,0,0,0,0.026835,IHKC0Ydtuts,"Caminé entre CASCADAS CONGELADAS l BANFF, Alberta, Canadá 🇨🇦",0
+monthly,2026-12-01,2026-12-31,UCRfa8Ea9f96LGXE3nvEYm7w,Mundukos,1,1,0,0,0,0.019554,L9VQa-prBKc,Viva Aerobús y Volaris se fusionan: ¿Qué cambia para los viajeros?,0
+monthly,2026-12-01,2026-12-31,UC2D2CMWXMOVWx7giW1n3LIg,Andrew Huberman,3,3,0,0,0,0.02541,MOSVyWCCFnQ,"Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",0
+monthly,2026-12-01,2026-12-31,UC0QHWhjbe5fGJEPz3sVb6nw,Doctor Mike,2,2,0,0,0,0.011529,1h3ZbJEpw4Q,Why I NEVER Trust Before & After Photos,0
+monthly,2026-12-01,2026-12-31,UCabaQPYxxKepWUsEVQMT4Kw,Healthcare Triage,1,1,0,0,0,0.025882,PLEkjV0S7OI,Cervical Cancer Screening at Home,0
+monthly,2026-12-01,2026-12-31,UCddn8dUxYdgJz3Qr5mjADtA,NutritionFacts.org,5,5,0,0,0,0.050682,-nHKsULS_5U,Friday Favorites: The Impacts of Plant-Based Diets on Breast Cancer and Prostate Cancer,0
+monthly,2026-12-01,2026-12-31,UCkJEpR7JmS36tajD34Gp4VA,Psych2Go,4,4,0,0,0,0.055257,XpvCqDYe6ww,You don't have to be happy today 🖤 #grief #mentalhealthmatters #holidays,0
+monthly,2026-12-01,2026-12-31,UCpuqYFKLkcEryEieomiAv3Q,Therapy in a Nutshell,1,1,0,0,0,0.024492,2dbeV06L3AQ,What to Do When Trauma Comes Back,0
+monthly,2026-12-01,2026-12-31,UClHVl2N3jPEbkNJVx-ItQIQ,HealthyGamerGG,2,2,0,0,0,0.016343,A2HL3J2I0H4,Why ADHD Meds Don't Fix Your ADHD,0
+monthly,2026-12-01,2026-12-31,UC04FyDIvYXNecpbG8gyOw4A,Meta,1,1,0,0,0,0.032143,EQEBqyOA488,How an Accessibility Expert Uses Meta’s AI Glasses,0
+monthly,2026-12-01,2026-12-31,UCbY9xX3_jW5c2fjlZVBI4cg,TheAIGRID,7,7,0,0,0,0.014679,Z9suDSztQWM,Anthropic’s New Claude Opus 5.6 Is Actually INSANE,0
+monthly,2026-12-01,2026-12-31,UCR9j1jqqB5Rse69wjUnbYwA,All About AI,2,2,0,0,0,0.008918,VH14v0Qa9zM,30 AI Predictions for 2027: The Point of No Return,0
+monthly,2026-12-01,2026-12-31,UCJl1YajcPWTeJNsQhGyMIMg,FalconMasters,6,6,0,0,0,0.084266,Ly0VhWiFMSk,36. Componentes Genéricos en React | Curso de Typescript,0
+monthly,2026-12-01,2026-12-31,UCbx_d228PdYwgB4Jz202SIQ,Gentleman Programming,3,3,0,0,0,0.028307,jiZfc0i-V8E,¿Programás más rápido o tenés más trabajo con la IA? | Sin Humo,0
+monthly,2026-12-01,2026-12-31,UCuFFtHWoLl5fauMMD5Ww2jA,CBC News,78,78,0,0,0,0.007439,4aM0gr3PRlg,King Charles’s 2026 Christmas message,0
+monthly,2026-12-01,2026-12-31,UCoMdktPbSTixAyNGwb-UYkQ,Sky News,108,108,0,0,0,0.010086,4kcfqIQHjio,King’s Christmas message 2026 | Watch in full,0
+monthly,2026-12-01,2026-12-31,UCIRYBXDze5krPDzAEOxFGVA,Guardian News,13,13,0,0,0,0.010313,3p3Ywe3OVp0,Andy Burnham delivers Christmas message to the country,0
+monthly,2026-12-01,2026-12-31,UChqUTb7kYRX8-EiaN3XFrSQ,Reuters,111,111,0,0,0,0.010474,v7f4-oneeGU,Pope Leo is so worried about AI it's even in his Christmas sermon,0
+monthly,2026-12-01,2026-12-31,UC52X5wxOL_s5yw0dQk7NtgA,Associated Press,88,88,0,0,0,0.016575,je5Y6TWrE4s,"Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",0
+monthly,2026-12-01,2026-12-31,UCNye-wNBqNL5ZzHSJj3l8Bg,Al Jazeera English,158,158,0,0,0,0.032521,uVOL_OeFff0,Poverty Rates in Europe Reach Their Highest Levels in Two Decades,0
+monthly,2026-12-01,2026-12-31,UCknLrEdhRCp1aegoMqRaCZg,DW News,101,101,0,0,0,0.022054,j4UABCfI2m8,Christmas in the shadow of settler violence | DW News,0
+monthly,2026-12-01,2026-12-31,UCz8QaiQxApLq8sLNcszYyJw,Firstpost,185,185,0,0,0,0.008238,ZU0AzGTslFE,"Sheikh Hasina to Return on Dec 28, Awami League Confirms | Tarique's Big Test | Vantage",0
+monthly,2026-12-01,2026-12-31,UCTrQ7HXWRRxr7OsOtodr2_w,Channel 4 News,35,35,0,0,0,0.017043,wPao4jjYAiI,Ukraine Russia Christmas ceasefire appears to hold as Europe calls for extension,0
+monthly,2026-12-01,2026-12-31,UCsN32BtMd0IoByjJRNF12cw,60 Minutes,9,9,0,0,0,0.01058,BLbra4cJ12Y,Up In Smoke; Singapore; Olivia Rodrigo | 60 Minutes Full Broadcast,0
+monthly,2026-12-01,2026-12-31,UCn8zNIfYAQNdrFRrr8oibKw,VICE,1,1,0,0,0,0.006511,0n_zofxtdpM,The REAL Witches Of Cheshire | RULE BRITANNIA,0
+monthly,2026-12-01,2026-12-31,UC6ZFN9Tx6xh-skXCuRHCDpQ,PBS NewsHour,95,95,0,0,0,0.019704,Cw6lD__IJHM,"WATCH: In Christmas Eve calls to service members, Trump says U.S. on cusp of ‘victory’ in Iran",0
+monthly,2026-12-01,2026-12-31,UCFxHplbcoJK9m70c4VyTIxg,MILENIO,202,202,0,0,0,0.008129,WyDbsakitsY,Amputan dedos a un afectado de la explosión de la GAM; tiene 65% de quemaduras en el cuerpo,0
+monthly,2026-12-01,2026-12-31,UCt7k7y_xTkkc1Jeh7cdAjDQ,SinEmbargo Al Aire,137,137,0,0,0,0.049437,SpMnMFVKBE0,Ruffo y el acceso desigual a la justicia,0
+monthly,2026-12-01,2026-12-31,UCqaOSuXiGdnuoqXBda-XD2A,Canal Once,51,51,0,0,0,0.027937,P7VsJXg_7dM,Conciertos OSIPN - El Cascanueces Ballet (25/12/2026),0
+monthly,2026-12-01,2026-12-31,UCDYT9mM3L_ByrPYMyl0MGGg,BBC Ideas,2,2,0,0,0,0.030842,qDdp1yPmjLY,Could we ever bring a dinosaur back to life?,0
+monthly,2026-12-01,2026-12-31,UC88lvyJe7aHZmcvzvubDFRg,Timeline - World History Documentaries,7,7,0,0,0,0.006818,uugpRB0PtBU,The True Story Behind Iconic Photographs That Changed British History Forever,0
+monthly,2026-12-01,2026-12-31,UC9MAhZQQd9egwWCxrwSIsJQ,HISTORY,31,31,0,0,0,0.008457,Q3SJFLKohJ0,"The Earthquake That Reversed a River | Mega Disasters (S1, E6) | Full Episode",0
+monthly,2026-12-01,2026-12-31,UCW39zufHfsuGgpLviKh297Q,DW Documentary,5,5,0,0,0,0.007225,-tq2HFcLlVU,Dresden's patisseries - The art of sweet temptation | DW Documentary,0
+monthly,2026-12-01,2026-12-31,UCcyq283he07B7_KUX07mmtA,Business Insider,17,17,0,0,0,0.014716,mjvjFkodyuw,Brands want #ChatGPT to recommend their products. Here's why #GEO is gaining traction. #marketing,0
+monthly,2026-12-01,2026-12-31,UCeiYXex_fwgYDonaTcSIk6w,MinuteEarth,4,4,0,0,0,0.061702,En5rSRdMh08,Why Did Birds Lose Their Teeth?,0
+monthly,2026-12-01,2026-12-31,UCmDTrq0LNgPodDOFZiSbsww,xQc,24,24,0,0,0,0.02381,o-faxcXfWNU,xQc playtests his vibecoded game to perfection,0
+monthly,2026-12-01,2026-12-31,UCrPseYLGpNygVi34QpGNqpA,Ludwig,8,8,0,0,0,0.006455,WJNOit2ZaPg,Speedrunning Until I Beat Krillion,0
+monthly,2026-12-01,2026-12-31,UCAW-NpUFkMyCNrvRSSGIvDQ,Ninja,1,1,0,0,0,0.014745,Yyti0yEk5Aw,Fortnite Went Crazy This Season,0
+monthly,2026-12-01,2026-12-31,UCoz3Kpu5lv-ALhR4h9bDvcw,shroud,4,4,0,0,0,0.00679,ueMnjw_q1H0,I Understand It Now...,0
+monthly,2026-12-01,2026-12-31,UCvCfpQXRXdJdL07pzTIA6Cw,Kai Cenat Live,13,13,0,0,0,0.017704,qJb0UuHrHzk,Opening Christmas Presents From My Viewers!,0
+monthly,2026-12-01,2026-12-31,UCWsDFcIhY2DBi3GB5uykGXA,IShowSpeed,4,4,0,0,0,0.020621,OZahxEpKnqE,I JOINED BTS!,0
+monthly,2026-12-01,2026-12-31,UCRAEUAmW9kletIzOxhpLRFw,Sykkuno,7,7,0,0,0,0.009391,BArF5kUEOnk,MERRY CHRISMAS EVE,0
+monthly,2026-12-01,2026-12-31,UCWxlUwW9BgGISaakjGM37aw,Valkyrae,4,4,0,0,0,0.009664,ujyLpP4Xa0Q,"🔴LIVE! MARATHON PLANNING, FINISHING PICO PARK 2 WITH GTAVRP FRIENDS, AND VALO [PART 2]",0
+monthly,2026-12-01,2026-12-31,UCujyjxsq5FZNVnQro51zKSQ,fuslie,4,4,0,0,0,0.008863,HaUDikcATcI,"MORE WISHLISTS! SPENDING $20,000 ON CHAT 🎁🎄(short stream, i g2g home tn)",0
+monthly,2026-12-01,2026-12-31,UC_wSuaxwUYsJOBZDWwHIQZg,QuarterJade,5,5,0,0,0,0.015571,f86m5OFNffI,spending christmas eve with yall!,0
+monthly,2026-12-01,2026-12-31,UCtoaZpBnrd0lhycxYJ4MNOQ,HasanAbi,12,12,0,0,0,0.015419,CgOZ3ZuSrek,THE MAN WHO OWNS ALL THE MEDIA JUST GOT EXPOSED,0
+monthly,2026-12-01,2026-12-31,UCDK9qD5DAQML-pzrtA7A4oA,OfflineTV,1,1,0,0,0,0.021909,vi5Og7Tca_Q,"OFFLINETV $100,000 WHITE ELEPHANT",0
+monthly,2026-12-01,2026-12-31,UCq6VFHwMzcMXbuKyG7SQYIg,penguinz0,10,10,0,0,0,0.018727,vYoMS5OjmGA,She's So Weird,0
+monthly,2026-12-01,2026-12-31,UC3tNpTOHsTnkmbwztCs30sA,Northernlion,15,15,0,0,0,0.01057,s-1trxVWEpM,When your deck actually does something (Slay the Spire 2 Multiplayer),0
+monthly,2026-12-01,2026-12-31,UCtu2BCnJoFGRBOuIh570QWw,Sodapoppin,18,18,0,0,0,0.00587,1T24KwIC_9M,Sodapoppin Thought He Finally Mastered This Gold Farm,0
+monthly,2026-12-01,2026-12-31,UCjiXtODGCCulmhwypZAWSag,Jynxzi,10,10,0,0,0,0.009749,rSVE3g4KpHc,MERRY CHRISTMAS EVE,0
+monthly,2026-12-01,2026-12-31,UC06rPIABrthG0hwLTVhINLA,ElMariana,2,2,0,0,0,0.017983,2ahkv8Tl2c8,MI PRIMERA CHAMBA: IMPRESIONES 3D ELMARIANA 😎,0
+monthly,2026-12-01,2026-12-31,UC3gWLlG7mTnOS5KW9aM9fZQ,Roier,3,3,0,0,0,0.041855,WROe9DUfRT8,ROBÉ UN CARGUERO GIGANTE EN GTA 6 !!,0
+monthly,2026-12-01,2026-12-31,UC8h85qEsJ25Os5THPu6QpHg,Spursito,1,1,0,0,0,0.019817,EWJ8SJqTGYY,Me HUMILLARON en el TORNEO de ARGENTINA,0
+monthly,2026-12-01,2026-12-31,UCR78-TgVProeAWtUuPr8QUA,perxitaa,1,1,0,0,0,0.016437,w5N84zKnwOs,¿PUEDO GANAR A UNA PILOTO PROFESIONAL EN KARTS?,0
+monthly,2026-12-01,2026-12-31,UCi7TVXyvrIwqeS9tfYD8UDA,DjMaRiiO,2,2,0,0,0,0.010425,o_hbJ9mtPLA,"PRIMER FICHAJE ESTRELLA, ESTADIO Y ENTRADAS PARTIDAZO DE YOUTUBERS 7 (ESPAÑA VS ARGENTINA) DjMaRiiO",0
+monthly,2026-12-01,2026-12-31,UCcjIvuxmWlS5IEQ0JdPV4Ng,Rubius Z,2,2,0,0,0,0.034541,mCeIhrpYrvI,Probé el Mod de Arañas REALES (con Aracnofobia),0
+monthly,2026-12-01,2026-12-31,UCaY_-ksFSQtTGk0y1HA_3YQ,Ibai,5,5,0,0,0,0.047917,1ZJtbVfxG_k,Mensaje para Gero Arias.,0
+monthly,2026-12-01,2026-12-31,UCvGiJYBPgVP7W1ypE3DKOqA,byViruZz,1,1,0,0,0,0.011817,KatYBy3HgQA,Probé Todos Los Menús De $1 En Estados Unidos,0
+monthly,2026-12-01,2026-12-31,UCKqH_9mk1waLgBiL2vT5b9g,VanossGaming,2,2,0,0,0,0.033488,0WRicUeoXm4,Uno Funny Moments - Brian Plays On An Airplane!,0
+monthly,2026-12-01,2026-12-31,UCYVinkwSX7szARULgYpvhLw,Ali-A,2,2,0,0,0,0.013757,EwqQ-t93dTM,"Revealing My $100,000 Fortnite Locker!",0
+monthly,2026-12-01,2026-12-31,UCTkXRDQl0luXxVQrRQvWS6w,Dream,1,1,0,0,0,0.033541,lD4hM0P7hBI,Minecraft Speedrunner VS 6 Hunters FINALE REMATCH,0
+monthly,2026-12-01,2026-12-31,UCqynl7rdtktKMQESdSBmE-g,Sapnap,1,1,0,0,0,0.026044,fsp1iHTs8yI,6 Hunters VS 1 Minecraft Speedrunner (Finale Rematch),0
+monthly,2026-12-01,2026-12-31,UC2wKfjlioOCLP4xQMOWNcgg,Typical Gamer,6,6,0,0,0,0.008276,nIjaRsRD6BU,🔴 LIVE! - COOKING WITH TYPICAL GAMER and SAMARA REDWAY! (IRL STREAM),0
+monthly,2026-12-01,2026-12-31,UCJZam2u1G0syq3kyqrCXrNw,PrestonPlayz,2,2,0,0,0,0.009641,KTszNiViR1I,"Minecraft, but Crafting is Backwards...",0
+monthly,2026-12-01,2026-12-31,UCwIWAbIeu0xI0ReKWOcw3eg,Unspeakable,2,2,0,0,0,0.017634,kEM7vtSOiTE,Jumanji broke into the real world and we’re racing for our lives!,0
+monthly,2026-12-01,2026-12-31,UCzYfz8uibvnB7Yc1LjePi4g,Aphmau,7,7,0,0,0,0.017303,CaW7386HoQk,Aphmau BROKE HER ARM!,0
+monthly,2026-12-01,2026-12-31,UCfLuMSIDmeWRYpuCQL0OJ6A,Kwebbelkop,1,1,0,0,0,0.029223,JEDMACbrS0I,"GTA 6 You Laugh, You Lose",0
+monthly,2026-12-01,2026-12-31,UCClNRixXlagwAd--5MwJKCw,H2ODelirious,5,5,0,0,0,0.019914,sMppYS5pL_I,THEY NEVER SEEN ME MURDER!!! - GOOSE GOOSE DUCK,0
+monthly,2026-12-01,2026-12-31,UCshoKvlZGZ20rVgazZp5vnQ,CaptainSparklez,1,1,0,0,0,0.019332,nVOCPsUEiR4,Things I'm Most Worried About In Moving To Japan,0
+monthly,2026-12-01,2026-12-31,UCR9Gcq0CMm6YgTzsDxAxjOQ,Grian,2,2,0,0,0,0.05638,5ZAvIULIuFU,Hermitcraft 11: Episode 31 - THE EGG QUARTERS!,0
+monthly,2026-12-01,2026-12-31,UC4qdHN4zHhd4VvNy3zNgXPA,SmallishBeans,2,2,0,0,0,0.061291,ljPfUVbMC9M,The Rainbow Forest! | Hermitcraft Season 11 | Ep.33,0
+monthly,2026-12-01,2026-12-31,UCzTlXb7ivVzuFlugVCv3Kvg,LDShadowLady,2,2,0,0,0,0.048662,24h-PyHu1H4,Christmas on Festivale SMP | Ep. 15,0
+monthly,2026-12-01,2026-12-31,UCqJ5zFEED1hWs0KNQCQuYdQ,Mikecrack,2,2,0,0,0,0.017092,F9VuJla55QQ,Una FAN LOCA me SECUESTRÓ en Minecraft! 😳😰 LOS VECINOS #12 (Mikecrack),0
+monthly,2026-12-01,2026-12-31,UCH3h4jRKn3lJo0uORqqESPg,Acenix,2,2,0,0,0,0.017696,dAddsQ7I7Oo,Minecraft Pero Los Bloques Dan POKÉMON .EXE,0
+monthly,2026-12-01,2026-12-31,UCYcdw2wL6W6iGBKZgGK_Hjw,Folagor03,9,9,0,0,0,0.082474,zR-qYAFoimA,Pokémon Super W Ep.21 - DEBERIAMOS BANEAR ESTO. SIN COÑA NINGUNA. MIRADLO. FELIZ NAVIDAD.,0
+monthly,2026-12-01,2026-12-31,UC-cnbLlplnXA4oc7rR21qzg,Lyna,6,6,0,0,0,0.008253,shzodEsGb6E,SOBREVIVIMOS a los PEORES DESASTRES en Brookhaven Roblox,0
+monthly,2026-12-01,2026-12-31,UCvnNkJsbONVhdXuHY_LpsdA,ElRichMC - Minecraft & Gaming a otro nivel,3,3,0,0,0,0.037248,cMfegintsxk,"EliteCraft 4 Ep7, POLLITOS EN EL END",0
+monthly,2026-12-01,2026-12-31,UCYLNGLIzMhRTi6ZOLjAPSmw,Shakira,1,1,0,0,0,0.037449,d7-1k2jjkhI,Shakira x Wil.i.am | 2026 American Business Forum,0
+monthly,2026-12-01,2026-12-31,UC_Av98lDjf5KvFib5elhpYg,Rauw Alejandro,1,1,0,0,0,0.103517,0JRJ3xqwaD4,Detrás de #RedBullChapters en Nueva York ✨,0
+monthly,2026-12-01,2026-12-31,UCOhtMAg7xh8wv_wUHMgFc-Q,PostMaloneVEVO,1,1,0,0,0,0.026846,W1kZ_Gpcv2U,Post Malone - The Making of 'Congratulations' (Vevo Footnotes) ft. Quavo,0
+monthly,2026-12-01,2026-12-31,UCeLHszkByNZtPKcaVXOCOQQ,Post Malone,3,3,0,0,0,0.025703,-ZsqDar-kI8,"Post Malone - ""Leave"" at the Hollywood Palladium (Live from YouTube Music Nights)",0
+monthly,2026-12-01,2026-12-31,UC3IZKseVpdzPSBaWxBxundA,HYBE LABELS,3,3,0,0,0,0.088858,GxnKvB1MRms,호시 (HOSHI) 'TTEOKBOKKI' Special Film,0
+monthly,2026-12-01,2026-12-31,UCaO6TYtlC8U5ttz62hTrZgg,JYP Entertainment,2,2,0,0,0,0.08872,m9c_FyYgxcQ,"Lee Know ""KNOW"" Trailer",0
+monthly,2026-12-01,2026-12-31,UCT9zcQNlyht7fRlcjmflRSA,ImagineDragons,1,1,0,0,0,0.032267,vw3gB9lvjT0,Imagine Dragons - Don't Forget Where You Came From (Official Lyric Video),0
+monthly,2026-12-01,2026-12-31,UCbulh9WdLtEXiooRcYK7SWw,Metallica,3,3,0,0,0,0.021172,UpGLnWT0KAA,"Metallica: Enter Sandman (Live in Uncasville, Connecticut - November 21, 2026)",0
+monthly,2026-12-01,2026-12-31,UCvlE5gTbOvjiolFlEm-c_Ow,Vlad and Niki,3,3,0,0,0,0.00208,nEXpAlVSHtE,Vlad and Niki Save Christmas!,0
+monthly,2026-12-01,2026-12-31,UCJplp5SjeGSdVdwsfb9Q7lQ,Like Nastya,1,1,0,0,0,0.001237,9cEgtDGY4gM,Nastya and friends use a teleporter to travel,0
+monthly,2026-12-01,2026-12-31,UChGJGhZ9SOOHvBB0Y4DOO_w,Ryan's World,8,8,0,0,0,0.013509,RwWu5o3-2Cs,Build The Perfect Squishy With ONLY $20!,0
+monthly,2026-12-01,2026-12-31,UCk8GzjMOrta8yxDcKfylJYw,✿ Kids Diana Show,4,4,0,0,0,0.006265,RUQzXB-AbJ4,Kids Build a Christmas Hotel for Santa and His Friends!,0
+monthly,2026-12-01,2026-12-31,UCgFXm4TI8htWmCyJ6cVPG_A,Toys and Colors,3,3,0,0,0,0.003355,DeyvGYu3ZJI,Ellie & Bobby Accidentally Ruins Wendy's Painting!,0
+monthly,2026-12-01,2026-12-31,UCBnZ16ahKA2DZ_T5W0FPUXg,ChuChu TV Nursery Rhymes & Kids Songs,1,1,0,0,0,0.002044,5KypjrobRE0,Counting 1 to 5 with Strawberries & Cookies! 🍓🍪 Number Song | Bestie & Friends by ChuChu TV,0
+monthly,2026-12-01,2026-12-31,UCVzLLZkDuFGAE2BGdBuBNBg,Bluey - Official Channel,8,8,0,0,0,0.0018,-ChUf44TUs8,Bluey's Silent Night Before Christmas 😴 ✨ | Festive Fun for Christmas Eve 🎅 | Bluey,0
+monthly,2026-12-01,2026-12-31,UCAOtE1V7Ots4DjM8JLlrYgg,Peppa Pig - Official Channel,27,27,0,0,0,0.002816,AURnFUIOcDg,Peppa Pig & George’s Frosty Winter Fun! ❄️ Christmas Games & Giggles | Kids Cartoons | 4K,0
+monthly,2026-12-01,2026-12-31,UC5PYHgAzJ1wLEidB58SK6Xw,Blippi - Educational Videos for Kids,1,1,0,0,0,0.001422,IJOwAL0MYVw,Blippi Throws a Holiday Party!🎁,0
+monthly,2026-12-01,2026-12-31,UCoookXUzPciGrEZEXmh4Jjg,Sesame Street,5,5,0,0,0,0.010143,VkkRcI4LfCc,Celebrating with Friends and Family 🎉 🎂 | FOUR Sesame Street Full Episodes,0
+monthly,2026-12-01,2026-12-31,UCUe6ZpY6TJ0no8jI4l2iLxw,Nick Jr.,5,5,0,0,0,0.00599,S9vOQCQL9WY,Teeny Turtles' Best Ninja Battles! 🥷 | Teeny Mutant Ninja Turtles | 30 Minutes | Nick Jr.,0
+monthly,2026-12-01,2026-12-31,UCMsgXPD3wzzt8RxHJmXH7hQ,Cartoon Network,2,2,0,0,0,0.049654,HH1FY9S_koI,Ice Bear v. Cyber City | We Baby Bears | Cartoon Network,0
+monthly,2026-12-01,2026-12-31,UCu59yAFE8fM0sVNTipR4edw,Masha and The Bear,6,6,0,0,0,0.001636,Hio8JRUs1tk,🏆🔝 Top-10 2026 ⭐🥇 Favorite Episodes Cartoon Collection 🎬 Masha and the Bear 2026,0
+monthly,2026-12-01,2026-12-31,UC4NALVCmcmL5ntpV0thoH6w,LooLoo Kids - Nursery Rhymes and Children's Songs,2,2,0,0,0,0.001267,jWWldpI9BXk,"Wheels on the Bus + Rain Rain Go Away | Play, Learn and Sing with Johny | LooLoo Kids",0
+monthly,2026-12-01,2026-12-31,UCvksjnr7kInzcIjMpJpqF2A,Little Angel: Nursery Rhymes & Kids Songs,3,3,0,0,0,0.003965,7C-zFQ1kLTU,Jill and the Nutcracker’s Magical Dream! 🎄✨ Little Angel Nursery Rhymes & Kid Songs,0
+monthly,2026-12-01,2026-12-31,UC2xjgvWb9cx5F637XjsUNxw,toycantando,1,1,0,0,0,0.006225,shKtMYJgq_k,"Mis Amigos los Insectos, Una Abejita 🐝 Y Más Canciones Infantiles de Bichitos | Toy Cantando",0
+monthly,2026-12-01,2026-12-31,UCYQo8CdhXD22qfwUBUw591Q,El Payaso Plim Plim,4,4,0,0,0,0,VvRMQrEd1TM,Decoramos Una Galleta de Reno con Bam Pastelero 🦌🍪🎄 Videos Educativos Para Niños | Plim Plim,0
+monthly,2026-12-01,2026-12-31,UCnB5W_ZJgiDFnklejRGADxw,Pocoyó 🇪🇸 Español - Canal Oficial,5,5,0,0,0,0.004065,qzrJZM6ZRMg,🎉 ¡LA CELEBRACIÓN DE AÑO NUEVO DE BEBÉ POCOYÓ 2027! | Pocoyó 🇪🇸 Español | Dibujos Animados,0
+monthly,2026-12-01,2026-12-31,UCFJJziTVsiIVSyRKvXHX37g,Canticos - Bilingual Nursery Rhymes & Kids Songs,10,10,0,0,0,0.001334,ml8pxmct5cQ,Noche de Paz y Villancicos y Best Christmas Songs & Carols for Kids @canticosworld,0
+monthly,2026-12-01,2026-12-31,UC4YImPQT-_0kCh5joATwyhw,Blippi en Español,5,5,0,0,0,0.00202,U57nwN7nO4E,⭐NUEVO⭐ Blippi hace galletas deliciosas 🍪🍪 Blippi Español,0
+monthly,2026-12-01,2026-12-31,UC4rlAVgAK0SGk-yTfe48Qpw,BRIGHT SIDE,24,24,0,0,0,0.008785,ZztdHO_weck,"3I/ATLAS Is a Message from Another Star System, Scientists Say",0
+monthly,2026-12-01,2026-12-31,UC295-Dw_tDNtZXFeAPAW6Aw,5-Minute Crafts,10,10,0,0,0,0.004572,71nfJwGl3IE,"Kitchen Upgrades 🌟 Tools, Gadgets, Hacks & More",0
+monthly,2026-12-01,2026-12-31,UC-2hhqBG5Su7s91_HmhaODQ,Fox Deportes,126,126,0,0,0,0.008668,N9TONz3K7lk,"ESPAÑA vs ARGENTINA, los momentos más emblemáticos de la FINAL DEL MUNDO 2026 | Cuadro Titular",0
+monthly,2026-12-01,2026-12-31,UCurvRE5fGcdUgCYWgh-BDsg,DAZN Boxing,59,59,0,0,0,0.01062,ipL2ADIm3sc,WILD SCENES! KSI STORMS the ring to CALL OUT Jake Paul moments after he was knocked out by Doumbe,0
 monthly,2026-05-01,2026-05-31,UCQznUf1SjfDqx65hX3zRDiA,DrakeVEVO,18,18,49048786,691849,40927,0.034173,SD4yRDY9mek,Drake - Janice STFU,6680104
 monthly,2026-05-01,2026-05-31,UCq-Fj5jknLsUf-MWSy4_brA,T-Series,99,95,32459663,288200,8044,0.018397,DZ9lpup4VZ0,Dragon Glimpse - Hindi | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel,15948035
 monthly,2026-05-01,2026-05-31,UCGq-a57w-aPwyi3pW7XLiHw,The Diary Of A CEO,32,19,29296295,769862,92722,0.031159,BTJGr78-zyw,"Professor Jiang: World War 3 Is About To Begin, Let Me Explain!",11776975

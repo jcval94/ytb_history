@@ -1,39 +1,37 @@
 {
-  "generated_at": "2026-05-25T13:01:18.910935+00:00",
-  "total_packages": 5862,
-  "skipped_invalid_source_video_id_count": 353,
+  "generated_at": "2026-12-25T16:46:08.936273+00:00",
+  "total_packages": 4093,
+  "skipped_invalid_source_video_id_count": 498,
   "package_type_counts": {
-    "comparison_package": 14,
-    "fast_reaction_package": 110,
-    "watchlist_package": 1236,
-    "repackage_package": 4488,
-    "evergreen_explainer_package": 14
+    "watchlist_package": 118,
+    "evergreen_explainer_package": 146,
+    "repackage_package": 3829
   },
   "top_packages": [
     {
-      "creative_package_id": "cp_63_85eea90040",
-      "creative_execution_score": 79.6077
+      "creative_package_id": "cp_190_40b86ecf9b",
+      "creative_execution_score": 69.788
     },
     {
-      "creative_package_id": "cp_82_d2cf931762",
-      "creative_execution_score": 78.8491
+      "creative_package_id": "cp_216_91675442d8",
+      "creative_execution_score": 69.7654
     },
     {
-      "creative_package_id": "cp_94_716f963719",
-      "creative_execution_score": 78.7066
+      "creative_package_id": "cp_279_282dd4ec93",
+      "creative_execution_score": 69.7614
     },
     {
-      "creative_package_id": "cp_98_9bd9f298c9",
-      "creative_execution_score": 78.617
+      "creative_package_id": "cp_218_aa456026ac",
+      "creative_execution_score": 69.6372
     },
     {
-      "creative_package_id": "cp_79_58ad70faae",
-      "creative_execution_score": 78.4914
+      "creative_package_id": "cp_221_211cd6fe9a",
+      "creative_execution_score": 69.4759
     }
   ],
-  "avg_originality_score": 98.1004,
+  "avg_originality_score": 98.1832,
   "high_copy_risk_count": 0,
   "warnings": [
-    "skipped_invalid_source_video_ids:353"
+    "skipped_invalid_source_video_ids:498"
   ]
 }
