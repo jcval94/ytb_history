@@ -1,17 +1,16 @@
 content_format,topic,video_count,channel_count,total_views_delta,avg_views_delta,avg_engagement_rate,avg_alpha_score,avg_decision_score,avg_hybrid_decision_score,avg_model_score_percentile,topic_velocity_score,topic_saturation_score,topic_opportunity_score,top_video_id,top_video_title,top_channel_name
-videos,unknown,3895,319,97127408.0,24936.4334,0.019458,3.9163,12.3594,5.6586,0.7552,100.0,75.6528,64.8239,MiUHjLxm3V0,The Closest Thing We Have to Alien Technology,ABC News
-shorts,unknown,2028,165,13498785.0,6656.2056,0.027133,2.0342,18.719,8.3256,0.6,93.3333,72.5503,65.7953,itSkBESLZeY,What happens if you cut the green rope?,NFL
-videos,ai_tools,1835,197,5121483.0,2790.9989,0.017696,2.1094,11.317,5.0559,0.4939,80.0,69.3176,54.1723,kS-CGkiPetQ,Google Maps is unreasonably fast. Let me explain,SET India
-shorts,ai_tools,743,92,233435.0,314.179,0.025904,3.4975,19.5791,9.1583,1.5747,60.0,65.8055,51.2554,RxIsjweAAdE,This tiny magnetic blob could change how we treat brain tumors forever...,Santiago Bilinkis
-videos,finance_personal,42,19,84997.0,2023.7381,0.027703,4.2509,20.3983,9.8584,2.0467,73.3333,50.0714,55.5021,TboOG4krLBg,Las canciones de hoy que hablan del dinero,Mis Propias Finanzas
-videos,productivity,14,9,63451.0,4532.2143,0.031358,20.0177,26.7866,18.485,11.997,86.6667,28.3571,60.0732,phQVCPNcUTQ,Así tu cerebro te hace perder tiempo todos los días,Santiago Bilinkis
-videos,news_trends,174,29,48816.0,280.5517,0.0128,1.3152,7.9439,3.7889,0.8548,53.3333,58.2701,39.8549,WY3ngY913eE,Tu mejor momento no es a los 20 (tengo una noticia para darte),Imagen Noticias
-videos,tutorial,66,33,86493.0,1310.5,0.027193,9.1637,17.9801,9.8542,3.7487,66.6667,55.2273,54.2885,1Wx2nZsYfLw,Cómo usar IA para mejorar tu vida personal y laboral,Santiago Bilinkis
-shorts,tutorial,22,11,5568.0,253.0909,0.048111,11.9538,33.0905,16.5152,3.8356,46.6667,39.4848,50.9918,8hBHaMk-DdQ,IA: Sacarse un 10 sin aprender nada,Santiago Bilinkis
-shorts,news_trends,27,4,144.0,5.3333,0.022367,3.6367,16.7314,8.2441,2.1454,33.3333,38.1111,32.1755,IJEl6xL_R0g,Mañana sale un nuevo episodio de Futuro en Construcción!!! Estrena a las 18h ARG.,Imagen Noticias
-shorts,productivity,5,4,36.0,7.2,0.032318,6.2514,19.8384,10.7357,3.5877,40.0,29.3333,40.9103,D0SXPwoEyV4,¿Por qué el tiempo vuela para algunos y para otros no?,El Mundo
-shorts,finance_personal,18,13,50.0,2.7778,0.045324,3.0277,28.7188,13.0681,0.785,26.6667,36.6667,39.4796,CzgwGjXxsYY,6 claves para ordenar tus finanzas,Luis Mi Negocios
-unknown,unknown,27,20,0.0,0.0,0.16272,0.0,7.1717,0.0,0.0,0.0,48.0,35.8343,ysAwQ6yS1-k,"Tu futuro de desarrollador es brillante, siempre que tengas esto claro",Firstpost
-unknown,ai_tools,16,7,0.0,0.0,0.063722,0.0,8.9037,0.0,0.0,6.6667,31.7084,32.2932,y4iiw4qD21I,CharlaDev: Especial de Navidad,Firstpost
-unknown,news_trends,2,2,0.0,0.0,0.001697,0.0,0.0,0.0,0.0,13.3333,21.8334,12.55,MhBQIrFNRdc,EN VIVO Imagen Noticias GDL con Erick Breguer | 25 de diciembre de 2026,Imagen Noticias
-unknown,tutorial,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,35.0,17.5,8aYV2M0tmws,#DetrásDeLaMañanera ¬ ¿Cómo es trabajar con la Presidenta? Iván Escalante nos lo cuenta,SinEmbargo Al Aire
+videos,unknown,4224,326,74315476.0,17593.6259,0.018807,42.4255,7.7074,3.646,0.6964,100.0,75.6676,70.5772,A9_aOWaeCt8,irl stream in South Korea 🇰🇷 (Korean Subtitles),ABC News
+videos,ai_tools,2023,200,30168025.0,14912.5185,0.017225,41.1674,7.1857,3.2513,0.448,85.7143,68.8025,61.7966,2GHoD2XIyQs,"Golmaal 5: Satya Hai (Song) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",SET India
+shorts,unknown,2320,170,36838505.0,15878.6659,0.026506,39.7889,12.8742,5.7224,0.5245,92.8571,72.5686,72.8644,kybYw02Ik8o,Apple Watch Series 12: Keep your fitness goals going,NFL
+shorts,ai_tools,827,95,9646743.0,11664.7437,0.025761,40.149,13.5611,6.5203,1.4148,78.5714,65.174,63.0915,dhXsd9pW3Ag,Kai Cenat Finds Out What Some Random Kids Did To His Lambo 😮,Santiago Bilinkis
+videos,tutorial,76,36,506124.0,6659.5263,0.028051,37.8604,17.0216,9.1044,3.2555,64.2857,53.9004,59.3527,RrsDbgyXlpU,Cómo el Imperio romano logró a convertir una fiesta pagana en la Navidad | BBC Mundo,Santiago Bilinkis
+shorts,news_trends,30,6,190762.0,6358.7333,0.019019,34.9967,12.2819,6.3838,1.9309,57.1429,34.5714,44.2337,rPOW5dLV6Yc,Nuevo video de la explosión de pirotecnia en CDMX,Imagen Noticias
+unknown,unknown,29,18,262941.0,9066.931,0.007124,16.7758,5.132,0.0,0.0,71.4286,42.9187,42.847,wRdG0h6Y6xo,🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs,Firstpost
+videos,news_trends,190,30,577828.0,3041.2,0.012309,39.4487,4.1834,2.1841,0.7828,35.7143,56.9148,38.864,Rtq-jG7fR7o,"LAS NOTICIAS: Estado de emergencia en EEUU por ciberataques, máxima tensión en Cuba y Europa alerta",Imagen Noticias
+shorts,tutorial,23,12,82689.0,3595.1739,0.047217,33.7962,28.5447,14.665,3.6689,42.8571,35.3882,52.5572,Cp3wl6b0oBw,¿Cómo funciona el NO SOY UN ROBOT?,Santiago Bilinkis
+unknown,ai_tools,9,6,38292.0,4254.6667,173.945785,10.7153,9.4956,0.0,0.0,50.0,24.4048,48.3278,Hw4zmCMmZpE,"LIVE: ‘DON'T THREATEN CUBA!’ China, Russia Warn Trump As Caribbean Tensions Rise | US News",Firstpost
+videos,finance_personal,43,20,103197.0,2399.9302,0.026417,46.0847,17.2545,8.3513,1.9991,21.4286,49.7398,41.2048,kxCmSYzj-Ok,FALLECE CLINT EASTWOOD | AVENGERS ¿PERDERÁ DINERO? | PROTESTAS VS JK ROWLING,Negocios TV
+videos,productivity,14,9,39838.0,2845.5714,0.031184,45.9652,27.586,18.9271,11.997,28.5714,31.0714,45.487,3RMcpsf8g14,Trump difícilmente repetiría en Cuba los tiempos de la operación en Venezuela: Esquivel,Santiago Bilinkis
+shorts,finance_personal,19,13,13552.0,713.2632,0.045329,38.1757,27.4114,11.7252,0.7436,14.2857,32.6692,40.0894,ODEFqdTw6pw,🚨SPOILER🚨 Escena PostCréditos de AVENGERS DOOMSDAY 🟢 @prontopinarellostream,Luis Mi Negocios
+shorts,productivity,5,4,2227.0,445.4,0.032128,39.0216,20.8054,11.6454,3.5877,7.1429,23.6429,33.8482,_fjf5SxVJbE,¿Puedes prender el arbolito? Pausa justo a tiempo,El Mundo
+unknown,news_trends,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,35.0,10.5,MhBQIrFNRdc,EN VIVO Imagen Noticias GDL con Erick Breguer | 25 de diciembre de 2026,Imagen Noticias
