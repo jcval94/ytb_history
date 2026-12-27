@@ -1,8 +1,8 @@
 opportunity_type,action_type,candidates_count,avg_decision_score,max_decision_score,avg_confidence_score,top_entity_id,top_title,recommended_focus
-create_fast_reaction,create_fast_reaction,0,0.0,0.0,0.0,,,Priorizar ideas rápidas y publicar en ventana corta.
-create_evergreen,create_evergreen,30,59.724,64.6485,72.0,MiUHjLxm3V0,The Closest Thing We Have to Alien Technology,Planificar piezas con valor sostenido en el tiempo.
-analyze_reference,analyze_reference,6,67.4346,78.7957,64.1667,GVM2Ol80E_Y,Gaza: An attack I will never forget #AlJazeeraStoriesUntold #Shorts,Extraer aprendizajes de formato y ángulo ganador.
-repackage_idea,repackage_idea,2651,51.6418,64.3344,69.3767,Get0NV6x47E,Sindrome de Estocolmo Digital,Optimizar empaque de temas con potencial latente.
-benchmark_channel,benchmark_channel,166,69.048,88.0,79.2681,UCq-Fj5jknLsUf-MWSy4_brA,"Golmaal 5: Satya Hai (Song) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",Documentar patrones replicables del canal referencia.
-monitor_next_run,monitor_next_run,177,67.7579,87.2493,79.9435,UCpEhnqL0y41EpW2TvWAHD7Q,Abhishek पर लुटाया Harssh-Bharti ने प्यार |Indian Game Show With Bharti & Harssh|Ep 89 |Full Episode,Esperar confirmación de tendencia en próxima corrida.
+create_fast_reaction,create_fast_reaction,153,68.1947,78.9079,71.585,VabTrskgpW4,Arizona officer using Taser sparks fire at gas station,Priorizar ideas rápidas y publicar en ventana corta.
+create_evergreen,create_evergreen,30,60.8555,65.9762,75.5,MiUHjLxm3V0,The Closest Thing We Have to Alien Technology,Planificar piezas con valor sostenido en el tiempo.
+analyze_reference,analyze_reference,5,70.6276,82.9106,65.3,GVM2Ol80E_Y,Gaza: An attack I will never forget #AlJazeeraStoriesUntold #Shorts,Extraer aprendizajes de formato y ángulo ganador.
+repackage_idea,repackage_idea,2756,52.7783,65.4301,72.2342,LCSlSAI7w6E,¿Cómo hace el algoritmo para polarizarte?,Optimizar empaque de temas con potencial latente.
+benchmark_channel,benchmark_channel,153,69.8843,88.0,80.2663,UCJ5v_MCY6GNUBTO8-D3XoAg,FULL MATCH: Oba Femi vs. Brock Lesnar | Hell in a Cell Match: SummerSlam 2026,Documentar patrones replicables del canal referencia.
+monitor_next_run,monitor_next_run,530,62.7884,88.0,77.1623,UCa1fgYaJ1uCIzW8GhlNH6mw,Stephen Hawking: el Genio Invencible que Miró Más Allá,Esperar confirmación de tendencia en próxima corrida.
 wait_for_confidence,wait_for_confidence,0,0.0,0.0,0.0,,,Acumular evidencia antes de una acción fuerte.
