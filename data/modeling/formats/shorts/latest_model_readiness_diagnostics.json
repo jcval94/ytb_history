@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:49:59+00:00",
+  "generated_at": "2026-12-28T21:01:17+00:00",
   "content_format": "shorts",
   "status": "not_ready",
   "recommended_status": "ready_for_baseline",
@@ -7,7 +7,7 @@
   "can_predict_now": false,
   "total_examples": 24543,
   "trainable_examples": 24543,
-  "inference_examples": 7666,
+  "inference_examples": 4033,
   "unique_videos": 5076,
   "unique_channels": 224,
   "date_range": {
@@ -24,7 +24,7 @@
   "target_diagnostics": [],
   "forecast": {
     "status": "ok",
-    "daily_trainable_growth": 79.30076554326993,
+    "daily_trainable_growth": 75.34981576150578,
     "estimated_days_to_exploratory": 0.0,
     "estimated_days_to_baseline": 0.0
   },

@@ -1,6 +1,6 @@
 # Content Driver Models Report
 
-Generated at: 2026-12-17T16:53:20.448856+00:00
+Generated at: 2026-12-28T21:02:20.112454+00:00
 
 ## Targets evaluados
 - future_log_views_delta_7d
@@ -14,31 +14,31 @@ Generated at: 2026-12-17T16:53:20.448856+00:00
 - shallow_tree_regressor
 
 ## Mejor modelo por target
-- content_value_score_7d: random_forest_regressor (spearman=0.876852)
+- content_value_score_7d: random_forest_regressor (spearman=0.525758)
 - future_engagement_delta_7d: random_forest_regressor (spearman=1.0)
-- future_log_views_delta_7d: random_forest_regressor (spearman=0.973116)
-- future_relative_views_delta_7d: random_forest_regressor (spearman=0.798421)
+- future_log_views_delta_7d: random_forest_regressor (spearman=0.786327)
+- future_relative_views_delta_7d: random_forest_regressor (spearman=0.44954)
 
 ## Top variables por target
-- **content_value_score_7d**: topic_saturation_score, has_question, title_has_question, topic_secondary__unknown, topic_primary__unknown
-- **future_engagement_delta_7d**: ai_semantic_score, alpha_score, channel_momentum_score, channel_relative_success_score, curiosity_semantic_score
-- **future_log_views_delta_7d**: alpha_score, views_delta, opportunity_score, topic_secondary__unknown, topic_secondary__ai_tools
-- **future_relative_views_delta_7d**: topic_saturation_score, has_question, title_has_question, topic_secondary__unknown, topic_primary__unknown
+- **content_value_score_7d**: views_delta, views_delta, engagement_rate, metadata_changed, views_delta
+- **future_engagement_delta_7d**: channel_momentum_score, engagement_rate, has_ai_word, has_finance_word, has_number
+- **future_log_views_delta_7d**: views_delta, views_delta, views_delta, engagement_rate, metadata_changed
+- **future_relative_views_delta_7d**: channel_momentum_score, engagement_rate, views_delta, metadata_changed, channel_momentum_score
 
 ## Variables con dirección (positive/negative/mixed)
 Ver `latest_content_driver_feature_direction.csv` para detalle por feature.
 
 ## Importancia por grupo
-- future_relative_views_delta_7d / linear_regularized_regressor / topic_metrics: 1015.84022156
-- future_relative_views_delta_7d / linear_regularized_regressor / title_style: 391.3329967
-- future_relative_views_delta_7d / linear_regularized_regressor / engagement_context: 343.59271299
-- future_relative_views_delta_7d / linear_regularized_regressor / semantic_cluster: 201.43038387
-- content_value_score_7d / linear_regularized_regressor / topic_metrics: 151.49283535
-- future_relative_views_delta_7d / linear_regularized_regressor / semantic_scores: 126.27828912
-- future_relative_views_delta_7d / linear_regularized_regressor / channel_context: 81.20155338
-- content_value_score_7d / linear_regularized_regressor / title_style: 52.93629272
-- content_value_score_7d / linear_regularized_regressor / engagement_context: 45.59567413
-- content_value_score_7d / linear_regularized_regressor / semantic_cluster: 38.47793876
+- future_relative_views_delta_7d / linear_regularized_regressor / engagement_context: 24.83808746
+- future_relative_views_delta_7d / linear_regularized_regressor / channel_context: 15.2080859
+- content_value_score_7d / linear_regularized_regressor / engagement_context: 1.95261611
+- future_log_views_delta_7d / random_forest_regressor / engagement_context: 1.26017074
+- future_log_views_delta_7d / shallow_tree_regressor / engagement_context: 1.0
+- content_value_score_7d / shallow_tree_regressor / engagement_context: 0.99580465
+- future_log_views_delta_7d / linear_regularized_regressor / engagement_context: 0.97072277
+- future_relative_views_delta_7d / random_forest_regressor / engagement_context: 0.70624189
+- content_value_score_7d / linear_regularized_regressor / metadata: 0.660934
+- content_value_score_7d / random_forest_regressor / engagement_context: 0.60071946
 
 **Estas importancias son predictivas, no causales.**
 

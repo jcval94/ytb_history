@@ -9665,6 +9665,246 @@
           "path": "formats/videos/models/future_log_views_delta_7d/shallow_tree"
         }
       ]
+    },
+    {
+      "suite_id": "suite-20261228T210246Z",
+      "created_at": "2026-12-28T21:02:46.765044+00:00",
+      "artifact_name": "ytb-model-suite-52384401278",
+      "workflow_run_id": "52384401278",
+      "content_formats": [
+        "shorts",
+        "videos"
+      ],
+      "champions": {
+        "shorts": {
+          "future_log_views_delta_7d": {
+            "model_id": "shorts-random_forest-future_log_views_delta_7d-20261228T210222Z",
+            "model_family": "random_forest",
+            "metric": "spearman_corr",
+            "metric_value": 0.75167
+          },
+          "is_top_growth_7d": {
+            "model_id": "shorts-linear_regularized-is_top_growth_7d-20261228T210222Z",
+            "model_family": "linear_regularized",
+            "metric": "precision_at_10",
+            "metric_value": 1.0
+          }
+        },
+        "videos": {
+          "future_log_views_delta_7d": {
+            "model_id": "videos-random_forest-future_log_views_delta_7d-20261228T210231Z",
+            "model_family": "random_forest",
+            "metric": "spearman_corr",
+            "metric_value": 0.774682
+          },
+          "is_top_growth_7d": {
+            "model_id": "videos-linear_regularized-is_top_growth_7d-20261228T210231Z",
+            "model_family": "linear_regularized",
+            "metric": "precision_at_10",
+            "metric_value": 1.0
+          }
+        }
+      },
+      "models": [
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-linear_regularized-is_top_growth_7d-20261228T210222Z",
+          "model_family": "linear_regularized",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.010571,
+            "roc_auc": 0.803514,
+            "pr_auc": 0.590504,
+            "brier_score": 0.09795,
+            "lift_vs_baseline_alpha": 0.9,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/shorts/models/is_top_growth_7d/linear_regularized"
+        },
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-random_forest-is_top_growth_7d-20261228T210222Z",
+          "model_family": "random_forest",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.010571,
+            "roc_auc": 0.914157,
+            "pr_auc": 0.682459,
+            "brier_score": 0.08001,
+            "lift_vs_baseline_alpha": 0.9,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/shorts/models/is_top_growth_7d/random_forest"
+        },
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-shallow_tree-is_top_growth_7d-20261228T210222Z",
+          "model_family": "shallow_tree",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.010571,
+            "roc_auc": 0.915677,
+            "pr_auc": 0.639636,
+            "brier_score": 0.082824,
+            "lift_vs_baseline_alpha": 0.9,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/shorts/models/is_top_growth_7d/shallow_tree"
+        },
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-linear_regularized-future_log_views_delta_7d-20261228T210222Z",
+          "model_family": "linear_regularized",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 2.246045,
+            "rmse_log": 2.735362,
+            "spearman_corr": 0.054334,
+            "top_10_overlap_with_actual": 0.4,
+            "lift_vs_baseline_alpha": 0.027403,
+            "lift_vs_baseline_views_delta": -0.534055
+          },
+          "path": "formats/shorts/models/future_log_views_delta_7d/linear_regularized"
+        },
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-random_forest-future_log_views_delta_7d-20261228T210222Z",
+          "model_family": "random_forest",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 1.245797,
+            "rmse_log": 1.717978,
+            "spearman_corr": 0.75167,
+            "top_10_overlap_with_actual": 0.5,
+            "lift_vs_baseline_alpha": 0.724739,
+            "lift_vs_baseline_views_delta": 0.163281
+          },
+          "path": "formats/shorts/models/future_log_views_delta_7d/random_forest"
+        },
+        {
+          "content_format": "shorts",
+          "model_id": "shorts-shallow_tree-future_log_views_delta_7d-20261228T210222Z",
+          "model_family": "shallow_tree",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 1.322793,
+            "rmse_log": 1.801798,
+            "spearman_corr": 0.724593,
+            "top_10_overlap_with_actual": 0.0,
+            "lift_vs_baseline_alpha": 0.697662,
+            "lift_vs_baseline_views_delta": 0.136204
+          },
+          "path": "formats/shorts/models/future_log_views_delta_7d/shallow_tree"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-linear_regularized-is_top_growth_7d-20261228T210231Z",
+          "model_family": "linear_regularized",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.006532,
+            "roc_auc": 0.885278,
+            "pr_auc": 0.6884,
+            "brier_score": 0.083368,
+            "lift_vs_baseline_alpha": 0.6,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/videos/models/is_top_growth_7d/linear_regularized"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-random_forest-is_top_growth_7d-20261228T210231Z",
+          "model_family": "random_forest",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.006532,
+            "roc_auc": 0.922067,
+            "pr_auc": 0.725388,
+            "brier_score": 0.072104,
+            "lift_vs_baseline_alpha": 0.6,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/videos/models/is_top_growth_7d/random_forest"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-shallow_tree-is_top_growth_7d-20261228T210231Z",
+          "model_family": "shallow_tree",
+          "target": "is_top_growth_7d",
+          "task_type": "classification",
+          "metrics": {
+            "precision_at_10": 1.0,
+            "recall_at_10": 0.006532,
+            "roc_auc": 0.920108,
+            "pr_auc": 0.679524,
+            "brier_score": 0.072898,
+            "lift_vs_baseline_alpha": 0.6,
+            "lift_vs_baseline_views_delta": 0.0
+          },
+          "path": "formats/videos/models/is_top_growth_7d/shallow_tree"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-linear_regularized-future_log_views_delta_7d-20261228T210231Z",
+          "model_family": "linear_regularized",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 2.015938,
+            "rmse_log": 2.459537,
+            "spearman_corr": 0.38324,
+            "top_10_overlap_with_actual": 0.5,
+            "lift_vs_baseline_alpha": 0.351034,
+            "lift_vs_baseline_views_delta": -0.228023
+          },
+          "path": "formats/videos/models/future_log_views_delta_7d/linear_regularized"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-random_forest-future_log_views_delta_7d-20261228T210231Z",
+          "model_family": "random_forest",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 1.175692,
+            "rmse_log": 1.595623,
+            "spearman_corr": 0.774682,
+            "top_10_overlap_with_actual": 0.4,
+            "lift_vs_baseline_alpha": 0.742476,
+            "lift_vs_baseline_views_delta": 0.163419
+          },
+          "path": "formats/videos/models/future_log_views_delta_7d/random_forest"
+        },
+        {
+          "content_format": "videos",
+          "model_id": "videos-shallow_tree-future_log_views_delta_7d-20261228T210231Z",
+          "model_family": "shallow_tree",
+          "target": "future_log_views_delta_7d",
+          "task_type": "regression",
+          "metrics": {
+            "mae_log": 1.245114,
+            "rmse_log": 1.653067,
+            "spearman_corr": 0.745967,
+            "top_10_overlap_with_actual": 0.0,
+            "lift_vs_baseline_alpha": 0.713761,
+            "lift_vs_baseline_views_delta": 0.134704
+          },
+          "path": "formats/videos/models/future_log_views_delta_7d/shallow_tree"
+        }
+      ]
     }
   ]
 }
