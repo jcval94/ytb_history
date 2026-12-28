@@ -1,13 +1,13 @@
 {
   "schema_version": "operations_summary_v1",
-  "generated_at": "2026-12-28T20:14:22.592680+00:00",
+  "generated_at": "2026-12-28T21:12:20.533984+00:00",
   "processes_total": 34,
   "status_counts": {
     "unknown": 3,
-    "success_with_warnings": 4,
-    "success": 15,
+    "success_with_warnings": 5,
+    "success": 18,
     "not_initialized": 2,
-    "stale": 6,
+    "stale": 2,
     "skipped": 4
   },
   "domain_counts": {
@@ -44,18 +44,14 @@
     "Videos"
   ],
   "dashboard_impact_rows": 135,
-  "healthy_count": 15,
-  "warning_count": 4,
-  "stale_count": 6,
+  "healthy_count": 18,
+  "warning_count": 5,
+  "stale_count": 2,
   "failed_count": 0,
   "not_initialized_count": 2,
   "unknown_count": 3,
-  "action_required_count": 6,
+  "action_required_count": 2,
   "stale_processes": [
-    "github_train_model",
-    "github_predict_model",
-    "cli_analyze_model_readiness",
-    "cli_predict_with_model_artifact",
     "cli_transcribe_selected_videos",
     "cli_generate_transcript_insights"
   ],
@@ -64,7 +60,8 @@
     "github_monitor",
     "cli_run",
     "cli_build_nlp_features",
-    "cli_generate_creative_packages"
+    "cli_generate_creative_packages",
+    "cli_analyze_model_readiness"
   ],
   "not_initialized_processes": [
     "github_pages",
@@ -76,7 +73,7 @@
     "cli_validate_latest"
   ],
   "warnings": [
-    "stale_processes:6",
+    "stale_processes:2",
     "not_initialized_processes:2"
   ]
 }
