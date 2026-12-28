@@ -5,17 +5,17 @@
     "shorts": {
       "status": "success",
       "latest_predictions": "data/predictions/formats/shorts/latest_predictions.csv",
-      "prediction_rows": 7666,
+      "prediction_rows": 4033,
       "warnings": []
     },
     "videos": {
       "status": "success",
       "latest_predictions": "data/predictions/formats/videos/latest_predictions.csv",
-      "prediction_rows": 16698,
+      "prediction_rows": 8216,
       "warnings": []
     }
   },
-  "prediction_rows": 24364,
-  "generated_at": "2026-12-17T16:55:39.347266+00:00",
+  "prediction_rows": 12249,
+  "generated_at": "2026-12-28T21:05:15.954247+00:00",
   "warnings": []
 }
