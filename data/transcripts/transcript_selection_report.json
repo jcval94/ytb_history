@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-27T16:25:10.094745+00:00",
+  "generated_at": "2026-12-28T20:14:20.264780+00:00",
   "limit": 10,
   "expected_ranked_count": 10,
-  "expected_selected_count": 20,
+  "expected_selected_count": 21,
   "ranked_shortfall": 0,
-  "candidates_considered": 34753,
-  "available_ranked_count": 34198,
+  "candidates_considered": 36431,
+  "available_ranked_count": 35875,
   "source_artifacts": {
     "decision": {
       "path": "data/decision/latest_action_candidates.csv",
       "exists": true,
-      "row_count": 3627,
-      "modified_at": "2026-12-27T16:25:02.272211+00:00"
+      "row_count": 4534,
+      "modified_at": "2026-12-28T20:14:11.475489+00:00"
     },
     "model_intelligence": {
       "path": "data/model_intelligence/latest_hybrid_recommendations.csv",
       "exists": true,
-      "row_count": 26444,
-      "modified_at": "2026-12-27T16:25:03.559222+00:00"
+      "row_count": 27040,
+      "modified_at": "2026-12-28T20:14:12.862491+00:00"
     },
     "topic": {
       "path": "data/topic_intelligence/latest_topic_opportunities.csv",
       "exists": true,
       "row_count": 15,
-      "modified_at": "2026-12-27T16:25:05.106776+00:00"
+      "modified_at": "2026-12-28T20:14:14.597912+00:00"
     },
     "creative": {
       "path": "data/creative_packages/latest_creative_packages.csv",
       "exists": true,
-      "row_count": 3355,
-      "modified_at": "2026-12-27T16:25:06.187245+00:00"
+      "row_count": 4253,
+      "modified_at": "2026-12-28T20:14:15.829494+00:00"
     },
     "analytics_scores": {
       "path": "data/analytics/latest/latest_video_scores.csv",
       "exists": true,
-      "row_count": 10635,
-      "modified_at": "2026-12-27T16:24:22.839873+00:00"
+      "row_count": 12313,
+      "modified_at": "2026-12-28T20:13:23.290401+00:00"
     },
     "analytics_metrics": {
       "path": "data/analytics/latest/latest_video_metrics.csv",
       "exists": true,
-      "row_count": 10635,
-      "modified_at": "2026-12-27T16:24:22.711872+00:00"
+      "row_count": 12313,
+      "modified_at": "2026-12-28T20:13:23.117401+00:00"
     },
     "latest_snapshots": {
-      "path": "data/snapshots/dt=2026-12-27/run=161857Z/snapshots.jsonl.gz",
+      "path": "data/snapshots/dt=2026-12-28/run=200700Z/snapshots.jsonl.gz",
       "exists": true,
-      "row_count": 10635,
-      "modified_at": "2026-12-27T16:23:43.300536+00:00"
+      "row_count": 12313,
+      "modified_at": "2026-12-28T20:12:36.023319+00:00"
     }
   },
-  "selected_count": 20,
-  "selected_forced_count": 10,
+  "selected_count": 21,
+  "selected_forced_count": 11,
   "selected_ranked_count": 10,
   "forced_channels_configured": [
     "https://www.youtube.com/@bilinkis",
@@ -61,6 +61,7 @@
     "https://www.youtube.com/@MitosyMentes"
   ],
   "forced_channels_matched": [
+    "https://www.youtube.com/@MitosyMentes",
     "https://www.youtube.com/@bilinkis",
     "https://www.youtube.com/@noesposible"
   ],
@@ -70,12 +71,12 @@
     "https://www.youtube.com/@Veritasium": 84,
     "https://www.youtube.com/@noesposible": 143,
     "https://www.youtube.com/@Alan-Flores": 17,
-    "https://www.youtube.com/@MitosyMentes": 39
+    "https://www.youtube.com/@MitosyMentes": 40
   },
-  "forced_candidate_pool_count": 629,
-  "available_forced_before_truncation": 10,
-  "forced_window_cutoff_date": "2026-12-13",
-  "latest_upload_date": "2026-12-27",
+  "forced_candidate_pool_count": 630,
+  "available_forced_before_truncation": 11,
+  "forced_window_cutoff_date": "2026-12-14",
+  "latest_upload_date": "2026-12-28",
   "forced_channels_max_per_run": 50,
   "registry_existing_success_count": 546,
   "persisted_transcript_success_count": 546,
@@ -93,11 +94,11 @@
   "skipped_invalid_video_id_count": 0,
   "skipped_invalid_video_ids": [],
   "top_selected": [
+    "6NHgNiSqOnY",
     "VGoBin-RRno",
     "VzcEBKZdm5o",
     "tWmNkzM4rLY",
-    "GYEKO785718",
-    "a0fvnrC4LM8"
+    "GYEKO785718"
   ],
   "warnings": []
 }

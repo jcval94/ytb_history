@@ -1,10 +1,10 @@
 {
   "status": "success",
   "content_format": "shorts",
-  "generated_at": "2026-12-27T16:25:03.277692+00:00",
+  "generated_at": "2026-12-28T20:14:12.568837+00:00",
   "prediction_rows": 7666,
-  "decision_rows": 1411,
-  "hybrid_rows": 8523,
+  "decision_rows": 1739,
+  "hybrid_rows": 8737,
   "warnings": [],
   "files_written": [
     "data/model_intelligence/formats/shorts/latest_hybrid_recommendations.csv",

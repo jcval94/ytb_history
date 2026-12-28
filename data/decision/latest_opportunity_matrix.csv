@@ -1,8 +1,8 @@
 opportunity_type,action_type,candidates_count,avg_decision_score,max_decision_score,avg_confidence_score,top_entity_id,top_title,recommended_focus
-create_fast_reaction,create_fast_reaction,153,68.1947,78.9079,71.585,VabTrskgpW4,Arizona officer using Taser sparks fire at gas station,Priorizar ideas rápidas y publicar en ventana corta.
-create_evergreen,create_evergreen,30,60.8555,65.9762,75.5,MiUHjLxm3V0,The Closest Thing We Have to Alien Technology,Planificar piezas con valor sostenido en el tiempo.
-analyze_reference,analyze_reference,5,70.6276,82.9106,65.3,GVM2Ol80E_Y,Gaza: An attack I will never forget #AlJazeeraStoriesUntold #Shorts,Extraer aprendizajes de formato y ángulo ganador.
-repackage_idea,repackage_idea,2756,52.7783,65.4301,72.2342,LCSlSAI7w6E,¿Cómo hace el algoritmo para polarizarte?,Optimizar empaque de temas con potencial latente.
-benchmark_channel,benchmark_channel,153,69.8843,88.0,80.2663,UCJ5v_MCY6GNUBTO8-D3XoAg,FULL MATCH: Oba Femi vs. Brock Lesnar | Hell in a Cell Match: SummerSlam 2026,Documentar patrones replicables del canal referencia.
-monitor_next_run,monitor_next_run,530,62.7884,88.0,77.1623,UCa1fgYaJ1uCIzW8GhlNH6mw,Stephen Hawking: el Genio Invencible que Miró Más Allá,Esperar confirmación de tendencia en próxima corrida.
+create_fast_reaction,create_fast_reaction,135,70.2441,81.4785,74.8815,731sY2V1KtM,Operación Mamut - Lo mejor de Operación Mamut 2026 (27/12/2026),Priorizar ideas rápidas y publicar en ventana corta.
+create_evergreen,create_evergreen,26,61.7213,66.0429,79.0,Bl0WZvAeDik,Rubber used to be useless…,Planificar piezas con valor sostenido en el tiempo.
+analyze_reference,analyze_reference,11,75.2311,80.243,70.2727,ZLoDJsPgXKM,Taraji P. Henson on what the future holds for her,Extraer aprendizajes de formato y ángulo ganador.
+repackage_idea,repackage_idea,3525,53.3759,67.1662,72.8856,L1ELebI_2go,El perro que durmió 10 años en la tumba de su dueño,Optimizar empaque de temas con potencial latente.
+benchmark_channel,benchmark_channel,162,70.7222,87.8622,81.6188,UCq-Fj5jknLsUf-MWSy4_brA,"KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",Documentar patrones replicables del canal referencia.
+monitor_next_run,monitor_next_run,675,63.7713,87.7195,78.9504,UC5PwIMtLiIBCBhsu8f_-6UQ,Manifiesto de Mamis y Papis,Esperar confirmación de tendencia en próxima corrida.
 wait_for_confidence,wait_for_confidence,0,0.0,0.0,0.0,,,Acumular evidencia antes de una acción fuerte.
