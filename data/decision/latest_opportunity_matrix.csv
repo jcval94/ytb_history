@@ -1,8 +1,8 @@
 opportunity_type,action_type,candidates_count,avg_decision_score,max_decision_score,avg_confidence_score,top_entity_id,top_title,recommended_focus
-create_fast_reaction,create_fast_reaction,135,70.2441,81.4785,74.8815,731sY2V1KtM,Operación Mamut - Lo mejor de Operación Mamut 2026 (27/12/2026),Priorizar ideas rápidas y publicar en ventana corta.
-create_evergreen,create_evergreen,26,61.7213,66.0429,79.0,Bl0WZvAeDik,Rubber used to be useless…,Planificar piezas con valor sostenido en el tiempo.
-analyze_reference,analyze_reference,11,75.2311,80.243,70.2727,ZLoDJsPgXKM,Taraji P. Henson on what the future holds for her,Extraer aprendizajes de formato y ángulo ganador.
-repackage_idea,repackage_idea,3525,53.3759,67.1662,72.8856,L1ELebI_2go,El perro que durmió 10 años en la tumba de su dueño,Optimizar empaque de temas con potencial latente.
-benchmark_channel,benchmark_channel,162,70.7222,87.8622,81.6188,UCq-Fj5jknLsUf-MWSy4_brA,"KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",Documentar patrones replicables del canal referencia.
-monitor_next_run,monitor_next_run,675,63.7713,87.7195,78.9504,UC5PwIMtLiIBCBhsu8f_-6UQ,Manifiesto de Mamis y Papis,Esperar confirmación de tendencia en próxima corrida.
+create_fast_reaction,create_fast_reaction,32,73.6789,80.474,77.9062,PpHg2j1lp_c,We get to witness another King James game on Christmas Day 🎄🥹,Priorizar ideas rápidas y publicar en ventana corta.
+create_evergreen,create_evergreen,29,62.9916,66.9599,82.5,Bl0WZvAeDik,Rubber used to be useless…,Planificar piezas con valor sostenido en el tiempo.
+analyze_reference,analyze_reference,30,75.4103,83.5047,69.1833,YYOGYWZUiis,#EnVivo ¬ #LosPeriodistas ¬ El mensaje de EU al atacar Cuba: nadie está a salvo,Extraer aprendizajes de formato y ángulo ganador.
+repackage_idea,repackage_idea,3613,54.7072,67.5505,76.5462,l1pfSZmj-Rs,¿Por qué nos cuesta tanto dejar las redes sociales?,Optimizar empaque de temas con potencial latente.
+benchmark_channel,benchmark_channel,188,68.3774,87.7257,79.0665,UCQHX6ViZmPsWiYSFAyS0a3Q,MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP,Documentar patrones replicables del canal referencia.
+monitor_next_run,monitor_next_run,442,67.1073,88.0,81.0877,UC5PwIMtLiIBCBhsu8f_-6UQ,Manifiesto de Mamis y Papis,Esperar confirmación de tendencia en próxima corrida.
 wait_for_confidence,wait_for_confidence,0,0.0,0.0,0.0,,,Acumular evidencia antes de una acción fuerte.

@@ -1,75 +1,17 @@
 {
-  "generated_at": "2026-12-28T20:14:08.599719+00:00",
-  "total_alerts": 4534,
+  "generated_at": "2026-12-29T17:30:42.009487+00:00",
+  "total_alerts": 4334,
   "severity_counts": {
-    "critical": 66,
-    "high": 1940,
-    "medium": 2524,
-    "low": 4
+    "critical": 124,
+    "high": 2052,
+    "medium": 2152,
+    "low": 6
   },
   "top_alerts": [
     {
-      "alert_id": "alrt_46044c70f5fe1f43",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
-      "entity_type": "channel",
-      "entity_id": "UCq-Fj5jknLsUf-MWSy4_brA",
-      "video_id": "",
-      "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
-      "channel_name": "T-Series",
-      "title": "",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "raw_signal_score": 99.7519,
-      "adjusted_signal_score": 99.7519,
-      "metric_confidence_score": 100.0,
-      "confidence_level": "high",
-      "message": "Señal de canal detectada: channel_high_growth.",
-      "evidence_json": {
-        "threshold": 80.0,
-        "raw_signal_score": 99.7519,
-        "metric_confidence_score": 100.0
-      },
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
-      "dashboard_tab": "Channels",
-      "source_tables": [
-        "latest_channel_advanced_metrics.csv",
-        "latest_channel_metrics.csv"
-      ]
-    },
-    {
-      "alert_id": "alrt_dfdb109794f90922",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
-      "entity_type": "channel",
-      "entity_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "video_id": "",
-      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "channel_name": "GothamChess",
-      "title": "",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "raw_signal_score": 99.5037,
-      "adjusted_signal_score": 99.5037,
-      "metric_confidence_score": 100.0,
-      "confidence_level": "high",
-      "message": "Señal de canal detectada: channel_high_growth.",
-      "evidence_json": {
-        "threshold": 80.0,
-        "raw_signal_score": 99.5037,
-        "metric_confidence_score": 100.0
-      },
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
-      "dashboard_tab": "Channels",
-      "source_tables": [
-        "latest_channel_advanced_metrics.csv",
-        "latest_channel_metrics.csv"
-      ]
-    },
-    {
-      "alert_id": "alrt_7206e4c7b1325554",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
+      "alert_id": "alrt_ec7d003c60bcd8c0",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
       "entity_type": "channel",
       "entity_id": "UC5PwIMtLiIBCBhsu8f_-6UQ",
       "video_id": "",
@@ -78,14 +20,14 @@
       "title": "",
       "signal_type": "channel_volatility_warning",
       "severity": "critical",
-      "raw_signal_score": 99.4949,
-      "adjusted_signal_score": 99.4949,
+      "raw_signal_score": 100.0,
+      "adjusted_signal_score": 100.0,
       "metric_confidence_score": 100.0,
       "confidence_level": "high",
       "message": "Señal de canal detectada: channel_volatility_warning.",
       "evidence_json": {
         "threshold": 30.0,
-        "raw_signal_score": 99.4949,
+        "raw_signal_score": 100.0,
         "metric_confidence_score": 100.0
       },
       "recommended_action": "Interpretar señales del canal con cautela por alta volatilidad.",
@@ -96,9 +38,67 @@
       ]
     },
     {
-      "alert_id": "alrt_c1dedc0fba0d521a",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
+      "alert_id": "alrt_73f61be9e097d926",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
+      "entity_type": "channel",
+      "entity_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "video_id": "",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "channel_name": "GothamChess",
+      "title": "",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "raw_signal_score": 99.5062,
+      "adjusted_signal_score": 99.5062,
+      "metric_confidence_score": 100.0,
+      "confidence_level": "high",
+      "message": "Señal de canal detectada: channel_high_growth.",
+      "evidence_json": {
+        "threshold": 80.0,
+        "raw_signal_score": 99.5062,
+        "metric_confidence_score": 100.0
+      },
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
+      "dashboard_tab": "Channels",
+      "source_tables": [
+        "latest_channel_advanced_metrics.csv",
+        "latest_channel_metrics.csv"
+      ]
+    },
+    {
+      "alert_id": "alrt_430cac12dbf1333d",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
+      "entity_type": "channel",
+      "entity_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "video_id": "",
+      "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "channel_name": "T-Series",
+      "title": "",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "raw_signal_score": 99.2593,
+      "adjusted_signal_score": 99.2593,
+      "metric_confidence_score": 100.0,
+      "confidence_level": "high",
+      "message": "Señal de canal detectada: channel_high_growth.",
+      "evidence_json": {
+        "threshold": 80.0,
+        "raw_signal_score": 99.2593,
+        "metric_confidence_score": 100.0
+      },
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
+      "dashboard_tab": "Channels",
+      "source_tables": [
+        "latest_channel_advanced_metrics.csv",
+        "latest_channel_metrics.csv"
+      ]
+    },
+    {
+      "alert_id": "alrt_9123dbebd287edb0",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
       "entity_type": "channel",
       "entity_id": "UCJ5v_MCY6GNUBTO8-D3XoAg",
       "video_id": "",
@@ -107,14 +107,14 @@
       "title": "",
       "signal_type": "channel_high_growth",
       "severity": "critical",
-      "raw_signal_score": 99.2556,
-      "adjusted_signal_score": 99.2556,
+      "raw_signal_score": 99.0123,
+      "adjusted_signal_score": 99.0123,
       "metric_confidence_score": 100.0,
       "confidence_level": "high",
       "message": "Señal de canal detectada: channel_high_growth.",
       "evidence_json": {
         "threshold": 80.0,
-        "raw_signal_score": 99.2556,
+        "raw_signal_score": 99.0123,
         "metric_confidence_score": 100.0
       },
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
@@ -125,96 +125,9 @@
       ]
     },
     {
-      "alert_id": "alrt_e5c452d56ceff8fb",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
-      "entity_type": "channel",
-      "entity_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "video_id": "",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel_name": "NBA",
-      "title": "",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "raw_signal_score": 99.0074,
-      "adjusted_signal_score": 99.0074,
-      "metric_confidence_score": 100.0,
-      "confidence_level": "high",
-      "message": "Señal de canal detectada: channel_high_growth.",
-      "evidence_json": {
-        "threshold": 80.0,
-        "raw_signal_score": 99.0074,
-        "metric_confidence_score": 100.0
-      },
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
-      "dashboard_tab": "Channels",
-      "source_tables": [
-        "latest_channel_advanced_metrics.csv",
-        "latest_channel_metrics.csv"
-      ]
-    },
-    {
-      "alert_id": "alrt_e95957ea31f35595",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
-      "entity_type": "channel",
-      "entity_id": "UCa1fgYaJ1uCIzW8GhlNH6mw",
-      "video_id": "",
-      "channel_id": "UCa1fgYaJ1uCIzW8GhlNH6mw",
-      "channel_name": "Mitos y Mentes",
-      "title": "",
-      "signal_type": "channel_volatility_warning",
-      "severity": "critical",
-      "raw_signal_score": 98.9899,
-      "adjusted_signal_score": 98.9899,
-      "metric_confidence_score": 100.0,
-      "confidence_level": "high",
-      "message": "Señal de canal detectada: channel_volatility_warning.",
-      "evidence_json": {
-        "threshold": 30.0,
-        "raw_signal_score": 98.9899,
-        "metric_confidence_score": 100.0
-      },
-      "recommended_action": "Interpretar señales del canal con cautela por alta volatilidad.",
-      "dashboard_tab": "Channels",
-      "source_tables": [
-        "latest_channel_advanced_metrics.csv",
-        "latest_channel_metrics.csv"
-      ]
-    },
-    {
-      "alert_id": "alrt_3a67bd40f7c59044",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
-      "entity_type": "channel",
-      "entity_id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
-      "video_id": "",
-      "channel_id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
-      "channel_name": "NFL",
-      "title": "",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "raw_signal_score": 98.7593,
-      "adjusted_signal_score": 98.7593,
-      "metric_confidence_score": 100.0,
-      "confidence_level": "high",
-      "message": "Señal de canal detectada: channel_high_growth.",
-      "evidence_json": {
-        "threshold": 80.0,
-        "raw_signal_score": 98.7593,
-        "metric_confidence_score": 100.0
-      },
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
-      "dashboard_tab": "Channels",
-      "source_tables": [
-        "latest_channel_advanced_metrics.csv",
-        "latest_channel_metrics.csv"
-      ]
-    },
-    {
-      "alert_id": "alrt_d1c94dbcb443ac58",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
+      "alert_id": "alrt_039ef07fa06281f0",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
       "entity_type": "channel",
       "entity_id": "UC_JilJOwGV6UBVyj2s_iZHg",
       "video_id": "",
@@ -223,14 +136,14 @@
       "title": "",
       "signal_type": "channel_volatility_warning",
       "severity": "critical",
-      "raw_signal_score": 98.7374,
-      "adjusted_signal_score": 98.7374,
+      "raw_signal_score": 98.995,
+      "adjusted_signal_score": 98.995,
       "metric_confidence_score": 100.0,
       "confidence_level": "high",
       "message": "Señal de canal detectada: channel_volatility_warning.",
       "evidence_json": {
         "threshold": 30.0,
-        "raw_signal_score": 98.7374,
+        "raw_signal_score": 98.995,
         "metric_confidence_score": 100.0
       },
       "recommended_action": "Interpretar señales del canal con cautela por alta volatilidad.",
@@ -241,25 +154,25 @@
       ]
     },
     {
-      "alert_id": "alrt_d90f54ac6d9c3d0d",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
+      "alert_id": "alrt_7a68af5084a73f2e",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
       "entity_type": "channel",
-      "entity_id": "UCupvZG-5ko_eiXAupbDfxWw",
+      "entity_id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
       "video_id": "",
-      "channel_id": "UCupvZG-5ko_eiXAupbDfxWw",
-      "channel_name": "CNN",
+      "channel_id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+      "channel_name": "NFL",
       "title": "",
       "signal_type": "channel_high_growth",
       "severity": "critical",
-      "raw_signal_score": 98.5112,
-      "adjusted_signal_score": 98.5112,
+      "raw_signal_score": 98.7654,
+      "adjusted_signal_score": 98.7654,
       "metric_confidence_score": 100.0,
       "confidence_level": "high",
       "message": "Señal de canal detectada: channel_high_growth.",
       "evidence_json": {
         "threshold": 80.0,
-        "raw_signal_score": 98.5112,
+        "raw_signal_score": 98.7654,
         "metric_confidence_score": 100.0
       },
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
@@ -270,9 +183,9 @@
       ]
     },
     {
-      "alert_id": "alrt_56b2d6bcfbd81bef",
-      "execution_date": "2026-12-28T20:07:00.833486+00:00",
-      "generated_at": "2026-12-28T20:14:08.599719+00:00",
+      "alert_id": "alrt_21bda6974671b38f",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
       "entity_type": "channel",
       "entity_id": "UCpEhnqL0y41EpW2TvWAHD7Q",
       "video_id": "",
@@ -281,14 +194,101 @@
       "title": "",
       "signal_type": "channel_volatility_warning",
       "severity": "critical",
-      "raw_signal_score": 98.4848,
-      "adjusted_signal_score": 98.4848,
+      "raw_signal_score": 98.7437,
+      "adjusted_signal_score": 98.7437,
       "metric_confidence_score": 100.0,
       "confidence_level": "high",
       "message": "Señal de canal detectada: channel_volatility_warning.",
       "evidence_json": {
         "threshold": 30.0,
-        "raw_signal_score": 98.4848,
+        "raw_signal_score": 98.7437,
+        "metric_confidence_score": 100.0
+      },
+      "recommended_action": "Interpretar señales del canal con cautela por alta volatilidad.",
+      "dashboard_tab": "Channels",
+      "source_tables": [
+        "latest_channel_advanced_metrics.csv",
+        "latest_channel_metrics.csv"
+      ]
+    },
+    {
+      "alert_id": "alrt_152d1ab78100454d",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
+      "entity_type": "channel",
+      "entity_id": "UCupvZG-5ko_eiXAupbDfxWw",
+      "video_id": "",
+      "channel_id": "UCupvZG-5ko_eiXAupbDfxWw",
+      "channel_name": "CNN",
+      "title": "",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "raw_signal_score": 98.5185,
+      "adjusted_signal_score": 98.5185,
+      "metric_confidence_score": 100.0,
+      "confidence_level": "high",
+      "message": "Señal de canal detectada: channel_high_growth.",
+      "evidence_json": {
+        "threshold": 80.0,
+        "raw_signal_score": 98.5185,
+        "metric_confidence_score": 100.0
+      },
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
+      "dashboard_tab": "Channels",
+      "source_tables": [
+        "latest_channel_advanced_metrics.csv",
+        "latest_channel_metrics.csv"
+      ]
+    },
+    {
+      "alert_id": "alrt_e8ffec4a3dda11a7",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
+      "entity_type": "channel",
+      "entity_id": "UC16niRr50-MSBwiO3YDb3RA",
+      "video_id": "",
+      "channel_id": "UC16niRr50-MSBwiO3YDb3RA",
+      "channel_name": "BBC News",
+      "title": "",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "raw_signal_score": 98.2716,
+      "adjusted_signal_score": 98.2716,
+      "metric_confidence_score": 100.0,
+      "confidence_level": "high",
+      "message": "Señal de canal detectada: channel_high_growth.",
+      "evidence_json": {
+        "threshold": 80.0,
+        "raw_signal_score": 98.2716,
+        "metric_confidence_score": 100.0
+      },
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia.",
+      "dashboard_tab": "Channels",
+      "source_tables": [
+        "latest_channel_advanced_metrics.csv",
+        "latest_channel_metrics.csv"
+      ]
+    },
+    {
+      "alert_id": "alrt_07957354ab0cf688",
+      "execution_date": "2026-12-29T17:21:50.583590+00:00",
+      "generated_at": "2026-12-29T17:30:42.009487+00:00",
+      "entity_type": "channel",
+      "entity_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "video_id": "",
+      "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "channel_name": "T-Series",
+      "title": "",
+      "signal_type": "channel_volatility_warning",
+      "severity": "critical",
+      "raw_signal_score": 98.2412,
+      "adjusted_signal_score": 98.2412,
+      "metric_confidence_score": 100.0,
+      "confidence_level": "high",
+      "message": "Señal de canal detectada: channel_volatility_warning.",
+      "evidence_json": {
+        "threshold": 30.0,
+        "raw_signal_score": 98.2412,
         "metric_confidence_score": 100.0
       },
       "recommended_action": "Interpretar señales del canal con cautela por alta volatilidad.",
