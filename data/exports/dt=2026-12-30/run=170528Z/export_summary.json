@@ -1,0 +1,13 @@
+{
+  "execution_date": "2026-12-30T17:05:28.792833+00:00",
+  "source_run_summary_path": "data/reports/dt=2026-12-30/run=170528Z/run_summary.json",
+  "source_quota_report_path": "data/reports/dt=2026-12-30/run=170528Z/quota_report.json",
+  "source_snapshot_path": "data/snapshots/dt=2026-12-30/run=170528Z/snapshots.jsonl.gz",
+  "source_delta_path": "data/deltas/dt=2026-12-30/run=170528Z/deltas.jsonl.gz",
+  "export_dir": "data/exports/dt=2026-12-30/run=170528Z",
+  "snapshots_exported": 15261,
+  "deltas_exported": 15261,
+  "growth_rows_exported": 15261,
+  "generated_at": "2026-12-30T17:11:28.066184+00:00",
+  "warnings": []
+}

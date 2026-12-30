@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-29T17:30:58.770145+00:00",
+  "generated_at": "2026-12-30T17:13:24.869073+00:00",
   "limit": 10,
   "expected_ranked_count": 10,
   "expected_selected_count": 21,
   "ranked_shortfall": 0,
-  "candidates_considered": 13638,
-  "available_ranked_count": 13334,
+  "candidates_considered": 15273,
+  "available_ranked_count": 14969,
   "source_artifacts": {
     "decision": {
       "path": "data/decision/latest_action_candidates.csv",
       "exists": true,
-      "row_count": 4334,
-      "modified_at": "2026-12-29T17:30:46.382502+00:00"
+      "row_count": 5039,
+      "modified_at": "2026-12-30T17:13:16.586823+00:00"
     },
     "model_intelligence": {
       "path": "data/model_intelligence/latest_hybrid_recommendations.csv",
       "exists": true,
-      "row_count": 12843,
-      "modified_at": "2026-12-29T17:30:48.126519+00:00"
+      "row_count": 13064,
+      "modified_at": "2026-12-30T17:13:17.755836+00:00"
     },
     "topic": {
       "path": "data/topic_intelligence/latest_topic_opportunities.csv",
       "exists": true,
-      "row_count": 15,
-      "modified_at": "2026-12-29T17:30:50.685269+00:00"
+      "row_count": 16,
+      "modified_at": "2026-12-30T17:13:19.448390+00:00"
     },
     "creative": {
       "path": "data/creative_packages/latest_creative_packages.csv",
       "exists": true,
-      "row_count": 4026,
-      "modified_at": "2026-12-29T17:30:52.442562+00:00"
+      "row_count": 4753,
+      "modified_at": "2026-12-30T17:13:20.561874+00:00"
     },
     "analytics_scores": {
       "path": "data/analytics/latest/latest_video_scores.csv",
       "exists": true,
-      "row_count": 13630,
-      "modified_at": "2026-12-29T17:29:29.810740+00:00"
+      "row_count": 15261,
+      "modified_at": "2026-12-30T17:12:22.961138+00:00"
     },
     "analytics_metrics": {
       "path": "data/analytics/latest/latest_video_metrics.csv",
       "exists": true,
-      "row_count": 13630,
-      "modified_at": "2026-12-29T17:29:29.567737+00:00"
+      "row_count": 15261,
+      "modified_at": "2026-12-30T17:12:22.785137+00:00"
     },
     "latest_snapshots": {
-      "path": "data/snapshots/dt=2026-12-29/run=172150Z/snapshots.jsonl.gz",
+      "path": "data/snapshots/dt=2026-12-30/run=170528Z/snapshots.jsonl.gz",
       "exists": true,
-      "row_count": 13630,
-      "modified_at": "2026-12-29T17:28:02.113891+00:00"
+      "row_count": 15261,
+      "modified_at": "2026-12-30T17:11:25.065583+00:00"
     }
   },
   "selected_count": 21,
@@ -75,8 +75,8 @@
   },
   "forced_candidate_pool_count": 630,
   "available_forced_before_truncation": 11,
-  "forced_window_cutoff_date": "2026-12-15",
-  "latest_upload_date": "2026-12-29",
+  "forced_window_cutoff_date": "2026-12-16",
+  "latest_upload_date": "2026-12-30",
   "forced_channels_max_per_run": 50,
   "registry_existing_success_count": 546,
   "persisted_transcript_success_count": 546,
