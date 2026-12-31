@@ -1,8 +1,8 @@
 opportunity_type,action_type,candidates_count,avg_decision_score,max_decision_score,avg_confidence_score,top_entity_id,top_title,recommended_focus
-create_fast_reaction,create_fast_reaction,84,71.9743,81.4894,77.1905,VabTrskgpW4,Arizona officer using Taser sparks fire at gas station,Priorizar ideas rápidas y publicar en ventana corta.
-create_evergreen,create_evergreen,29,64.5731,68.9184,86.0,tz23G_UXCGA,Something is jamming GPS over Europe. Here's what we found,Planificar piezas con valor sostenido en el tiempo.
-analyze_reference,analyze_reference,34,76.4231,83.0119,70.8088,4FNuUnF2yKQ,Debate por CONICET y charla ft. @TipitoEnojado @lhdapodcast @pelavision-,Extraer aprendizajes de formato y ángulo ganador.
-repackage_idea,repackage_idea,4019,55.4771,69.2907,78.4352,J6Kf_N5qD28,Tu fanatismo destruye la democracia,Optimizar empaque de temas con potencial latente.
-benchmark_channel,benchmark_channel,164,70.4217,87.7278,81.1296,UCq-Fj5jknLsUf-MWSy4_brA,"KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",Documentar patrones replicables del canal referencia.
-monitor_next_run,monitor_next_run,709,65.476,88.0,83.0416,UC5PwIMtLiIBCBhsu8f_-6UQ,Manifiesto de Mamis y Papis,Esperar confirmación de tendencia en próxima corrida.
+create_fast_reaction,create_fast_reaction,48,74.1968,82.4858,78.4792,PpHg2j1lp_c,We get to witness another King James game on Christmas Day 🎄🥹,Priorizar ideas rápidas y publicar en ventana corta.
+create_evergreen,create_evergreen,29,65.2525,69.0962,89.5,XX7PdJIGiCw,The Most Controversial Idea In Biology,Planificar piezas con valor sostenido en el tiempo.
+analyze_reference,analyze_reference,19,74.8593,82.2658,69.6579,fDc5UhRJYu0,12 days trapped under rubble: Ahmed's story of survival,Extraer aprendizajes de formato y ángulo ganador.
+repackage_idea,repackage_idea,4296,56.235,70.2751,80.127,L1ELebI_2go,El perro que durmió 10 años en la tumba de su dueño,Optimizar empaque de temas con potencial latente.
+benchmark_channel,benchmark_channel,188,71.3955,88.0,83.0731,UCq-Fj5jknLsUf-MWSy4_brA,"Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty",Documentar patrones replicables del canal referencia.
+monitor_next_run,monitor_next_run,688,66.9152,88.0,85.3651,UC5PwIMtLiIBCBhsu8f_-6UQ,Manifiesto de Mamis y Papis,Esperar confirmación de tendencia en próxima corrida.
 wait_for_confidence,wait_for_confidence,0,0.0,0.0,0.0,,,Acumular evidencia antes de una acción fuerte.

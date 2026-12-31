@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-30T17:13:24.869073+00:00",
+  "generated_at": "2026-12-31T17:27:24.445388+00:00",
   "limit": 10,
   "expected_ranked_count": 10,
-  "expected_selected_count": 21,
+  "expected_selected_count": 23,
   "ranked_shortfall": 0,
-  "candidates_considered": 15273,
-  "available_ranked_count": 14969,
+  "candidates_considered": 16762,
+  "available_ranked_count": 16456,
   "source_artifacts": {
     "decision": {
       "path": "data/decision/latest_action_candidates.csv",
       "exists": true,
-      "row_count": 5039,
-      "modified_at": "2026-12-30T17:13:16.586823+00:00"
+      "row_count": 5268,
+      "modified_at": "2026-12-31T17:27:11.246848+00:00"
     },
     "model_intelligence": {
       "path": "data/model_intelligence/latest_hybrid_recommendations.csv",
       "exists": true,
-      "row_count": 13064,
-      "modified_at": "2026-12-30T17:13:17.755836+00:00"
+      "row_count": 13210,
+      "modified_at": "2026-12-31T17:27:13.012831+00:00"
     },
     "topic": {
       "path": "data/topic_intelligence/latest_topic_opportunities.csv",
       "exists": true,
       "row_count": 16,
-      "modified_at": "2026-12-30T17:13:19.448390+00:00"
+      "modified_at": "2026-12-31T17:27:15.845786+00:00"
     },
     "creative": {
       "path": "data/creative_packages/latest_creative_packages.csv",
       "exists": true,
-      "row_count": 4753,
-      "modified_at": "2026-12-30T17:13:20.561874+00:00"
+      "row_count": 4957,
+      "modified_at": "2026-12-31T17:27:17.617782+00:00"
     },
     "analytics_scores": {
       "path": "data/analytics/latest/latest_video_scores.csv",
       "exists": true,
-      "row_count": 15261,
-      "modified_at": "2026-12-30T17:12:22.961138+00:00"
+      "row_count": 16715,
+      "modified_at": "2026-12-31T17:25:25.988989+00:00"
     },
     "analytics_metrics": {
       "path": "data/analytics/latest/latest_video_metrics.csv",
       "exists": true,
-      "row_count": 15261,
-      "modified_at": "2026-12-30T17:12:22.785137+00:00"
+      "row_count": 16715,
+      "modified_at": "2026-12-31T17:25:25.705991+00:00"
     },
     "latest_snapshots": {
-      "path": "data/snapshots/dt=2026-12-30/run=170528Z/snapshots.jsonl.gz",
+      "path": "data/snapshots/dt=2026-12-31/run=171759Z/snapshots.jsonl.gz",
       "exists": true,
-      "row_count": 15261,
-      "modified_at": "2026-12-30T17:11:25.065583+00:00"
+      "row_count": 16715,
+      "modified_at": "2026-12-31T17:23:19.030426+00:00"
     }
   },
-  "selected_count": 21,
-  "selected_forced_count": 11,
+  "selected_count": 23,
+  "selected_forced_count": 13,
   "selected_ranked_count": 10,
   "forced_channels_configured": [
     "https://www.youtube.com/@bilinkis",
@@ -62,21 +62,22 @@
   ],
   "forced_channels_matched": [
     "https://www.youtube.com/@MitosyMentes",
+    "https://www.youtube.com/@Veritasium",
     "https://www.youtube.com/@bilinkis",
     "https://www.youtube.com/@noesposible"
   ],
   "forced_channels_without_matches": [],
   "forced_match_counts": {
     "https://www.youtube.com/@bilinkis": 346,
-    "https://www.youtube.com/@Veritasium": 84,
-    "https://www.youtube.com/@noesposible": 143,
+    "https://www.youtube.com/@Veritasium": 85,
+    "https://www.youtube.com/@noesposible": 144,
     "https://www.youtube.com/@Alan-Flores": 17,
     "https://www.youtube.com/@MitosyMentes": 40
   },
-  "forced_candidate_pool_count": 630,
-  "available_forced_before_truncation": 11,
-  "forced_window_cutoff_date": "2026-12-16",
-  "latest_upload_date": "2026-12-30",
+  "forced_candidate_pool_count": 632,
+  "available_forced_before_truncation": 13,
+  "forced_window_cutoff_date": "2026-12-17",
+  "latest_upload_date": "2026-12-31",
   "forced_channels_max_per_run": 50,
   "registry_existing_success_count": 546,
   "persisted_transcript_success_count": 546,
@@ -94,11 +95,11 @@
   "skipped_invalid_video_id_count": 0,
   "skipped_invalid_video_ids": [],
   "top_selected": [
+    "_lvztttSpS8",
+    "P8xcv2_L4fE",
     "6NHgNiSqOnY",
     "VGoBin-RRno",
-    "VzcEBKZdm5o",
-    "tWmNkzM4rLY",
-    "GYEKO785718"
+    "VzcEBKZdm5o"
   ],
   "warnings": []
 }

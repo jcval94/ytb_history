@@ -1,6 +1,6 @@
 {
   "schema_version": "commercial_opportunity_radar_v1",
-  "generated_at": "2026-12-30T17:13:24.053200+00:00",
+  "generated_at": "2026-12-31T17:27:23.235460+00:00",
   "status": "success",
   "profile": {
     "profile_name": "spanish_business_ai",
@@ -29,8 +29,8 @@
     "weekly_brief": "briefs/latest_weekly_brief.json"
   },
   "key_metrics": {
-    "videos_considered": 8165,
-    "channels_in_scope": 284,
+    "videos_considered": 9032,
+    "channels_in_scope": 291,
     "priority_opportunities": 10,
     "creative_packages": 5,
     "alerts_considered": 5,
@@ -40,7 +40,7 @@
   "executive_summary": [
     "Vender como Weekly YouTube Opportunity Radar para Negocios, finanzas e IA en espanol, no como dashboard generico.",
     "Oferta recomendada: Pilot Radar desde USD 750/mes para hasta 50 canales.",
-    "Esta corrida resume 8165 videos y 284 canales en el alcance comercial configurado.",
+    "Esta corrida resume 9032 videos y 291 canales en el alcance comercial configurado.",
     "El entregable muestra senales y oportunidades, no promesas de views ni causalidad.",
     "El dashboard queda como anexo de evidencia; la venta principal es claridad editorial semanal."
   ],
@@ -61,8 +61,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.51 y confianza high.",
-      "score": 87.7278,
+      "evidence": "Señal channel_high_growth activada con score ajustado 100.0 y confianza high.",
+      "score": 88.0,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -72,8 +72,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.26 y confianza high.",
-      "score": 87.5916,
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.76 y confianza high.",
+      "score": 87.8649,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -83,8 +83,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.02 y confianza high.",
-      "score": 87.4554,
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.27 y confianza high.",
+      "score": 87.5946,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -94,19 +94,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.77 y confianza high.",
-      "score": 87.3193,
-      "confidence": "high",
-      "timeframe": "this_week",
-      "dashboard_tab": "channel_benchmark"
-    },
-    {
-      "source": "decision/latest_action_candidates.csv",
-      "opportunity_type": "benchmark_channel",
-      "priority": "high",
-      "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.53 y confianza high.",
-      "score": 87.1832,
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.03 y confianza high.",
+      "score": 87.4595,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -116,8 +105,8 @@
       "opportunity_type": "monitor_next_run",
       "priority": "high",
       "recommendation": "Interpretar señales con cautela por volatilidad.",
-      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.52 y confianza high.",
-      "score": 87.1771,
+      "evidence": "Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high.",
+      "score": 87.4541,
       "confidence": "high",
       "timeframe": "next_run",
       "dashboard_tab": "watchlist"
@@ -127,8 +116,19 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.28 y confianza high.",
-      "score": 87.047,
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.78 y confianza high.",
+      "score": 87.3243,
+      "confidence": "high",
+      "timeframe": "this_week",
+      "dashboard_tab": "channel_benchmark"
+    },
+    {
+      "source": "decision/latest_action_candidates.csv",
+      "opportunity_type": "benchmark_channel",
+      "priority": "high",
+      "recommendation": "Revisar canal dominante por crecimiento.",
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.54 y confianza high.",
+      "score": 87.1891,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -138,8 +138,8 @@
       "opportunity_type": "monitor_next_run",
       "priority": "high",
       "recommendation": "Interpretar señales con cautela por volatilidad.",
-      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.27 y confianza high.",
-      "score": 87.04,
+      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.53 y confianza high.",
+      "score": 87.1812,
       "confidence": "high",
       "timeframe": "next_run",
       "dashboard_tab": "watchlist"
@@ -149,8 +149,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 97.79 y confianza high.",
-      "score": 86.7747,
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.05 y confianza high.",
+      "score": 86.9188,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -159,140 +159,140 @@
   "accelerating_videos": [
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "I BEAT A WORLD RECORD IN MALAYSIA 🇲🇾",
-      "channel_name": "IShowSpeed",
-      "views_delta": 4723128,
-      "engagement_rate": 0.017311,
+      "title": "I Secretly Lived In A Grocery Store",
+      "channel_name": "Airrack",
+      "views_delta": 1608410,
+      "engagement_rate": 0.016573,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "In 2026, @Shakira shook the Search bar and became a top trending musician 💃 #YearInSearch",
       "channel_name": "Google",
-      "views_delta": 1402006,
-      "engagement_rate": 0.003081,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "Maximum aura 😮‍💨 (via yahir_valencia2/IG)",
-      "channel_name": "ESPN",
-      "views_delta": 1141562,
-      "engagement_rate": 0.012952,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "VENDER CARIÑO DESPUÉS DE LOS 50 - Ruido Social",
-      "channel_name": "Eva Maria Beristain",
-      "views_delta": 960386,
-      "engagement_rate": 0.011831,
+      "views_delta": 1516445,
+      "engagement_rate": 0.002994,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "oftheblue(오브더블루) \"Don't Forget Sweet\" M/V",
       "channel_name": "JYP Entertainment",
-      "views_delta": 925922,
-      "engagement_rate": 0.02348,
+      "views_delta": 1227869,
+      "engagement_rate": 0.019307,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "irl stream in Malaysia 🇲🇾",
+      "title": "I BEAT A WORLD RECORD IN MALAYSIA 🇲🇾",
       "channel_name": "IShowSpeed",
-      "views_delta": 923157,
-      "engagement_rate": 0.015529,
+      "views_delta": 954484,
+      "engagement_rate": 0.016902,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "I Replaced a $6000 Subscription with Local AI",
-      "channel_name": "Linus Tech Tips",
-      "views_delta": 900846,
-      "engagement_rate": 0.016692,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-      "channel_name": "HYBE LABELS",
-      "views_delta": 629075,
-      "engagement_rate": 0.03583,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "KING:Tere Bina Piya (Lyrical)| Shah Rukh Khan | Sachin-Jigar,Sonu Nigam,Shreya Ghoshal,Priya Saraiya",
-      "channel_name": "T-Series",
-      "views_delta": 569022,
-      "engagement_rate": 0.01287,
+      "title": "ÚLTIMA HORA | Corea del Norte estalla contra EEUU por Cuba y manda un mensaje directo a Trump",
+      "channel_name": "Negocios TV",
+      "views_delta": 560404,
+      "engagement_rate": 0.005487,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "\"Surviving a Scandal\" | Series Premiere Jan. 5th on ABC | Official Trailer",
       "channel_name": "ABC News",
-      "views_delta": 560352,
+      "views_delta": 517987,
       "engagement_rate": 1.4e-05,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "How did this AI NAS Raise $1,340,000 on Kickstarter?",
+      "channel_name": "Linus Tech Tips",
+      "views_delta": 507138,
+      "engagement_rate": 0.016648,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "VENDER CARIÑO DESPUÉS DE LOS 50 - Ruido Social",
+      "channel_name": "Eva Maria Beristain",
+      "views_delta": 498147,
+      "engagement_rate": 0.011772,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "Potty Training Song 🚽 + Johny's Boo Boo Song | Healthy Habits for Kids | LooLoo Kids",
+      "channel_name": "LooLoo Kids - Nursery Rhymes and Children's Songs",
+      "views_delta": 490551,
+      "engagement_rate": 0.000254,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "¡De la alegría a la tragedia! Así fue la boda maya de \"Unicornio Negro\" antes de su asesinato hoy",
+      "channel_name": "Azteca Noticias",
+      "views_delta": 486395,
+      "engagement_rate": 0.020812,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     }
   ],
   "channels_to_watch": [
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "JYP Entertainment",
-      "momentum_score": 92.260442,
-      "views_delta": 1051797,
+      "channel_name": "Airrack",
+      "momentum_score": 90.121951,
+      "views_delta": 1864336,
+      "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
+    },
+    {
+      "source": "analytics/latest/latest_channel_advanced_metrics.csv",
+      "channel_name": "Google",
+      "momentum_score": 90.121951,
+      "views_delta": 2888835,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
       "channel_name": "Linus Tech Tips",
-      "momentum_score": 92.260442,
-      "views_delta": 1070699,
+      "momentum_score": 90.121951,
+      "views_delta": 780058,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Negocios TV",
-      "momentum_score": 92.260442,
-      "views_delta": 2533303,
+      "channel_name": "LooLoo Kids - Nursery Rhymes and Children's Songs",
+      "momentum_score": 90.121951,
+      "views_delta": 631975,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Airrack",
-      "momentum_score": 92.260442,
-      "views_delta": 392032,
+      "channel_name": "Firstpost",
+      "momentum_score": 90.121951,
+      "views_delta": 2937873,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "ElMariana",
-      "momentum_score": 92.260442,
-      "views_delta": 236857,
+      "channel_name": "Reuters",
+      "momentum_score": 90.121951,
+      "views_delta": 576988,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "✿ Kids Diana Show",
-      "momentum_score": 92.260442,
-      "views_delta": 217041,
+      "channel_name": "Bluey - Official Channel",
+      "momentum_score": 90.121951,
+      "views_delta": 800359,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "IBM Technology",
-      "momentum_score": 92.260442,
-      "views_delta": 188169,
-      "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
-    },
-    {
-      "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Diego Ruzzarin",
-      "momentum_score": 92.260442,
-      "views_delta": 165880,
+      "channel_name": "Super Simple Songs - Kids Songs",
+      "momentum_score": 90.121951,
+      "views_delta": 224811,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     }
   ],
@@ -301,42 +301,42 @@
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "watch_topic",
-      "score": 72.248,
+      "score": 74.4029,
       "recommended_action": "Monitorear señales y validar subtemas antes de escalar"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "watch_topic",
-      "score": 66.3118,
+      "score": 68.1265,
       "recommended_action": "Monitorear señales y validar subtemas antes de escalar"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "tutorial",
       "opportunity_type": "low_priority",
-      "score": 57.9648,
+      "score": 64.0307,
       "recommended_action": "Mantener en backlog y revisar siguiente ventana"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "tutorial",
       "opportunity_type": "low_priority",
-      "score": 51.8407,
+      "score": 62.4486,
       "recommended_action": "Mantener en backlog y revisar siguiente ventana"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "evergreen_angle",
-      "score": 41.6609,
+      "score": 51.237,
       "recommended_action": "Escalar variante evergreen y reciclar mejores títulos"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "tutorial",
       "opportunity_type": "low_priority",
-      "score": 10.5,
+      "score": 20.9157,
       "recommended_action": "Mantener en backlog y revisar siguiente ventana"
     }
   ],
@@ -344,57 +344,57 @@
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "mistake",
-      "success_score": 46.3865,
-      "avg_views_delta": 11637.6,
+      "success_score": 43.0754,
+      "avg_views_delta": 5336.1,
       "examples": "Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote por error | El ERROR que más veía al INVERTIR en bolsa | The terror I had was that I would win."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "contrarian",
-      "success_score": 42.8484,
-      "avg_views_delta": 457.1786,
-      "examples": "La comunidad nos hizo jijear #antesquenadie #luzutv | Yo en la mesa familiar #NadieDiceNada #LuzuTV | EL BESO DE MARTIN Y MOMI #NadieDiceNada #LuzuTV"
+      "success_score": 38.6742,
+      "avg_views_delta": 1788.5556,
+      "examples": "NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER | #ANTESQUENADIE | EL PASTELERA GATE: ¿QUIÉN ROBO LA RECETA DE LA TORTA? | #EnVivo ¬ #LosPeriodistas ¬ El m..."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "contrarian",
-      "success_score": 39.6809,
-      "avg_views_delta": 2894.1148,
-      "examples": "NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER | #EnVivo ¬ #LosPeriodistas ¬ El mensaje de EU al atacar Cuba: nadie está a salvo | #NADIEDICENADA | TRUENO..."
+      "success_score": 37.9718,
+      "avg_views_delta": 1045.3226,
+      "examples": "Trump dice que nadie ha intentado devolverle la libertad a Cuba excepto Kennedy y él: \"Lo haré\" | La comunidad nos hizo jijear #antesquenadie #luzutv | Yo en la mesa familiar #N..."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "personal_experiment",
-      "success_score": 36.8387,
-      "avg_views_delta": 563.0,
-      "examples": "Probé Las Tartas Más Caras De Estados Unidos | Thai police launch trafficking probe as 240 foreigners found on islands. #BBCNews | Probé Restaurantes Con 0 Reseñas"
-    },
-    {
-      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "promise_gain",
-      "success_score": 35.6007,
-      "avg_views_delta": 1631.4348,
-      "examples": "Complete CHAOS taking place at Bills' practice facility rn 🛺💨😅 | ¡Alerta en Toluca! Vuelca pipa de gas al intentar ganarle el paso al tren en Paseo Tollocan | Fire and damage se..."
+      "pattern": "promise_save",
+      "success_score": 36.7578,
+      "avg_views_delta": 402.8889,
+      "examples": "Pescadores en México pagan el costo de los cohetes de SpaceX | Hacer CRECER tu dinero: ¿Qué haces el día que te pagan? | ¿Pierdes DINERO aunque no lo gastes? Haz esta cuenta"
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "warning",
-      "success_score": 35.5687,
-      "avg_views_delta": 2697.3889,
-      "examples": "Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote por error | ONU condena ataque de precisión de EU a Cuba y pide evitar escalada militar | Conductor..."
+      "success_score": 34.9344,
+      "avg_views_delta": 1293.1053,
+      "examples": "Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote por error | Conductor Huye de una Gasolinera en Huehuetoca para Evitar Pagar el Combustible | ¿Qué..."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "mistake",
-      "success_score": 35.2016,
-      "avg_views_delta": 2522.15,
-      "examples": "Criminóloga analiza a TONY KING, el asesino que ATERRORIZÓ a un país | R. GUEVARA: \"El error de Putin en Finlandia no rebaja la tensión entre Rusia con la OTAN\" | El segundo bro..."
+      "pattern": "promise_gain",
+      "success_score": 34.5484,
+      "avg_views_delta": 1234.0769,
+      "examples": "Complete CHAOS taking place at Bills' practice facility rn 🛺💨😅 | Oskar Matute: \"Así ganar no es difícil\" | ¡Alerta en Toluca! Vuelca pipa de gas al intentar ganarle el paso al t..."
+    },
+    {
+      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
+      "pattern": "question",
+      "success_score": 33.6506,
+      "avg_views_delta": 8449.9,
+      "examples": "How Much Damage Before You Replace It? | Is It Worth The Effort? | Overcooked Or Undercooked?"
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "comparison",
-      "success_score": 34.7975,
-      "avg_views_delta": 6751.5208,
+      "success_score": 33.0567,
+      "avg_views_delta": 4773.8235,
       "examples": "GATOS VS PERROS #roblox | Jamal vs Professional Soba Eater! | Tales VS Toys: Baby Evie BITES George's Dinosaur! 🦖 #PeppaPig #Shorts #toys #toyplay"
     }
   ],
@@ -404,7 +404,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.5266,
+      "score": 79.1813,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -414,7 +414,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.442,
+      "score": 78.395,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -424,7 +424,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 77.6129,
+      "score": 78.3902,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -434,7 +434,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 77.4294,
+      "score": 78.0973,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -444,7 +444,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 77.4092,
+      "score": 77.5796,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -464,15 +464,7 @@
       "signal_type": "channel_high_growth",
       "severity": "critical",
       "entity": "T-Series",
-      "score": 99.5098,
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
-    },
-    {
-      "source": "alerts/latest_alerts.json",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "entity": "WWE",
-      "score": 99.2647,
+      "score": 100.0,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     },
     {
@@ -480,37 +472,45 @@
       "signal_type": "channel_high_growth",
       "severity": "critical",
       "entity": "GothamChess",
-      "score": 99.0196,
+      "score": 99.7567,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     },
     {
       "source": "alerts/latest_alerts.json",
       "signal_type": "channel_high_growth",
       "severity": "critical",
-      "entity": "CNN",
-      "score": 98.7745,
+      "entity": "WWE",
+      "score": 99.2701,
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
+    },
+    {
+      "source": "alerts/latest_alerts.json",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "entity": "NBA",
+      "score": 99.0268,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     }
   ],
   "quota_report": {
     "status": "ok",
-    "source_run": "data/reports/dt=2026-12-30/run=170528Z",
+    "source_run": "data/reports/dt=2026-12-31/run=171759Z",
     "method": "Proxy based on the latest run quota report and scoped channel share; not a billing meter.",
     "base_channels": 693,
-    "scoped_channels": 284,
-    "scoped_channel_share": 0.4098,
+    "scoped_channels": 291,
+    "scoped_channel_share": 0.4199,
     "estimated_units": {
-      "channels.list": 35.24,
-      "playlistItems.list": 1243.78,
-      "videos.list": 125.81
+      "channels.list": 36.11,
+      "playlistItems.list": 1274.44,
+      "videos.list": 141.51
     },
     "observed_units": {
-      "channels.list": 34.42,
-      "playlistItems.list": 423.34,
-      "videos.list": 125.81
+      "channels.list": 35.27,
+      "playlistItems.list": 433.35,
+      "videos.list": 141.51
     },
-    "total_estimated_units": 1404.84,
-    "total_observed_units": 583.57,
+    "total_estimated_units": 1452.06,
+    "total_observed_units": 610.13,
     "operational_limit": 7000,
     "limit_status": "soft_warning"
   },
