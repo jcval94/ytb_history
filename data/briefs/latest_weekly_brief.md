@@ -10,143 +10,143 @@
 ## Key Metrics
 | metric | value |
 | --- | --- |
-| videos_total | 16715 |
-| channels_total | 411 |
-| total_views_delta | 148987815.0 |
-| total_likes_delta | 1655190.0 |
-| total_comments_delta | 102096.0 |
-| avg_engagement_rate | 0.201448 |
-| total_alerts | 5268 |
-| total_action_candidates | 5268 |
+| videos_total | 17880 |
+| channels_total | 413 |
+| total_views_delta | 206262892.0 |
+| total_likes_delta | 1769228.0 |
+| total_comments_delta | 97116.0 |
+| avg_engagement_rate | 0.687662 |
+| total_alerts | 5850 |
+| total_action_candidates | 5850 |
 | high_priority_actions | 10 |
 
 ## Shorts vs Videos
 | content_format | videos_total | total_views_delta | top_actions | topic_opportunities | creative_packages |
 | --- | --- | --- | --- | --- | --- |
-| shorts | 5323 | 43558034.0 | 0 | 4 | 1 |
-| videos | 11327 | 105240603.0 | 0 | 5 | 2 |
+| shorts | 5718 | 49627588.0 | 0 | 3 | 2 |
+| videos | 12118 | 156388415.0 | 0 | 5 | 1 |
 
 ## What Actions Should I Take This Week?
 | format | priority | action_type | recommendation | reason | confidence_level | decision_score | evidence | dashboard_tab |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 100.0 y confianza high. | high | 88.0 | {"adjusted_signal_score": 100.0, "channel_relative_success_score": null, "content_format": "", "metric_confidence_score" | watchlist |
 |  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 100.0 y confianza high. | high | 88.0 | {"adjusted_signal_score": 100.0, "channel_relative_success_score": null, "content_format": "", "metric_confidence_score" | channel_benchmark |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.76 y confianza high. | high | 87.8649 | {"adjusted_signal_score": 99.7567, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.27 y confianza high. | high | 87.5946 | {"adjusted_signal_score": 99.2701, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.03 y confianza high. | high | 87.4595 | {"adjusted_signal_score": 99.0268, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
-|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. | high | 87.4541 | {"adjusted_signal_score": 99.0172, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | watchlist |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.78 y confianza high. | high | 87.3243 | {"adjusted_signal_score": 98.7835, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.54 y confianza high. | high | 87.1891 | {"adjusted_signal_score": 98.5401, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
-|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 98.53 y confianza high. | high | 87.1812 | {"adjusted_signal_score": 98.5258, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | watchlist |
-|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.05 y confianza high. | high | 86.9188 | {"adjusted_signal_score": 98.0535, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 100.0 y confianza high. | high | 88.0 | {"adjusted_signal_score": 100.0, "channel_relative_success_score": null, "content_format": "", "metric_confidence_score" | watchlist |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.76 y confianza high. | high | 87.8655 | {"adjusted_signal_score": 99.7579, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.27 y confianza high. | high | 87.5965 | {"adjusted_signal_score": 99.2736, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 99.03 y confianza high. | high | 87.4621 | {"adjusted_signal_score": 99.0315, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. | high | 87.4568 | {"adjusted_signal_score": 99.022, "channel_relative_success_score": null, "content_format": "", "metric_confidence_score | watchlist |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.79 y confianza high. | high | 87.3275 | {"adjusted_signal_score": 98.7893, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | monitor_next_run | Interpretar señales con cautela por volatilidad. | Señal channel_volatility_warning activada con score ajustado 98.78 y confianza high. | high | 87.3209 | {"adjusted_signal_score": 98.7775, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | watchlist |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.31 y confianza high. | high | 87.0585 | {"adjusted_signal_score": 98.3051, "channel_relative_success_score": null, "content_format": "", "metric_confidence_scor | channel_benchmark |
+|  | high | benchmark_channel | Revisar canal dominante por crecimiento. | Señal channel_high_growth activada con score ajustado 98.06 y confianza high. | high | 86.9241 | {"adjusted_signal_score": 98.063, "channel_relative_success_score": null, "content_format": "", "metric_confidence_score | channel_benchmark |
 
 ## Top Content Opportunities
 | format | content_strategy | source_title | why_it_matters | evidence_score | recommended_timeframe |
 | --- | --- | --- | --- | --- | --- |
-| shorts | Evaluar crear contenido rápido sobre esta tendencia. | We get to witness another King James game on Christmas Day 🎄🥹 | Señal trend_burst activada con score ajustado 78.41 y confianza high. | 82.4858 | next_3_days |
-| videos | Analizar título, formato, duración y enfoque como referencia competitiva. | 12 days trapped under rubble: Ahmed's story of survival | Señal alpha_breakout activada con score ajustado 80.35 y confianza high. | 82.2658 | this_week |
-| videos | Analizar título, formato, duración y enfoque como referencia competitiva. | Debate por CONICET y charla ft. @TipitoEnojado @lhdapodcast @pelavision- | Señal alpha_breakout activada con score ajustado 79.63 y confianza high. | 81.8709 | this_week |
-| videos | Evaluar crear contenido rápido sobre esta tendencia. | ¿Cuánto Costaba la Cena Navideña en 1980? | Señal trend_burst activada con score ajustado 77.97 y confianza high. | 81.641 | next_3_days |
-| shorts | Evaluar crear contenido rápido sobre esta tendencia. | La diputada Nayeli Salvatori fue captada lanzando regalos navideños | Señal trend_burst activada con score ajustado 79.68 y confianza high. | 81.3484 | next_3_days |
-| videos | Evaluar crear contenido rápido sobre esta tendencia. | CONFIARON EN ÉL: Dos hermanas fueron asesinadas tras salir de paseo | Señal trend_burst activada con score ajustado 76.23 y confianza high. | 80.6777 | next_3_days |
-| videos | Evaluar crear contenido rápido sobre esta tendencia. | Sacro y Profano - Encuesta Metropolitana sobre la Evolución de las Religiosidades (30/12/2026) | Señal trend_burst activada con score ajustado 80.81 y confianza high. | 80.261 | next_3_days |
-| videos | Analizar título, formato, duración y enfoque como referencia competitiva. | Especial Fin de Año: ¿Prepárate para un 2027 con Más Salud, Dinero y Vida | Dimes y Billetes #507 | Señal alpha_breakout activada con score ajustado 77.16 y confianza high. | 80.2221 | this_week |
-| shorts | Evaluar crear contenido rápido sobre esta tendencia. | Oskar Matute: "¿Qué enemigo tienen ahora PP y Vox sin Pedro Sánchez?" | Señal trend_burst activada con score ajustado 76.56 y confianza high. | 79.6872 | next_3_days |
-| videos | Evaluar crear contenido rápido sobre esta tendencia. | 'Then Admit Trump's Corruption' Sydney Kamlager Torches Rubio Over Billion-Dollar Venezuela Oil Deal | Señal trend_burst activada con score ajustado 78.12 y confianza high. | 79.3249 | next_3_days |
+| shorts | Evaluar crear contenido rápido sobre esta tendencia. | BAJAD EL VOLUMEN POR FAVOR… #djmariio | Señal trend_burst activada con score ajustado 82.57 y confianza high. | 82.4776 | next_3_days |
+| shorts | Evaluar crear contenido rápido sobre esta tendencia. | ¡EXPLOTA PIROTECNIA! Así comenzó el incendio en tianguis de  Tochapan, Quecholac, Puebla | Señal trend_burst activada con score ajustado 79.15 y confianza high. | 80.9985 | next_3_days |
+| videos | Evaluar crear contenido rápido sobre esta tendencia. | 'Then Admit Trump's Corruption' Sydney Kamlager Torches Rubio Over Billion-Dollar Venezuela Oil Deal | Señal trend_burst activada con score ajustado 78.87 y confianza high. | 80.6455 | next_3_days |
+| shorts | Evaluar crear contenido rápido sobre esta tendencia. | Oskar Matute: "¿Qué enemigo tienen ahora PP y Vox sin Pedro Sánchez?" | Señal trend_burst activada con score ajustado 76.83 y confianza high. | 80.6052 | next_3_days |
+| videos | Evaluar crear contenido rápido sobre esta tendencia. | India’s women Gen Z protesters fighting for change | 101 East Documentary | Señal trend_burst activada con score ajustado 78.55 y confianza high. | 80.319 | next_3_days |
+| shorts | Analizar título, formato, duración y enfoque como referencia competitiva. | Islam Most Feminist Religion?! | Señal alpha_breakout activada con score ajustado 79.69 y confianza high. | 80.1745 | this_week |
+| videos | Evaluar crear contenido rápido sobre esta tendencia. | Jesús Ernesto López, hijo de AMLO, fue captado en una boutique de lujo | Señal trend_burst activada con score ajustado 79.37 y confianza high. | 80.0224 | next_3_days |
+| videos | Evaluar crear contenido rápido sobre esta tendencia. | Sen. Bernie Sanders calls for immediate AI regulation in Congress | Señal trend_burst activada con score ajustado 77.43 y confianza high. | 79.6228 | next_3_days |
+| videos | Evaluar crear contenido rápido sobre esta tendencia. | Sacro y Profano - Encuesta Metropolitana sobre la Evolución de las Religiosidades (30/12/2026) | Señal trend_burst activada con score ajustado 77.43 y confianza high. | 79.6082 | next_3_days |
+| shorts | Evaluar crear contenido rápido sobre esta tendencia. | Volcano in Hawaii erupts with fountain of lava | Señal trend_burst activada con score ajustado 78.23 y confianza high. | 79.4027 | next_3_days |
 
 ## Watchlist
 | entity_type | entity_id | title | reason | watch_priority |
 | --- | --- | --- | --- | --- |
 | channel | UC5PwIMtLiIBCBhsu8f_-6UQ | Manifiesto de Mamis y Papis | Señal channel_volatility_warning activada con score ajustado 100.0 y confianza high. | high |
 | channel | UCpEhnqL0y41EpW2TvWAHD7Q | LDR के खौफनाक अंजाम की गुथी कैसे सुलझाएगी Police? | Crime Patrol Satark S2 | Inspector Series | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. | high |
-| channel | UCq-Fj5jknLsUf-MWSy4_brA | Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty | Señal channel_volatility_warning activada con score ajustado 98.53 y confianza high. | high |
-| channel | UCxFACDJ98idvo9Gq9M9AQgg | Especial Fin de Año: ¿Prepárate para un 2027 con Más Salud, Dinero y Vida | Dimes y Billetes #507 | Señal channel_volatility_warning activada con score ajustado 98.03 y confianza high. | high |
-| channel | UCsN32BtMd0IoByjJRNF12cw | Inside BYD: The Chinese EV company making cars you can’t buy in America | 60 Minutes | Señal channel_volatility_warning activada con score ajustado 97.79 y confianza high. | high |
-| channel | UCqaOSuXiGdnuoqXBda-XD2A | A las Seis - Este viernes inicia reducción de semana laboral, de 48 a 46 hrs (30/12/2026) | Señal channel_volatility_warning activada con score ajustado 97.54 y confianza high. | high |
-| channel | UCF0L4jd9LcSIxsj5gKITMqQ | Esto me voló la cabeza #shorts | Señal channel_volatility_warning activada con score ajustado 97.3 y confianza high. | high |
-| channel | UC6ZFN9Tx6xh-skXCuRHCDpQ | Inside the community where adults with autism live independently | Señal channel_volatility_warning activada con score ajustado 96.81 y confianza high. | high |
-| channel | UC5mQQ4Ur6oA8lsGFkvH2lyg | ¡Los chismes más VIRALES del 2026! Parte 1 - #chismes #recap #infidelidad #familiastóxicas | Señal channel_volatility_warning activada con score ajustado 96.31 y confianza high. | high |
-| channel | UCz8QaiQxApLq8sLNcszYyJw | 'Game Over for Boeing, Airbus': Russia's Own Passenger Aircraft to Replace Western Jets | Vantage | Señal channel_volatility_warning activada con score ajustado 95.82 y confianza high. | high |
+| channel | UCq-Fj5jknLsUf-MWSy4_brA | Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty | Señal channel_volatility_warning activada con score ajustado 98.78 y confianza high. | high |
+| channel | UCxFACDJ98idvo9Gq9M9AQgg | Especial Fin de Año: ¿Prepárate para un 2027 con Más Salud, Dinero y Vida | Dimes y Billetes #507 | Señal channel_volatility_warning activada con score ajustado 98.04 y confianza high. | high |
+| channel | UCqaOSuXiGdnuoqXBda-XD2A | Las mañaneras del pueblo - Avances en la estrategia “12 acciones en 120 días” del IMSS (29/12/2026) | Señal channel_volatility_warning activada con score ajustado 97.8 y confianza high. | high |
+| channel | UCsN32BtMd0IoByjJRNF12cw | Inside BYD: The Chinese EV company making cars you can’t buy in America | 60 Minutes | Señal channel_volatility_warning activada con score ajustado 97.56 y confianza high. | high |
+| channel | UCBBWpss2iXVXtTzl7-4eWbg | Cómo EMPEZAR el 2027 con MÁS SENTIDO y CLARIDAD- Más allá del Rosa con Margarita Tarragona. | Señal channel_volatility_warning activada con score ajustado 98.4 y confianza high. | high |
+| channel | UCF0L4jd9LcSIxsj5gKITMqQ | Esto me voló la cabeza #shorts | Señal channel_volatility_warning activada con score ajustado 97.07 y confianza high. | high |
+| channel | UC6ZFN9Tx6xh-skXCuRHCDpQ | WATCH LIVE: Federal planning commission votes on Trump’s embattled DC construction projects | Señal channel_volatility_warning activada con score ajustado 96.82 y confianza high. | high |
+| channel | UC5mQQ4Ur6oA8lsGFkvH2lyg | ¡Los chismes más VIRALES del 2026! Parte 1 - #chismes #recap #infidelidad #familiastóxicas | Señal channel_volatility_warning activada con score ajustado 96.58 y confianza high. | high |
 
 ## Topic Opportunities
 | format | topic | opportunity_type | topic_opportunity_score | recommended_action |
 | --- | --- | --- | --- | --- |
-| shorts | unknown | watch_topic | 82.4201 | Monitorear señales y validar subtemas antes de escalar |
-| videos | unknown | watch_topic | 79.6526 | Monitorear señales y validar subtemas antes de escalar |
-| shorts | ai_tools | watch_topic | 74.4029 | Monitorear señales y validar subtemas antes de escalar |
-| videos | ai_tools | watch_topic | 68.1265 | Monitorear señales y validar subtemas antes de escalar |
-| shorts | tutorial | low_priority | 64.0307 | Mantener en backlog y revisar siguiente ventana |
-| videos | tutorial | low_priority | 62.4486 | Mantener en backlog y revisar siguiente ventana |
-| videos | news_trends | watch_topic | 53.7499 | Monitorear señales y validar subtemas antes de escalar |
-| videos | finance_personal | low_priority | 53.363 | Mantener en backlog y revisar siguiente ventana |
-| unknown | ai_tools | evergreen_angle | 51.237 | Escalar variante evergreen y reciclar mejores títulos |
-| shorts | finance_personal | low_priority | 50.6003 | Mantener en backlog y revisar siguiente ventana |
+| shorts | unknown | watch_topic | 83.6271 | Monitorear señales y validar subtemas antes de escalar |
+| videos | unknown | watch_topic | 79.5119 | Monitorear señales y validar subtemas antes de escalar |
+| shorts | ai_tools | watch_topic | 70.3579 | Monitorear señales y validar subtemas antes de escalar |
+| videos | ai_tools | watch_topic | 70.3245 | Monitorear señales y validar subtemas antes de escalar |
+| videos | tutorial | low_priority | 60.9099 | Mantener en backlog y revisar siguiente ventana |
+| unknown | unknown | evergreen_angle | 58.0854 | Escalar variante evergreen y reciclar mejores títulos |
+| shorts | tutorial | low_priority | 56.0842 | Mantener en backlog y revisar siguiente ventana |
+| unknown | ai_tools | evergreen_angle | 56.063 | Escalar variante evergreen y reciclar mejores títulos |
+| videos | productivity | low_priority | 55.9586 | Mantener en backlog y revisar siguiente ventana |
+| videos | news_trends | low_priority | 53.4913 | Mantener en backlog y revisar siguiente ventana |
 
 ## Title Patterns That Worked
 | title_pattern | video_count | avg_views_delta | avg_engagement_rate | title_pattern_success_score |
 | --- | --- | --- | --- | --- |
-| mistake | 10 | 5336.1 | 0.036644 | 43.0754 |
-| contrarian | 63 | 1788.5556 | 0.029824 | 38.6742 |
-| contrarian | 31 | 1045.3226 | 0.037556 | 37.9718 |
-| promise_save | 18 | 402.8889 | 0.054377 | 36.7578 |
-| warning | 57 | 1293.1053 | 0.030142 | 34.9344 |
-| promise_gain | 26 | 1234.0769 | 0.028021 | 34.5484 |
-| question | 390 | 8449.9 | 0.029048 | 33.6506 |
-| comparison | 51 | 4773.8235 | 0.023901 | 33.0567 |
-| semantic_finance | 35 | 220.1429 | 0.046472 | 33.0533 |
-| semantic_finance | 88 | 1653.75 | 0.025828 | 33.0229 |
+| contrarian | 31 | 1922.3871 | 0.03644 | 48.2413 |
+| mistake | 10 | 3915.5 | 0.036413 | 46.7948 |
+| contrarian | 64 | 1482.5938 | 0.028841 | 40.4252 |
+| promise_save | 21 | 234.0952 | 0.053421 | 39.9749 |
+| tutorial_how_to | 81 | 1085.716 | 0.03364 | 39.5414 |
+| question | 411 | 13310.4866 | 0.028035 | 39.478 |
+| semantic_finance | 38 | 170.0 | 0.046598 | 39.4379 |
+| warning | 58 | 1796.9483 | 0.028348 | 37.7695 |
+| comparison | 56 | 10233.25 | 0.022456 | 36.4511 |
+| promise_save | 46 | 2661.2609 | 0.025533 | 36.3664 |
 
 ## Semantic Clusters to Watch
 | video_id | semantic_cluster_id | semantic_cluster_label | cluster_top_terms |
 | --- | --- | --- | --- |
-| Tc_PEJWuqr0 | 4 | to_for_of | to for of |
-| rAa066frrMg | 4 | to_for_of | to for of |
-| Cpu37OcZkDs | 4 | to_for_of | to for of |
-| 113i_R6bmzM | 4 | to_for_of | to for of |
-| bpFcPxOWBgU | 4 | to_for_of | to for of |
-| EJD51neM5Ko | 4 | to_for_of | to for of |
-| unrCOPsPP7E | 4 | to_for_of | to for of |
-| sRcREvFbFaA | 4 | to_for_of | to for of |
-| EPY99bfHQRI | 4 | to_for_of | to for of |
-| nEXpAlVSHtE | 4 | to_for_of | to for of |
+| 1pfJJ2zwwmg | 1 | the_in_to | the in to |
+| _ZUqEla8nko | 1 | the_in_to | the in to |
+| Tc_PEJWuqr0 | 1 | the_in_to | the in to |
+| Cpu37OcZkDs | 1 | the_in_to | the in to |
+| 113i_R6bmzM | 1 | the_in_to | the in to |
+| O0u7Iia7Qoo | 1 | the_in_to | the in to |
+| _lvztttSpS8 | 1 | the_in_to | the in to |
+| 0J8WzpWNKJM | 1 | the_in_to | the in to |
+| ngLcM2Jh_fM | 1 | the_in_to | the in to |
+| QZqOLX2VQy4 | 1 | the_in_to | the in to |
 
 ## Content Drivers
 ### Variables que maximizan future_log_views_delta_7d
-- [shorts] has_question (random_forest_regressor)
-- [shorts] has_question (random_forest_regressor)
-- [shorts] has_question (random_forest_regressor)
-- [shorts] has_question (linear_regularized_regressor)
-- [shorts] metadata_changed (shallow_tree_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (linear_regularized_regressor)
+- [shorts] topic_secondary__unknown (shallow_tree_regressor)
 
 ### Variables que maximizan engagement
-- [shorts] views_delta (random_forest_regressor)
-- [shorts] views_delta (random_forest_regressor)
-- [shorts] views_delta (random_forest_regressor)
-- [shorts] views_delta (linear_regularized_regressor)
-- [shorts] views_delta (shallow_tree_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (random_forest_regressor)
+- [shorts] topic_secondary__unknown (linear_regularized_regressor)
+- [shorts] topic_secondary__unknown (shallow_tree_regressor)
 
 ### Variables de dirección positiva
-- views_delta (quantile_directional_analysis)
-- views_delta (quantile_directional_analysis)
-- views_delta (quantile_directional_analysis)
-- views_delta (quantile_directional_analysis)
-- views_delta (quantile_directional_analysis)
+- alpha_score (quantile_directional_analysis)
+- opportunity_score (quantile_directional_analysis)
+- channel_relative_success_score (quantile_directional_analysis)
+- opportunity_score (quantile_directional_analysis)
+- alpha_score (quantile_directional_analysis)
 
 ### Variables de dirección negativa
 - channel_momentum_score (coefficient_sign)
+- alpha_score (coefficient_sign)
 - engagement_rate (coefficient_sign)
-- engagement_rate (coefficient_sign)
-- engagement_rate (coefficient_sign)
-- engagement_rate (coefficient_sign)
+- hook_semantic_type__unknown (coefficient_sign)
+- topic_saturation_score (coefficient_sign)
 
 Advertencia: estas importancias son predictivas, no causales.
 
 ## Creative Packages to Execute
 | format | package_type | topic | creative_angle | recommended_format | creative_execution_score | recommended_next_step |
 | --- | --- | --- | --- | --- | --- | --- |
-| shorts | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 79.1813 | iniciar_preproduccion |
-| videos | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 78.395 | iniciar_preproduccion |
-| videos | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 78.3902 | iniciar_preproduccion |
+| shorts | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 78.4782 | iniciar_preproduccion |
+| videos | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 78.3762 | iniciar_preproduccion |
+| shorts | fast_reaction_package | create_fast_reaction | Enfoque fast reaction para create_fast_reaction | video corto | 78.3118 | iniciar_preproduccion |
 
 ## Suggested Titles & Hooks
 ### Suggested Titles
@@ -168,69 +168,69 @@ Advertencia: estas importancias son predictivas, no causales.
 ## Opportunity Matrix
 | action_type | candidates_count | avg_decision_score | recommended_focus |
 | --- | --- | --- | --- |
-| analyze_reference | 19 | 74.8593 | Extraer aprendizajes de formato y ángulo ganador. |
-| create_fast_reaction | 48 | 74.1968 | Priorizar ideas rápidas y publicar en ventana corta. |
-| benchmark_channel | 188 | 71.3955 | Documentar patrones replicables del canal referencia. |
-| monitor_next_run | 688 | 66.9152 | Esperar confirmación de tendencia en próxima corrida. |
-| create_evergreen | 29 | 65.2525 | Planificar piezas con valor sostenido en el tiempo. |
-| repackage_idea | 4296 | 56.235 | Optimizar empaque de temas con potencial latente. |
+| create_fast_reaction | 147 | 74.4083 | Priorizar ideas rápidas y publicar en ventana corta. |
+| analyze_reference | 17 | 73.0103 | Extraer aprendizajes de formato y ángulo ganador. |
+| benchmark_channel | 167 | 72.2039 | Documentar patrones replicables del canal referencia. |
+| create_evergreen | 35 | 67.1295 | Planificar piezas con valor sostenido en el tiempo. |
+| monitor_next_run | 1179 | 64.6213 | Esperar confirmación de tendencia en próxima corrida. |
+| repackage_idea | 4305 | 57.8003 | Optimizar empaque de temas con potencial latente. |
 | wait_for_confidence | 0 | 0.0 | Acumular evidencia antes de una acción fuerte. |
 
 ## Top Videos by Growth
 | format | video_id | title | views_delta |
 | --- | --- | --- | --- |
-| videos | Tc_PEJWuqr0 | Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty | 13771263 |
-| shorts | _ZUqEla8nko | Guess The Flag | 4850640 |
-| shorts | rAa066frrMg | Almost 💔 | 2624484 |
-| shorts | Cpu37OcZkDs | Rock Paper Scissors Trapdoors | 1841582 |
-| videos | AmxXwcLoykM | I Secretly Lived In A Grocery Store | 1608410 |
-| shorts | ubTQ1TSgPDU | In 2026, @Shakira shook the Search bar and became a top trending musician 💃 #YearInSearch | 1516445 |
-| videos | 113i_R6bmzM | KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar | 1469717 |
-| videos | bpFcPxOWBgU | oftheblue(오브더블루) “Don’t Forget Sweet” M/V | 1227869 |
-| videos | EJD51neM5Ko | KING: Tere Bina Piya (Song) | Shah Rukh Khan, Deepika | Sachin-Jigar,Sonu Nigam,Shreya G,Priya S | 1219607 |
-| videos | unrCOPsPP7E | Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar | 1090897 |
+| videos | 1pfJJ2zwwmg | New Year’s countdown 2027: LIVE ball drop and fireworks in New York | 16315987 |
+| shorts | _ZUqEla8nko | Guess The Flag | 6018857 |
+| videos | Tc_PEJWuqr0 | Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty | 3896196 |
+| shorts | Cpu37OcZkDs | Rock Paper Scissors Trapdoors | 3238820 |
+| videos | 113i_R6bmzM | KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar | 2271831 |
+| videos | O0u7Iia7Qoo | Abrí Sobres Dorados Por Primera Vez (30 Aniversario Pokémon) | 2219459 |
+| videos | _lvztttSpS8 | Radon is a bigger problem than we thought | 2212495 |
+| videos | 0J8WzpWNKJM | London fireworks 2027: LIVE New Year countdown in the UK | 2106370 |
+| videos | ngLcM2Jh_fM | Jynxzi Chess Situation is Actually Crazy | 2103497 |
+| videos | QZqOLX2VQy4 | irl stream in Dubai 🇦🇪 New Year's stream | 2086351 |
 
 ## Top Alpha Videos
 | format | video_id | title | alpha_score |
 | --- | --- | --- | --- |
-| videos | NOH5wA6SHuE | La Situación De DaniRep Es Triste | 94.511058 |
-| videos | fDc5UhRJYu0 | 12 days trapped under rubble: Ahmed's story of survival | 93.427732 |
-| videos | 4FNuUnF2yKQ | Debate por CONICET y charla ft. @TipitoEnojado @lhdapodcast @pelavision- | 90.7484 |
-| shorts | 3o_kTPZdTpA | Dinosaurs Weren't The Size You Think | 90.265065 |
-| videos | orTnSq1JWWI | Especial Fin de Año: ¿Prepárate para un 2027 con Más Salud, Dinero y Vida | Dimes y Billetes #507 | 89.716057 |
-| shorts | Ecujvo0DxQQ | Deleting this video in 51 hours... | 89.54809 |
-| videos | A9RcbGe-QqQ | xQc and Summit1g's Wild West Extraction Shooter is coming along nicely | 89.224314 |
-| unknown | rUknNKg8M5M | New Year's Eve Celebrations Around the World 2027 | 88.694234 |
-| videos | cWKI8kox02I | Blind Ranking Numbers (Steven Strogatz) | 88.422676 |
-| videos | dWOqjFftZ-Y | Jugué a CLASH OF CLANS por PRIMERA VEZ y ME HICE PRO! | 87.264005 |
+| videos | h5XFNiw0UhA | ¿El universo es comunista? | 94.955595 |
+| shorts | xwuVBz3BOsg | Islam Most Feminist Religion?! | 92.665893 |
+| shorts | CwhCyL6vccA | A Big Announcement... | 90.675408 |
+| videos | za_LrSixJaI | xQc Goes Into AI psychosis… | 90.147464 |
+| videos | O0u7Iia7Qoo | Abrí Sobres Dorados Por Primera Vez (30 Aniversario Pokémon) | 89.488347 |
+| videos | LD7tweB83XI | i deleted social media for a month | 88.306039 |
+| videos | nTHXhPniOMU | "Every Cuban Will Fight The United States With AKs" | Interview w/ Cuban Journalist Yohan Rodríguez | 87.00335 |
+| shorts | Ecujvo0DxQQ | Deleting this video in 20 hours... | 86.831072 |
+| shorts | 0W3EYTcSkPQ | Trump sends war powers notification on Cuba to Congress | 86.751318 |
+| videos | Lw3knC0xUwM | but what did they steal?? | 86.74763 |
 
 ## Channel Momentum
 | channel_id | channel_name | channel_momentum_score |
 | --- | --- | --- |
-| UCq-Fj5jknLsUf-MWSy4_brA | T-Series | 90.121951 |
-| UCyps-v4WNjWDnYRKmZ4BUGw | Airrack | 90.121951 |
-| UCK8sQmJBp8GCxrOtXWBpyEA | Google | 90.121951 |
-| UCvlE5gTbOvjiolFlEm-c_Ow | Vlad and Niki | 90.121951 |
-| UCWJ2lWNubArHWmf3FIHbfcQ | NBA | 90.121951 |
-| UCJplp5SjeGSdVdwsfb9Q7lQ | Like Nastya | 90.121951 |
-| UCXuqSBlHAE6Xw-yeJA0Tunw | Linus Tech Tips | 90.121951 |
-| UC4NALVCmcmL5ntpV0thoH6w | LooLoo Kids - Nursery Rhymes and Children's Songs | 90.121951 |
-| UC9RM-iSvTu1uPJb8X5yp3EQ | Wendover Productions | 90.121951 |
-| UC16niRr50-MSBwiO3YDb3RA | BBC News | 90.121951 |
+| UCq6VFHwMzcMXbuKyG7SQYIg | penguinz0 | 92.23301 |
+| UCbCmjCuTUZos6Inko4u57UQ | Cocomelon - Nursery Rhymes | 92.23301 |
+| UCsN32BtMd0IoByjJRNF12cw | 60 Minutes | 92.23301 |
+| UCoMdktPbSTixAyNGwb-UYkQ | Sky News | 92.23301 |
+| UCJplp5SjeGSdVdwsfb9Q7lQ | Like Nastya | 92.23301 |
+| UCu59yAFE8fM0sVNTipR4edw | Masha and The Bear | 92.23301 |
+| UCTv-XvfzLX3i4IGWAm4sbmA | LALIGA EA SPORTS | 92.23301 |
+| UCiWLfSweyRNmLpgEHekhoAg | ESPN | 92.23301 |
+| UC-cnbLlplnXA4oc7rR21qzg | Lyna | 92.23301 |
+| UCNYW2vfGrUE6R5mIJYzkRyQ | DrossRotzank | 92.23301 |
 
 ## Alerts to Watch
 | severity | signal_type | entity_id | adjusted_signal_score |
 | --- | --- | --- | --- |
+| critical | channel_high_growth | UC52X5wxOL_s5yw0dQk7NtgA | 100.0 |
 | critical | channel_volatility_warning | UC5PwIMtLiIBCBhsu8f_-6UQ | 100.0 |
-| critical | channel_high_growth | UCq-Fj5jknLsUf-MWSy4_brA | 100.0 |
-| critical | channel_high_growth | UCQHX6ViZmPsWiYSFAyS0a3Q | 99.7567 |
-| critical | channel_high_growth | UCJ5v_MCY6GNUBTO8-D3XoAg | 99.2701 |
-| critical | channel_high_growth | UCWJ2lWNubArHWmf3FIHbfcQ | 99.0268 |
-| critical | channel_volatility_warning | UCpEhnqL0y41EpW2TvWAHD7Q | 99.0172 |
-| critical | channel_high_growth | UCupvZG-5ko_eiXAupbDfxWw | 98.7835 |
-| critical | channel_high_growth | UCUP6qv-_EIL0hwTsJaKYnvw | 98.5401 |
-| critical | channel_volatility_warning | UCq-Fj5jknLsUf-MWSy4_brA | 98.5258 |
-| critical | channel_high_growth | UCz8QaiQxApLq8sLNcszYyJw | 98.0535 |
+| critical | channel_high_growth | UCq-Fj5jknLsUf-MWSy4_brA | 99.7579 |
+| critical | channel_high_growth | UCQHX6ViZmPsWiYSFAyS0a3Q | 99.2736 |
+| critical | channel_high_growth | UCJ5v_MCY6GNUBTO8-D3XoAg | 99.0315 |
+| critical | channel_volatility_warning | UCpEhnqL0y41EpW2TvWAHD7Q | 99.022 |
+| critical | channel_high_growth | UCWJ2lWNubArHWmf3FIHbfcQ | 98.7893 |
+| critical | channel_volatility_warning | UCq-Fj5jknLsUf-MWSy4_brA | 98.7775 |
+| critical | channel_volatility_warning | UCBBWpss2iXVXtTzl7-4eWbg | 98.3979 |
+| critical | channel_high_growth | UCq6VFHwMzcMXbuKyG7SQYIg | 98.3051 |
 
 ## Title Pattern Snapshot
 - has_number: sample_size=, avg_views_delta=

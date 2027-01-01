@@ -4,88 +4,88 @@
 - Cliente/perfil: Pilot Agency Prospect
 - Categoria: Negocios, finanzas e IA en espanol
 - Oferta: Pilot Radar - USD 750/mes - hasta 50 canales
-- Generado: 2026-12-31T17:27:23.235460+00:00
+- Generado: 2027-01-01T17:41:13.194679+00:00
 - Vender como Weekly YouTube Opportunity Radar para Negocios, finanzas e IA en espanol, no como dashboard generico.
 - Oferta recomendada: Pilot Radar desde USD 750/mes para hasta 50 canales.
-- Esta corrida resume 9032 videos y 291 canales en el alcance comercial configurado.
+- Esta corrida resume 9630 videos y 296 canales en el alcance comercial configurado.
 - El entregable muestra senales y oportunidades, no promesas de views ni causalidad.
 - El dashboard queda como anexo de evidencia; la venta principal es claridad editorial semanal.
 
 ## 2. Que hacer esta semana
 | Tipo | Prioridad | Recomendacion | Score | Evidencia |
 | --- | --- | --- | --- | --- |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 88.00 | Señal channel_volatility_warning activada con score ajustado 100.0 y confianza high. |
 | benchmark_channel | high | Revisar canal dominante por crecimiento. | 88.00 | Señal channel_high_growth activada con score ajustado 100.0 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.86 | Señal channel_high_growth activada con score ajustado 99.76 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.59 | Señal channel_high_growth activada con score ajustado 99.27 y confianza high. |
+| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 88.00 | Señal channel_volatility_warning activada con score ajustado 100.0 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.87 | Señal channel_high_growth activada con score ajustado 99.76 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.60 | Señal channel_high_growth activada con score ajustado 99.27 y confianza high. |
 | benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.46 | Señal channel_high_growth activada con score ajustado 99.03 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.45 | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.32 | Señal channel_high_growth activada con score ajustado 98.78 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.19 | Señal channel_high_growth activada con score ajustado 98.54 y confianza high. |
-| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.18 | Señal channel_volatility_warning activada con score ajustado 98.53 y confianza high. |
-| benchmark_channel | high | Revisar canal dominante por crecimiento. | 86.92 | Señal channel_high_growth activada con score ajustado 98.05 y confianza high. |
+| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.46 | Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.33 | Señal channel_high_growth activada con score ajustado 98.79 y confianza high. |
+| monitor_next_run | high | Interpretar señales con cautela por volatilidad. | 87.32 | Señal channel_volatility_warning activada con score ajustado 98.78 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 87.06 | Señal channel_high_growth activada con score ajustado 98.31 y confianza high. |
+| benchmark_channel | high | Revisar canal dominante por crecimiento. | 86.92 | Señal channel_high_growth activada con score ajustado 98.06 y confianza high. |
 
 ## 3. Videos acelerando
 | Video | Canal | Views delta | Lectura |
 | --- | --- | --- | --- |
-| I Secretly Lived In A Grocery Store | Airrack | 1608410 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| In 2026, @Shakira shook the Search bar and became a top trending mu... | Google | 1516445 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| oftheblue(오브더블루) "Don't Forget Sweet" M/V | JYP Entertainment | 1227869 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| I BEAT A WORLD RECORD IN MALAYSIA 🇲🇾 | IShowSpeed | 954484 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| ÚLTIMA HORA \| Corea del Norte estalla contra EEUU por Cuba y manda... | Negocios TV | 560404 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| "Surviving a Scandal" \| Series Premiere Jan. 5th on ABC \| Official... | ABC News | 517987 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| How did this AI NAS Raise $1,340,000 on Kickstarter? | Linus Tech Tips | 507138 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
-| VENDER CARIÑO DESPUÉS DE LOS 50 - Ruido Social | Eva Maria Beristain | 498147 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| New Year's countdown 2027: LIVE ball drop and fireworks in New York | Associated Press | 16315987 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| Abrí Sobres Dorados Por Primera Vez (30 Aniversario Pokémon) | Rubius Z | 2219459 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| London fireworks 2027: LIVE New Year countdown in the UK | Associated Press | 2106370 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| irl stream in Dubai 🇦🇪 New Year's stream | IShowSpeed | 2086351 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| Japan New Year 2027: LIVE celebrations in Kyoto | Associated Press | 1706618 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| Dubai fireworks 2027: LIVE New Year countdown in the UAE | Associated Press | 1687835 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| I Secretly Lived In A Grocery Store | Airrack | 1612565 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
+| The SHOCKING Truth About The Pyramids No One Tells You \| Graham Han... | The Diary Of A CEO | 1551135 | Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing. |
 
 ## 4. Canales a observar
 | Canal | Momentum | Views delta | Que mirar |
 | --- | --- | --- | --- |
-| Airrack | 90.12 | 1864336 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| Google | 90.12 | 2888835 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| Linus Tech Tips | 90.12 | 780058 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| LooLoo Kids - Nursery Rhymes and Children's Songs | 90.12 | 631975 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| Firstpost | 90.12 | 2937873 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
-| Reuters | 90.12 | 576988 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Masha and The Bear | 92.23 | 1718293 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| ESPN | 92.23 | 3089066 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Lyna | 92.23 | 1333465 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Kai Cenat Live | 92.23 | 587524 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| CBC News | 92.23 | 449881 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
+| Linus Tech Tips | 92.23 | 297675 | Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes. |
 
 ## 5. Temas y patrones de titulo
 Temas:
 | Tema | Tipo | Score | Accion |
 | --- | --- | --- | --- |
-| ai_tools | watch_topic | 74.40 | Monitorear señales y validar subtemas antes de escalar |
-| ai_tools | watch_topic | 68.13 | Monitorear señales y validar subtemas antes de escalar |
-| tutorial | low_priority | 64.03 | Mantener en backlog y revisar siguiente ventana |
-| tutorial | low_priority | 62.45 | Mantener en backlog y revisar siguiente ventana |
-| ai_tools | evergreen_angle | 51.24 | Escalar variante evergreen y reciclar mejores títulos |
+| ai_tools | watch_topic | 70.36 | Monitorear señales y validar subtemas antes de escalar |
+| ai_tools | watch_topic | 70.32 | Monitorear señales y validar subtemas antes de escalar |
+| tutorial | low_priority | 60.91 | Mantener en backlog y revisar siguiente ventana |
+| unknown | evergreen_angle | 58.09 | Escalar variante evergreen y reciclar mejores títulos |
+| tutorial | low_priority | 56.08 | Mantener en backlog y revisar siguiente ventana |
 
 Patrones:
 | Patron | Score | Views delta prom. | Ejemplos |
 | --- | --- | --- | --- |
-| mistake | 43.08 | 5336.10 | Cantante de Tony y su Acapulquito le dedica "El Mono de Alambre" al sacerdote por error \| El ERROR que más veía al INVERTIR en bolsa \| The terror I had was that I would win. |
-| contrarian | 38.67 | 1788.56 | NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER \| #ANTESQUENADIE \| EL PASTELERA GATE: ¿QUIÉN ROBO LA RECETA DE LA TORTA? \| #EnVivo ¬ #LosPeriodistas ¬ El m... |
-| contrarian | 37.97 | 1045.32 | Trump dice que nadie ha intentado devolverle la libertad a Cuba excepto Kennedy y él: "Lo haré" \| La comunidad nos hizo jijear #antesquenadie #luzutv \| Yo en la mesa familiar #N... |
-| promise_save | 36.76 | 402.89 | Pescadores en México pagan el costo de los cohetes de SpaceX \| Hacer CRECER tu dinero: ¿Qué haces el día que te pagan? \| ¿Pierdes DINERO aunque no lo gastes? Haz esta cuenta |
-| warning | 34.93 | 1293.11 | Cantante de Tony y su Acapulquito le dedica "El Mono de Alambre" al sacerdote por error \| Conductor Huye de una Gasolinera en Huehuetoca para Evitar Pagar el Combustible \| ¿Qué... |
+| contrarian | 48.24 | 1922.39 | Nadie puede detener a Lamine Yamal ☠️ ni en los entrenamientos.😮‍💨⚽️(Vía fcbarcelona)#shorts \| ¡Nadie le avisó! Tío sufre aparatosa caída desde una barda al sostener piñata para... |
+| mistake | 46.79 | 3915.50 | Cantante de Tony y su Acapulquito le dedica "El Mono de Alambre" al sacerdote por error \| El ERROR que más veía al INVERTIR en bolsa \| ¡TERROR EN NAVIDAD! Krampus, el demonio qu... |
+| contrarian | 40.43 | 1482.59 | NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER \| ¡NADIE SE PONE DE ACUERDO! España 2010 vs España 2026: ¿Cuál fue la VERDADERA aplanadora? \| Equipo F \| MO... |
+| promise_save | 39.97 | 234.10 | Pescadores en México pagan el costo de los cohetes de SpaceX \| Hacer CRECER tu dinero: ¿Qué haces el día que te pagan? \| ¿Pierdes DINERO aunque no lo gastes? Haz esta cuenta |
+| tutorial_how_to | 39.54 | 1085.72 | ¡Llegó el Año Nuevo! Países como Nueva Zelanda ya celebran el entrante 2027 con luces \| ¡Así como Punch! Serengueti, la leona que no fue cuidada por su madre y ahora busca vivir... |
 
 ## 6. Paquetes creativos accionables
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 79.18 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.39 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.39 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.10 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
-- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 77.58 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.48 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.38 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.31 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 78.23 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
+- **Enfoque fast reaction para create_fast_reaction** | formato: video corto | score: 77.72 | titulo: Lo que significa create_fast_reaction esta semana | hook: ¿Qué cambia realmente con create_fast_reaction?
 
 ## 7. Alertas y riesgos
+- **channel_high_growth** (critical): Associated Press -> Canal dominante en crecimiento; revisar estrategia.
 - **channel_volatility_warning** (critical): Santiago Bilinkis -> Interpretar señales del canal con cautela por alta volatilidad.
 - **channel_high_growth** (critical): T-Series -> Canal dominante en crecimiento; revisar estrategia.
 - **channel_high_growth** (critical): GothamChess -> Canal dominante en crecimiento; revisar estrategia.
 - **channel_high_growth** (critical): WWE -> Canal dominante en crecimiento; revisar estrategia.
-- **channel_high_growth** (critical): NBA -> Canal dominante en crecimiento; revisar estrategia.
 
 ## 8. Cuota y margen operativo
 - Estado: ok
 - Metodo: Proxy based on the latest run quota report and scoped channel share; not a billing meter.
-- Canales en alcance: 291 de base 693
-- Cuota estimada proxy: 1452.06 unidades
-- Cuota observada proxy: 610.13 unidades
+- Canales en alcance: 296 de base 693
+- Cuota estimada proxy: 1486.83 unidades
+- Cuota observada proxy: 629.59 unidades
 
 ## 9. Politica comercial y metodologia
 - El radar vende insights derivados; no redistribuye un feed crudo de datos de YouTube.

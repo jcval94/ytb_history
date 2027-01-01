@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T17:27:15.845832+00:00",
-  "total_videos": 16715,
-  "topics": 16,
-  "title_patterns": 38,
+  "generated_at": "2027-01-01T17:41:07.959930+00:00",
+  "total_videos": 17880,
+  "topics": 15,
+  "title_patterns": 36,
   "keywords": 120,
-  "opportunities": 16,
+  "opportunities": 15,
   "warnings": [],
   "mode": "topic_title_intelligence_v1",
   "status": "success"
