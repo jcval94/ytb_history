@@ -1,7 +1,7 @@
 {
   "status": "success",
   "schema_version": "heatmap_run_report_v1",
-  "generated_at": "2027-01-01T18:35:48.796791+00:00",
+  "generated_at": "2027-01-02T17:10:06.003579+00:00",
   "mode": "extract",
   "data_dir": "data",
   "bucket": "all",
@@ -12,7 +12,7 @@
   "status_counts": {},
   "selection_counters": {
     "transcribed_videos": 546,
-    "skipped_not_transcribed": 41733,
+    "skipped_not_transcribed": 42744,
     "skipped_missing_metadata": 0,
     "skipped_missing_upload_date": 0,
     "skipped_too_young": 0,
@@ -21,7 +21,7 @@
     "skipped_waiting_next_bucket": 545,
     "skipped_exhausted_after_8w": 0
   },
-  "run_dir": "data/heatmaps/runs/dt=2027-01-01/run=183548Z",
+  "run_dir": "data/heatmaps/runs/dt=2027-01-02/run=171006Z",
   "registry_path": "data/heatmaps/heatmap_registry.jsonl",
   "warnings": [],
   "errors": []
