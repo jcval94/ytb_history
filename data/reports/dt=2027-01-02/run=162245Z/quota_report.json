@@ -1,0 +1,20 @@
+{
+  "execution_date": "2027-01-02T16:22:45.563839+00:00",
+  "estimated_units": {
+    "channels.list": 86,
+    "playlistItems.list": 3035,
+    "videos.list": 380
+  },
+  "total_estimated_units": 3501,
+  "operational_limit": 7000,
+  "warning_limit": 5000,
+  "soft_warning_limit": 1000,
+  "limit_status": "soft_warning",
+  "observed_units": {
+    "channels.list": 84,
+    "playlistItems.list": 1035,
+    "videos.list": 380
+  },
+  "total_observed_units": 1499,
+  "should_abort": false
+}

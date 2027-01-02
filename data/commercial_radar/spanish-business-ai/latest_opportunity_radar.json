@@ -1,6 +1,6 @@
 {
   "schema_version": "commercial_opportunity_radar_v1",
-  "generated_at": "2027-01-01T17:41:13.194679+00:00",
+  "generated_at": "2027-01-02T16:32:53.693681+00:00",
   "status": "success",
   "profile": {
     "profile_name": "spanish_business_ai",
@@ -29,8 +29,8 @@
     "weekly_brief": "briefs/latest_weekly_brief.json"
   },
   "key_metrics": {
-    "videos_considered": 9630,
-    "channels_in_scope": 296,
+    "videos_considered": 10164,
+    "channels_in_scope": 298,
     "priority_opportunities": 10,
     "creative_packages": 5,
     "alerts_considered": 5,
@@ -40,22 +40,11 @@
   "executive_summary": [
     "Vender como Weekly YouTube Opportunity Radar para Negocios, finanzas e IA en espanol, no como dashboard generico.",
     "Oferta recomendada: Pilot Radar desde USD 750/mes para hasta 50 canales.",
-    "Esta corrida resume 9630 videos y 296 canales en el alcance comercial configurado.",
+    "Esta corrida resume 10164 videos y 298 canales en el alcance comercial configurado.",
     "El entregable muestra senales y oportunidades, no promesas de views ni causalidad.",
     "El dashboard queda como anexo de evidencia; la venta principal es claridad editorial semanal."
   ],
   "priority_opportunities": [
-    {
-      "source": "decision/latest_action_candidates.csv",
-      "opportunity_type": "benchmark_channel",
-      "priority": "high",
-      "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 100.0 y confianza high.",
-      "score": 88.0,
-      "confidence": "high",
-      "timeframe": "this_week",
-      "dashboard_tab": "channel_benchmark"
-    },
     {
       "source": "decision/latest_action_candidates.csv",
       "opportunity_type": "monitor_next_run",
@@ -72,8 +61,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.76 y confianza high.",
-      "score": 87.8655,
+      "evidence": "Señal channel_high_growth activada con score ajustado 100.0 y confianza high.",
+      "score": 88.0,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -83,8 +72,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.27 y confianza high.",
-      "score": 87.5965,
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.52 y confianza high.",
+      "score": 87.7329,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -94,8 +83,30 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 99.03 y confianza high.",
-      "score": 87.4621,
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.28 y confianza high.",
+      "score": 87.5994,
+      "confidence": "high",
+      "timeframe": "this_week",
+      "dashboard_tab": "channel_benchmark"
+    },
+    {
+      "source": "decision/latest_action_candidates.csv",
+      "opportunity_type": "benchmark_channel",
+      "priority": "high",
+      "recommendation": "Revisar canal dominante por crecimiento.",
+      "evidence": "Señal channel_high_growth activada con score ajustado 99.04 y confianza high.",
+      "score": 87.4659,
+      "confidence": "high",
+      "timeframe": "this_week",
+      "dashboard_tab": "channel_benchmark"
+    },
+    {
+      "source": "decision/latest_action_candidates.csv",
+      "opportunity_type": "benchmark_channel",
+      "priority": "high",
+      "recommendation": "Revisar canal dominante por crecimiento.",
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.8 y confianza high.",
+      "score": 87.3324,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -105,31 +116,9 @@
       "opportunity_type": "monitor_next_run",
       "priority": "high",
       "recommendation": "Interpretar señales con cautela por volatilidad.",
-      "evidence": "Señal channel_volatility_warning activada con score ajustado 99.02 y confianza high.",
-      "score": 87.4568,
-      "confidence": "high",
-      "timeframe": "next_run",
-      "dashboard_tab": "watchlist"
-    },
-    {
-      "source": "decision/latest_action_candidates.csv",
-      "opportunity_type": "benchmark_channel",
-      "priority": "high",
-      "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.79 y confianza high.",
+      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.79 y confianza high.",
       "score": 87.3275,
       "confidence": "high",
-      "timeframe": "this_week",
-      "dashboard_tab": "channel_benchmark"
-    },
-    {
-      "source": "decision/latest_action_candidates.csv",
-      "opportunity_type": "monitor_next_run",
-      "priority": "high",
-      "recommendation": "Interpretar señales con cautela por volatilidad.",
-      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.78 y confianza high.",
-      "score": 87.3209,
-      "confidence": "high",
       "timeframe": "next_run",
       "dashboard_tab": "watchlist"
     },
@@ -138,8 +127,8 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.31 y confianza high.",
-      "score": 87.0585,
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.56 y confianza high.",
+      "score": 87.1989,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
@@ -149,150 +138,161 @@
       "opportunity_type": "benchmark_channel",
       "priority": "high",
       "recommendation": "Revisar canal dominante por crecimiento.",
-      "evidence": "Señal channel_high_growth activada con score ajustado 98.06 y confianza high.",
-      "score": 86.9241,
+      "evidence": "Señal channel_high_growth activada con score ajustado 98.32 y confianza high.",
+      "score": 87.0654,
       "confidence": "high",
       "timeframe": "this_week",
       "dashboard_tab": "channel_benchmark"
+    },
+    {
+      "source": "decision/latest_action_candidates.csv",
+      "opportunity_type": "monitor_next_run",
+      "priority": "high",
+      "recommendation": "Interpretar señales con cautela por volatilidad.",
+      "evidence": "Señal channel_volatility_warning activada con score ajustado 98.31 y confianza high.",
+      "score": 87.0585,
+      "confidence": "high",
+      "timeframe": "next_run",
+      "dashboard_tab": "watchlist"
     }
   ],
   "accelerating_videos": [
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "New Year's countdown 2027: LIVE ball drop and fireworks in New York",
-      "channel_name": "Associated Press",
-      "views_delta": 16315987,
-      "engagement_rate": 0.003037,
+      "title": "Releasing My AI Model",
+      "channel_name": "PewDiePie",
+      "views_delta": 2063566,
+      "engagement_rate": 0.026056,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "Abrí Sobres Dorados Por Primera Vez (30 Aniversario Pokémon)",
       "channel_name": "Rubius Z",
-      "views_delta": 2219459,
-      "engagement_rate": 0.030566,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "London fireworks 2027: LIVE New Year countdown in the UK",
-      "channel_name": "Associated Press",
-      "views_delta": 2106370,
-      "engagement_rate": 0.003809,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "irl stream in Dubai 🇦🇪 New Year's stream",
-      "channel_name": "IShowSpeed",
-      "views_delta": 2086351,
-      "engagement_rate": 0.027948,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "Japan New Year 2027: LIVE celebrations in Kyoto",
-      "channel_name": "Associated Press",
-      "views_delta": 1706618,
-      "engagement_rate": 0.005069,
-      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
-    },
-    {
-      "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "Dubai fireworks 2027: LIVE New Year countdown in the UAE",
-      "channel_name": "Associated Press",
-      "views_delta": 1687835,
-      "engagement_rate": 0.003624,
+      "views_delta": 1386279,
+      "engagement_rate": 0.026232,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "I Secretly Lived In A Grocery Store",
       "channel_name": "Airrack",
-      "views_delta": 1612565,
-      "engagement_rate": 0.014726,
+      "views_delta": 1326376,
+      "engagement_rate": 0.013968,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "Overnight In Abandoned Theme Parks",
+      "channel_name": "Airrack",
+      "views_delta": 1307952,
+      "engagement_rate": 0.009008,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
       "title": "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More",
       "channel_name": "The Diary Of A CEO",
-      "views_delta": 1551135,
-      "engagement_rate": 0.010174,
+      "views_delta": 835052,
+      "engagement_rate": 0.009612,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "EN VIVO: Evento de Año Nuevo 2027 en el Ángel de la Independencia en CDMX",
-      "channel_name": "NMás",
-      "views_delta": 1416521,
-      "engagement_rate": 0.002124,
+      "title": "Notable works that entered the public domain in 2027",
+      "channel_name": "CBS News",
+      "views_delta": 755484,
+      "engagement_rate": 0.010327,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     },
     {
       "source": "analytics/latest/latest_video_metrics.csv",
-      "title": "In 2026, @Shakira shook the Search bar and became a top trending musician 💃 #YearInSearch",
-      "channel_name": "Google",
-      "views_delta": 1226051,
-      "engagement_rate": 0.002915,
+      "title": "Jynxzi Thought He Had 2 Brilliants 🫩🥀",
+      "channel_name": "Jynxzi",
+      "views_delta": 745185,
+      "engagement_rate": 0.040418,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "\"Surviving a Scandal\" | Series Premiere Jan. 5th on ABC | Official Trailer",
+      "channel_name": "ABC News",
+      "views_delta": 742422,
+      "engagement_rate": 1e-05,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "Peppa Pig Tales 2026 🤫 Peppa's SECRET Sleepover at the Science Museum! 🌌 BRAND NEW Tales Minisodes",
+      "channel_name": "Peppa Pig - Official Channel",
+      "views_delta": 678643,
+      "engagement_rate": 0.002099,
+      "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
+    },
+    {
+      "source": "analytics/latest/latest_video_metrics.csv",
+      "title": "How Russians really feel about the war as we enter 2027 | BBC News",
+      "channel_name": "BBC News",
+      "views_delta": 621378,
+      "engagement_rate": 0.012114,
       "evidence": "Crecimiento observado contra la ventana historica local; revisar angulo, empaque y timing."
     }
   ],
   "channels_to_watch": [
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Masha and The Bear",
-      "momentum_score": 92.23301,
-      "views_delta": 1718293,
+      "channel_name": "PewDiePie",
+      "momentum_score": 96.506024,
+      "views_delta": 2063566,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "ESPN",
-      "momentum_score": 92.23301,
-      "views_delta": 3089066,
+      "channel_name": "Ariana Grande",
+      "momentum_score": 96.506024,
+      "views_delta": 44781,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Lyna",
-      "momentum_score": 92.23301,
-      "views_delta": 1333465,
+      "channel_name": "shakiraVEVO",
+      "momentum_score": 96.506024,
+      "views_delta": 22732,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Kai Cenat Live",
-      "momentum_score": 92.23301,
-      "views_delta": 587524,
+      "channel_name": "CinemaStix",
+      "momentum_score": 96.506024,
+      "views_delta": 2352,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "CBC News",
-      "momentum_score": 92.23301,
-      "views_delta": 449881,
+      "channel_name": "Irene Albacete",
+      "momentum_score": 96.506024,
+      "views_delta": 2150,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Linus Tech Tips",
-      "momentum_score": 92.23301,
-      "views_delta": 297675,
+      "channel_name": "Andrés Semo",
+      "momentum_score": 96.506024,
+      "views_delta": 314,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "Andrew Huberman",
-      "momentum_score": 92.23301,
-      "views_delta": 166267,
+      "channel_name": "Pao Almontes",
+      "momentum_score": 96.506024,
+      "views_delta": 228,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     },
     {
       "source": "analytics/latest/latest_channel_advanced_metrics.csv",
-      "channel_name": "SinEmbargo Al Aire",
-      "momentum_score": 92.23301,
-      "views_delta": 857962,
+      "channel_name": "Éxito Financiero — Finanzas Personales Y Educación",
+      "momentum_score": 96.506024,
+      "views_delta": 110,
       "recommended_watch": "Auditar frecuencia, formato, promesa editorial y cambios de metadata antes de copiar aprendizajes."
     }
   ],
@@ -301,42 +301,35 @@
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "watch_topic",
-      "score": 70.3579,
+      "score": 68.6732,
       "recommended_action": "Monitorear señales y validar subtemas antes de escalar"
+    },
+    {
+      "source": "topic_intelligence/latest_topic_opportunities.csv",
+      "topic": "tutorial",
+      "opportunity_type": "low_priority",
+      "score": 68.0695,
+      "recommended_action": "Mantener en backlog y revisar siguiente ventana"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "watch_topic",
-      "score": 70.3245,
+      "score": 67.5634,
       "recommended_action": "Monitorear señales y validar subtemas antes de escalar"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "tutorial",
       "opportunity_type": "low_priority",
-      "score": 60.9099,
-      "recommended_action": "Mantener en backlog y revisar siguiente ventana"
-    },
-    {
-      "source": "topic_intelligence/latest_topic_opportunities.csv",
-      "topic": "unknown",
-      "opportunity_type": "evergreen_angle",
-      "score": 58.0854,
-      "recommended_action": "Escalar variante evergreen y reciclar mejores títulos"
-    },
-    {
-      "source": "topic_intelligence/latest_topic_opportunities.csv",
-      "topic": "tutorial",
-      "opportunity_type": "low_priority",
-      "score": 56.0842,
+      "score": 66.8179,
       "recommended_action": "Mantener en backlog y revisar siguiente ventana"
     },
     {
       "source": "topic_intelligence/latest_topic_opportunities.csv",
       "topic": "ai_tools",
       "opportunity_type": "evergreen_angle",
-      "score": 56.063,
+      "score": 46.7531,
       "recommended_action": "Escalar variante evergreen y reciclar mejores títulos"
     }
   ],
@@ -344,58 +337,58 @@
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "contrarian",
-      "success_score": 48.2413,
-      "avg_views_delta": 1922.3871,
+      "success_score": 48.1758,
+      "avg_views_delta": 1027.8065,
       "examples": "Nadie puede detener a Lamine Yamal ☠️ ni en los entrenamientos.😮‍💨⚽️(Vía fcbarcelona)#shorts | ¡Nadie le avisó! Tío sufre aparatosa caída desde una barda al sostener piñata para..."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "mistake",
-      "success_score": 46.7948,
-      "avg_views_delta": 3915.5,
-      "examples": "Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote por error | El ERROR que más veía al INVERTIR en bolsa | ¡TERROR EN NAVIDAD! Krampus, el demonio qu..."
-    },
-    {
-      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "contrarian",
-      "success_score": 40.4252,
-      "avg_views_delta": 1482.5938,
-      "examples": "NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER | ¡NADIE SE PONE DE ACUERDO! España 2010 vs España 2026: ¿Cuál fue la VERDADERA aplanadora? | Equipo F | MO..."
+      "success_score": 47.555,
+      "avg_views_delta": 4283.75,
+      "examples": "Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote por error | El ERROR que más veía al INVERTIR en bolsa | The terror I had was that I would win."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "promise_save",
-      "success_score": 39.9749,
-      "avg_views_delta": 234.0952,
-      "examples": "Pescadores en México pagan el costo de los cohetes de SpaceX | Hacer CRECER tu dinero: ¿Qué haces el día que te pagan? | ¿Pierdes DINERO aunque no lo gastes? Haz esta cuenta"
+      "success_score": 39.911,
+      "avg_views_delta": 293.7143,
+      "examples": "Pescadores en México pagan el costo de los cohetes de SpaceX | ¿Cuánto dinero PIERDES pagando solo el MÍNIMO? | Así funciona el dinero #shorts"
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "tutorial_how_to",
-      "success_score": 39.5414,
-      "avg_views_delta": 1085.716,
-      "examples": "¡Llegó el Año Nuevo! Países como Nueva Zelanda ya celebran el entrante 2027 con luces | ¡Así como Punch! Serengueti, la leona que no fue cuidada por su madre y ahora busca vivir..."
-    },
-    {
-      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "question",
-      "success_score": 39.478,
-      "avg_views_delta": 13310.4866,
-      "examples": "Bro what is prolapse? 🥀🫩 | Would You Eat These Inside-Out Foods? | How Much Damage Before You Replace It?"
+      "pattern": "promise_save",
+      "success_score": 39.8871,
+      "avg_views_delta": 2543.375,
+      "examples": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027) | ¿El costo de apoyar a Díaz-Canel en Cuba? Ricardo Pascoe advierte riesgos con Trump | Epidemia en dos ruedas..."
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
       "pattern": "semantic_finance",
-      "success_score": 39.4379,
-      "avg_views_delta": 170.0,
-      "examples": "🚨SPOILER🚨 Escena PostCréditos de AVENGERS DOOMSDAY 🟢 @prontopinarellostream | Antes caen los BANCOS que Bitcoin | Hacer CRECER tu dinero: ¿Qué haces el día que te pagan?"
+      "success_score": 39.4793,
+      "avg_views_delta": 229.9737,
+      "examples": "Antes caen los BANCOS que Bitcoin | 🚨SPOILER🚨 Escena PostCréditos de AVENGERS DOOMSDAY 🟢 @prontopinarellostream | ¿Cuánto dinero PIERDES pagando solo el MÍNIMO?"
     },
     {
       "source": "topic_intelligence/latest_title_pattern_metrics.csv",
-      "pattern": "warning",
-      "success_score": 37.7695,
-      "avg_views_delta": 1796.9483,
-      "examples": "ÚLTIMA HORA | Netanyahu estalla contra la retirada de tropas en Siria: alerta de un peligro grave | Cantante de Tony y su Acapulquito le dedica \"El Mono de Alambre\" al sacerdote..."
+      "pattern": "tutorial_how_to",
+      "success_score": 39.0795,
+      "avg_views_delta": 1650.9419,
+      "examples": "🐘💤 ¿CÓMO SE HACE PARA DORMIR A UN ELEFANTE? ¡SHHH, QUE YA SE DUERME! ✨🌙 #PlimPlim #Shorts | ¿Cómo funciona el NO SOY UN ROBOT? | ¿Podría la tierra ser plana, como tu encefalograma?"
+    },
+    {
+      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
+      "pattern": "comparison",
+      "success_score": 38.3798,
+      "avg_views_delta": 46316.2881,
+      "examples": "Schröder really wanted to win this jump ball vs Wemby 😂 | Anthony Edwards vs Victor Wembanyama at 2026 NBA All-Star | GATOS VS PERROS #roblox"
+    },
+    {
+      "source": "topic_intelligence/latest_title_pattern_metrics.csv",
+      "pattern": "contrarian",
+      "success_score": 38.1078,
+      "avg_views_delta": 2679.6377,
+      "examples": "¿Quitar el ISR a salarios y aguinaldos? Lo que nadie te cuenta | #AnalízameEsta | NADIE en Hollywood quiere recordar lo que pasó detrás de HARRY POTTER | La fiebre de los diaman..."
     }
   ],
   "creative_packages": [
@@ -404,7 +397,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.4782,
+      "score": 78.662,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -414,7 +407,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.3762,
+      "score": 78.4451,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -424,7 +417,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.3118,
+      "score": 78.197,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -434,7 +427,7 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 78.2333,
+      "score": 78.1763,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
@@ -444,21 +437,13 @@
       "package_type": "fast_reaction_package",
       "angle": "Enfoque fast reaction para create_fast_reaction",
       "format": "video corto",
-      "score": 77.7171,
+      "score": 78.0217,
       "next_step": "iniciar_preproduccion",
       "title_candidate": "Lo que significa create_fast_reaction esta semana",
       "hook": "¿Qué cambia realmente con create_fast_reaction?"
     }
   ],
   "alerts_to_watch": [
-    {
-      "source": "alerts/latest_alerts.json",
-      "signal_type": "channel_high_growth",
-      "severity": "critical",
-      "entity": "Associated Press",
-      "score": 100.0,
-      "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
-    },
     {
       "source": "alerts/latest_alerts.json",
       "signal_type": "channel_volatility_warning",
@@ -472,7 +457,15 @@
       "signal_type": "channel_high_growth",
       "severity": "critical",
       "entity": "T-Series",
-      "score": 99.7579,
+      "score": 100.0,
+      "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
+    },
+    {
+      "source": "alerts/latest_alerts.json",
+      "signal_type": "channel_high_growth",
+      "severity": "critical",
+      "entity": "NBA",
+      "score": 99.5192,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     },
     {
@@ -480,37 +473,37 @@
       "signal_type": "channel_high_growth",
       "severity": "critical",
       "entity": "GothamChess",
-      "score": 99.2736,
+      "score": 99.2788,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     },
     {
       "source": "alerts/latest_alerts.json",
       "signal_type": "channel_high_growth",
       "severity": "critical",
-      "entity": "WWE",
-      "score": 99.0315,
+      "entity": "NFL",
+      "score": 99.0385,
       "recommended_action": "Canal dominante en crecimiento; revisar estrategia."
     }
   ],
   "quota_report": {
     "status": "ok",
-    "source_run": "data/reports/dt=2027-01-01/run=173245Z",
+    "source_run": "data/reports/dt=2027-01-02/run=162245Z",
     "method": "Proxy based on the latest run quota report and scoped channel share; not a billing meter.",
     "base_channels": 693,
-    "scoped_channels": 296,
-    "scoped_channel_share": 0.4271,
+    "scoped_channels": 298,
+    "scoped_channel_share": 0.43,
     "estimated_units": {
-      "channels.list": 36.73,
-      "playlistItems.list": 1296.33,
-      "videos.list": 153.77
+      "channels.list": 36.98,
+      "playlistItems.list": 1305.09,
+      "videos.list": 163.41
     },
     "observed_units": {
-      "channels.list": 35.88,
-      "playlistItems.list": 439.94,
-      "videos.list": 153.77
+      "channels.list": 36.12,
+      "playlistItems.list": 445.06,
+      "videos.list": 163.41
     },
-    "total_estimated_units": 1486.83,
-    "total_observed_units": 629.59,
+    "total_estimated_units": 1505.48,
+    "total_observed_units": 644.59,
     "operational_limit": 7000,
     "limit_status": "soft_warning"
   },
